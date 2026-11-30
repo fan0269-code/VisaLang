@@ -46,10 +46,22 @@ If you only have an English phrase bank, you have not done this drill. Write the
 - Collecting topic nouns (food, hobbies, travel) without a turn that asks, clarifies, and requests.
 - Calling the prompts real exam questions.
 
+## How to run the round with or without a partner
+
+With a partner, swap roles after each round so each person practises both asking and answering. Without a partner, record yourself playing both roles: ask the question aloud, pause, then answer it. Listening to the recording shows whether your clarification turn (“Wie bitte?”) actually happened or whether you answered without understanding — a distinction that is invisible while you are speaking but obvious on playback.
+
+Keep a one-line log per round: the date, which turn broke down (naming, spelling, clarification, or request), and whether you finished each turn or stopped mid-sentence. The A1 rules give the speaking section 15 minutes with no preparation time, so each turn must start immediately; a turn that needs ten seconds of silence before it begins is a breakdown even if the German is correct.
+
+## When the round keeps breaking down in the same place
+
+A breakdown at naming or spelling after several logged rounds means the issue is letter pronunciation, not vocabulary: drill the alphabet aloud until each letter comes without hesitation. A breakdown at clarification means you are guessing instead of asking — practise only “Wie bitte?” and repetition until asking feels automatic. A breakdown at the request turn means the sentence frame is missing: build two or three frames you can say from memory (“Ich brauche …”, “Ich möchte …”, “Können Sie …?”) rather than improvising each time.
+
+If the breakdown moves to a different turn each round, the issue is probably pressure, not one specific skill. That is when a full timed rehearsal helps more than isolated drilling.
+
 ## Next action
 
 Record the round once. Note the one line you will change next time. Then return to the study plan.
 
 ## Official sources
 
-- [A1 administration rules (PDF)](https://www.goethe.de/pro/relaunch/prf/de/Durchfuehrungsbestimmungen_A1_Start_Deutsch_1.pdf) — Stand 1 September 2025. Adult sample HTML was not reopened.
+- [A1 administration rules (PDF)](https://www.goethe.de/pro/relaunch/prf/de/Durchfuehrungsbestimmungen_A1_Start_Deutsch_1.pdf) — Stand 1 September 2025; the adult sample HTML is not a reopened source for this speaking drill.

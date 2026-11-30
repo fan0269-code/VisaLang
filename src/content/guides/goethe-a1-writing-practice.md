@@ -43,10 +43,22 @@ The revision matches the prompt: name Lea Hoffmann, city Berlin, date 3. Mai, do
 - “If the centre says something different, follow the centre” applied to the exam’s task shape.
 - Buying copied answers.
 
+## How to run the form drill daily
+
+Write the form in one sitting without a dictionary. The A1 rules give writing parts 1 and 2 a combined 20 minutes, so the drill must fit inside that budget: a form that takes you 15 minutes to plan and write does not leave time for the message task. Time each run and record it.
+
+After writing, check the four fields against the prompt one by one. Name, city, date, and the requested document each have to appear — a missing field is a miss even when the sentence is grammatically perfect. Keep a one-line log per run: the date, which field was missing or wrong, and whether you finished inside the time budget. After several runs you will see whether your misses are field omissions (content) or grammar slips (form), and the two need different fixes.
+
+## When the same field keeps going wrong
+
+If the date field keeps failing, the problem is usually the German date format rather than writing skill: practise writing dates aloud before touching the form again. If the requested-document field keeps failing, the problem is task reading — the draft above asked for a Termin instead of the Meldebescheinigung because the writer answered “what do I want” instead of “what does the prompt ask”. Practise underlining the requested item in the prompt before writing.
+
+If grammar slips dominate instead, work on one pattern at a time: the missing preposition in „Ich wohne Berlin“ is a single, fixable habit, and fixing it is worth more than memorising new vocabulary. This page does not reproduce the official grading criteria and does not estimate a score; it only helps you find your own recurring miss.
+
 ## Next action
 
 Write one new four-field form. Tick only the fields the prompt asked for.
 
 ## Official sources
 
-- [A1 administration rules (PDF)](https://www.goethe.de/pro/relaunch/prf/de/Durchfuehrungsbestimmungen_A1_Start_Deutsch_1.pdf) — Stand 1 September 2025. Adult sample HTML was not reopened.
+- [A1 administration rules (PDF)](https://www.goethe.de/pro/relaunch/prf/de/Durchfuehrungsbestimmungen_A1_Start_Deutsch_1.pdf) — Stand 1 September 2025. This writing drill does not rely on the adult sample HTML, which was not reopened.

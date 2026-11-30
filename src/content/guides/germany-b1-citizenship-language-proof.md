@@ -43,7 +43,7 @@ Under language, that page gives examples: a BAMF certificate of successful langu
 
 Under legal and social order, the same page says you generally show this with a passed naturalisation test (Einbürgerungstest). It also says the test “Leben in Deutschland” counts, including when taken in the integration course, and that certain German school or higher-education certificates are enough in the cases that page describes. A B1 language result is not that item. Read the detail on [Leben in Deutschland and language proof](/guides/germany-b1-leben-in-deutschland-and-language-proof/).
 
-The five-year section 10 (1) line, the limit that BGBl. 2025 I No. 256 deletes subsection 3 only, and the instruction not to choose the English three-year sentence are on the [B1 hub](/germany-b1-settlement-citizenship/). Language evidence and civic-knowledge evidence stay separate. Settlement under Residence Act (AufenthG) section 9 is a different procedure from naturalisation under the Nationality Act. This page does not decide either procedure and does not copy fees.
+The [B1 hub](/germany-b1-settlement-citizenship/) carries the shared five-year section 10 (1) line: BGBl. 2025 I No. 256 deletes subsection 3 only, and the older English three-year sentence must not be used. Language evidence and civic-knowledge evidence stay separate. Settlement under Residence Act (AufenthG) section 9 is a different procedure from naturalisation under the Nationality Act. This page does not decide either procedure and does not copy fees.
 
 The federal procedure page is linked for the order of steps, not for a duration. The English final-examination page still contains older “usually eight years, or seven with an integration-course certificate” sentences. Do not copy those either.
 

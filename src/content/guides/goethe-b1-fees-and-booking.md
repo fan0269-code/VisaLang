@@ -54,6 +54,20 @@ Stand 1 September 2025:
 - Pasting a route essay into a booking record.
 - Treating a B1 brand as proof the settlement or citizenship file is complete.
 
+## How to fill the record step by step
+
+Work through the four rows in order and do not move to payment while any row is blank. Each row ends in a stop condition; a stop condition means the booking pauses until the centre answers, not that the booking fails.
+
+Fill the module row first, because everything else depends on it. The B1 rules allow the four modules to be taken separately or together, so the centre’s registration form decides what you are actually buying. A form that says “B1” without naming modules is ambiguous: ask whether it covers all four modules or only some, and write the centre’s own wording in the row. If the authority’s document names a full certificate and the form covers only one module, the stop condition fires — the exam product and the route requirement do not match.
+
+Fill the fee row second. Exam Guidelines section 6.1 puts the fee on the local schedule, so the only valid figure is the one on the selected centre’s registration form or in its written reply. Copy that figure with its date. If a course provider or booking helper quotes a different number, ask what the quoted amount includes and record the answer separately; do not merge the two numbers.
+
+Fill the cancellation and ID rows last, because they are the rows people skip. Section 4.7 means the clock time arrives about five days before the exam, and section 13 means the centre notifies results — neither is a certificate-delivery promise. Write down what the centre actually says about result handover and certificate collection, with the date you checked it.
+
+## When the record is complete
+
+A complete record is the difference between a booking you can defend and a booking you hope is right. If a later page or a later call contradicts a filled row, do not edit the row silently: add the new wording with its date and ask the centre which version governs your sitting. The record’s value is exactly this history — a single figure copied from memory has none.
+
 ## Next action
 
 If the table has a blank, ask the centre and do not pay. If it is complete, the [study plan](/guides/goethe-b1-study-plan/) is the preparation page.

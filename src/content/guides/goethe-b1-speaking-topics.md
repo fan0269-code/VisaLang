@@ -40,10 +40,22 @@ A usable repair sounds like: “Dann können wir nur den Vormittag öffnen.” A
 - An English phrase bank offered as speaking practice.
 - Calling the topic a real exam question or a prediction.
 
+## How to run the round daily
+
+Use the silent 15-minute preparation exactly as the rules describe: write keywords, not full sentences, because full sentences in the preparation become reading aloud in the exam. Then time the speaking round itself. Record it if you can — the gap between what you think you said and what the recording shows is where the real feedback is.
+
+Keep a one-line log per round: the date, which stage broke down (the opinion, the follow-up question, or the repair), and whether the repair was in German or slipped into another language. After several logged rounds one stage usually dominates. That stage — not “speaking” in general — is what the next session targets.
+
+## When the same stage keeps breaking down
+
+An opinion that stalls after one sentence means you have no reason library: before the next round, prepare three reusable reason frames (cost, time, fairness) that you can attach to any proposal. A follow-up question that never comes means you are performing instead of interacting: practise only the question forms (“Und wenn …?”, “Was, wenn …?”, “Warum nicht …?”) until asking feels automatic. A repair that collapses into English means the sentence frame is missing: build two or three German repair frames (“Dann können wir …”, “In dem Fall …”, “Gut, aber …”) you can say from memory, rather than improvising under pressure.
+
+If the breakdown moves to a different stage each round, the issue is probably exam pressure rather than one specific weakness. That is when a full timed pair rehearsal helps more than isolated drilling — or, if no partner is available, a solo recording where you play both roles.
+
 ## Next action
 
 Record one round. Note the repair sentence you will change. Return to the study plan rather than a new topic list.
 
 ## Official sources
 
-- [B1 administration rules (PDF)](https://www.goethe.de/pro/relaunch/prf/de/Durchfuehrungsbestimmungen_B1.pdf) — Stand 1 September 2025. Adult sample papers were not reopened, so no point on a current sample is claimed.
+- [B1 administration rules (PDF)](https://www.goethe.de/pro/relaunch/prf/de/Durchfuehrungsbestimmungen_B1.pdf) — Stand 1 September 2025. No current-sample point is claimed on this speaking page; the adult sample papers were not reopened.

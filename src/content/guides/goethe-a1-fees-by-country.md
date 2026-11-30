@@ -76,20 +76,20 @@ Find the official centre first in [Goethe A1 test centers](/guides/goethe-a1-tes
 
 ### Can this page confirm my local fee?
 
-No. It separates the questions you need to ask; the official centre and the German mission or authority decide their current document instructions.
+No. A fee is valid only for the exact exam, date, and booking route on the selected centre's current listing. This page shows how to record that listing; the centre itself is the source for the number you will pay.
 
 ### What if local instructions conflict?
 
-Pause, save the official links or written replies, and ask the responsible source which instruction applies before booking or submitting documents.
+Do not pay on the strength of either conflicting listing. Keep the two official pages or written replies with their dates, and ask the centre which one governs your intended booking before any payment.
 
 ## A1 decision tools and next steps
 
-These planning aids organise questions; they do not decide an exemption, certificate acceptance, fees, result timing, or your individual case.
+Use these aids to organise the fee questions above; none of them can set a price, reserve a seat, or decide whether a certificate will be accepted.
 
-- Return to the [Germany A1 family reunion hub](/germany-family-reunion-a1/) to see the full decision order.
-- Start with [Route Finder](/tools/route-finder/) if the requirement or exemption question is still open.
-- Turn your official checks into a working list with the [Checklist Generator](/tools/checklist-generator/).
+- The [Germany A1 family reunion hub](/germany-family-reunion-a1/) shows where the fee check sits in the full decision order.
+- If the requirement or exemption question is still open, resolve it in [Route Finder](/tools/route-finder/) before comparing prices.
+- Turn the fee, deadline, and refund-rule checks into a working list with the [Checklist Generator](/tools/checklist-generator/).
 - Enter only locally confirmed buffers in the [Timeline Calculator](/tools/timeline-calculator/).
-- Compare the questions—not provider rankings—in [Exam Comparison](/tools/exam-comparison/).
+- Compare the questions each provider must answer—not provider rankings—in [Exam Comparison](/tools/exam-comparison/).
 - The [A1 Family Reunion Pack](/contact/?interest=a1-family-reunion-pack) is a proposed planning pack; requesting access only opens a contact-intent path.
 - [Route Review](/contact/?interest=route-review) is proposed informational support, not legal, visa, or acceptance advice.

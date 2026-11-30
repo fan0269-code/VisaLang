@@ -50,10 +50,22 @@ This dialogue is original. It is not an exam item, not an official score, and no
 - Listing official-sounding task types that the opened rules do not name.
 - Treating 40 minutes as a result-release clock.
 
+## How to run the drill daily
+
+Play the dialogue twice without pausing. On the first pass write only the day you think they keep; on the second pass listen for the word that changed the day („besser“ versus „noch“). The B1 listening module gives limited replays per part, so unlimited replays during practice train a habit the exam does not reward.
+
+Keep a one-line log after each run: the date, whether you caught the change-word, and the miss type (day-word swap, time-over-day confusion, or missed attitude marker). After several runs one miss type usually dominates. That type — not a general sense of “weak listening” — is what the next session targets.
+
+## When the same miss keeps coming back
+
+A day-word swap that survives several logged runs means you are tracking the first day mentioned instead of the final decision. Practise identifying the turn where the plan changes before listening for any day at all. Time-over-day confusion means you are anchoring on the easiest number in the audio: drill dialogues where the time stays fixed and only the day changes, until the day word registers first. A missed attitude marker („besser“, „leider“, „vielleicht“) means you are listening for facts and ignoring stance: drill only those markers in isolation until each one triggers a “wait for the change” reaction.
+
+If your logged misses do not fit any of these three types after several runs, stop this drill and return to the official B1 training material to re-identify where the misses actually occur. Do not invent a new question-type label to describe them — the opened rules name parts 1–4, not task types.
+
 ## Next action
 
 Write the miss in the study-plan self-check and do not open a second weekly plan.
 
 ## Official sources
 
-- [B1 administration rules (PDF)](https://www.goethe.de/pro/relaunch/prf/de/Durchfuehrungsbestimmungen_B1.pdf) — Stand 1 September 2025. Adult sample papers were not reopened, so no point on a current sample is claimed.
+- [B1 administration rules (PDF)](https://www.goethe.de/pro/relaunch/prf/de/Durchfuehrungsbestimmungen_B1.pdf) — Stand 1 September 2025. The adult sample papers were not reopened for this listening page, so no current-sample point is claimed.

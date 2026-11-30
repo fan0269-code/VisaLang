@@ -49,10 +49,22 @@ This sentence is original. It is not an exam item, not an official score, and no
 - Calling an unopened practice page “checked today”.
 - Using the 20-minute figure as a visa buffer.
 
+## How to run the drill daily
+
+Play the sentence twice. On the first pass write only the digits you hear; on the second pass check the labels. Do not pause the recording. The A1 listening parts play each text a limited number of times, so practising with unlimited replays trains a skill the exam does not reward.
+
+Keep a one-line log after each run: the date, which box the answer went into, and the miss type (label swap, teens confusion, or delay). After ten runs you should see one dominant miss type; that type, not general “listening weakness”, is what the next session targets.
+
+## When the drill shows a persistent miss
+
+A label swap that survives ten runs means the problem is not hearing but the answer-sheet layout. Practise locating the Uhrzeit and Datum boxes before the audio starts. Teens confusion that survives means the problem is digit discrimination under speed: drill only number pairs (13/30, 14/40, 15/50) spoken aloud, with no boxes involved. Delay that survives means the problem is working memory: shorten the sentence you practise with rather than slowing the recording.
+
+If none of the three miss types describes your errors after ten logged runs, stop using this drill and go back to the official sample material to re-identify where the misses actually happen.
+
 ## Next action
 
 Return to the [30-day plan](/guides/goethe-a1-30-day-study-plan/) and mark whether the same swap happens on a second original sentence.
 
 ## Official sources
 
-- [A1 administration rules (PDF)](https://www.goethe.de/pro/relaunch/prf/de/Durchfuehrungsbestimmungen_A1_Start_Deutsch_1.pdf) — Stand 1 September 2025. Adult sample HTML was not reopened.
+- [A1 administration rules (PDF)](https://www.goethe.de/pro/relaunch/prf/de/Durchfuehrungsbestimmungen_A1_Start_Deutsch_1.pdf) — Stand 1 September 2025. The adult sample HTML was not reopened for this listening drill.

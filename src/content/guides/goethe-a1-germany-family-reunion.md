@@ -127,6 +127,6 @@ Opened on 2026-11-11 unless marked needs-verify.
 - [Goethe certificate check](https://www.goethe.de/verify) — authenticity only.
 - [telc: Start German 1 / telc German A1 (English)](https://www.telc.net/en/language-examinations/certificate-exams/german/start-german1-telc-german-a1/) — the other “Start Deutsch 1” named in the leaflet. Compared on the vs page, not decided here.
 
-Sample mission pages, not a national list: [Dhaka](https://dhaka.diplo.de/bd-en/service/2689526-2689526), [Yaoundé](https://jaunde.diplo.de/cm-en/service/05-visaeinreise/german-language-skills-for-spouse-reunion-2445808), [Singapore](https://singapur.diplo.de/sg-de/service/05-visaeinreise/2437396-2437396), [Bern](https://bern.diplo.de/ch-de/service/visa/national-visa/family-reunion/spouse-2641052).
+Example mission pages opened as samples — [Dhaka](https://dhaka.diplo.de/bd-en/service/2689526-2689526), [Yaoundé](https://jaunde.diplo.de/cm-en/service/05-visaeinreise/german-language-skills-for-spouse-reunion-2445808), [Singapore](https://singapur.diplo.de/sg-de/service/05-visaeinreise/2437396-2437396), and [Bern](https://bern.diplo.de/ch-de/service/visa/national-visa/family-reunion/spouse-2641052) — not a national list, and not your instruction unless you apply at that mission.
 
 Goethe product and overview HTML, not opened on 2026-11-11, remain **needs-verify**: [overview](https://www.goethe.de/en/spr/prf.html), [A1 product page](https://www.goethe.de/ins/de/de/prf/prf/gzsd1.html).

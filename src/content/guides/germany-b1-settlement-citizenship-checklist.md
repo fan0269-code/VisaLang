@@ -54,7 +54,7 @@ Residence Act section 9 is one settlement-permit provision, not every open-ended
 
 The competent nationality authority applies this route. The federal portal says to ask the town, district, or foreigners authority which office that is.
 
-The five-year section 10 (1) line, the limit that BGBl. 2025 I No. 256 deletes subsection 3 only, and the instruction not to choose the English three-year sentence are on the [B1 hub](/germany-b1-settlement-citizenship/). Language evidence and civic-knowledge evidence stay separate. Settlement under Residence Act (AufenthG) section 9 is a different procedure from naturalisation under the Nationality Act. This page does not decide either procedure and does not copy fees.
+The statutory line that governs this checklist — five years in section 10 (1), with BGBl. 2025 I No. 256 deleting subsection 3 only, and the instruction not to rely on the older English three-year sentence — is kept on the [B1 hub](/germany-b1-settlement-citizenship/). Language evidence and civic-knowledge evidence stay separate. Settlement under Residence Act (AufenthG) section 9 is a different procedure from naturalisation under the Nationality Act. This page does not decide either procedure and does not copy fees.
 
 Section 10 (1) no. 6 is sufficient German. Section 10 (4) says a CEFR B1 examination meets that condition, and it also states further cases. Do not apply an exception yourself. Section 10 (1) no. 7 is knowledge of the legal and social order and of living conditions. Section 10 (5) says this is as a rule shown by a successful naturalisation test. The federal portal also treats Life in Germany as knowledge proof in the way that page describes. A B1 or DTZ result is not that item.
 

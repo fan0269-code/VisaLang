@@ -144,4 +144,4 @@ No. It separates the questions you need to ask; the responsible German mission o
 
 ### What if local instructions conflict?
 
-Pause, save the official links or written replies, and ask the responsible source which instruction applies before booking or submitting documents.
+Do not submit documents against either conflicting instruction. Save both official links or written replies with their dates, and ask the responsible mission or authority which instruction governs your file before booking or paying.

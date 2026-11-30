@@ -45,10 +45,22 @@ The B1 administration rules describe the modules, timings, and the 60-point modu
 - A second eight-week plan that repeats the study plan.
 - A homemade score when the sample was not opened.
 
+## How to build the mock log
+
+Use one row per module attempt. Columns: date, module, material URL (or “not opened”), whether you stayed inside the official duration, the miss you wrote, and what the prompt required instead. A log row that says “listening went badly” is useless because it cannot be repaired; a row that says “listening, wrote Donnerstag, prompt asked which day they kept, missed the change-word besser” can be repaired in the next session.
+
+Review the log once a week, not after every run. The weekly review answers one question: which miss type appears most often across all modules? That type becomes next week’s single repair target. Repairing everything at once produces the same log next week; repairing one thing produces a measurably different log.
+
+## How to use the log before exam day
+
+Two weeks before the sitting, the log should show whether your misses cluster in one module or spread across all four. A cluster in one module means one more targeted mock on that module is worth more than another full run. Misses spread across all four usually mean timing discipline is the problem, not skill: run one more full mock under strict clock conditions, with the centre’s arrival and ID instructions treated as part of the rehearsal.
+
+The log is also the honest answer to “am I ready?” If the last two mocks show the same dominant miss type, you are not done repairing it. If they show different, smaller misses each time, the repair loop is working. Neither answer is a predicted score — the log measures your error pattern, not the exam’s outcome.
+
 ## Next action
 
 Put the log back on the study plan’s self-check. Book only through the [fees and booking](/guides/goethe-b1-fees-and-booking/) page’s record.
 
 ## Official sources
 
-- [B1 administration rules (PDF)](https://www.goethe.de/pro/relaunch/prf/de/Durchfuehrungsbestimmungen_B1.pdf) — Stand 1 September 2025. Adult sample papers were not reopened, so no point on a current sample is claimed.
+- [B1 administration rules (PDF)](https://www.goethe.de/pro/relaunch/prf/de/Durchfuehrungsbestimmungen_B1.pdf) — Stand 1 September 2025; with the adult sample papers not reopened, this mock routine claims nothing about a current sample.

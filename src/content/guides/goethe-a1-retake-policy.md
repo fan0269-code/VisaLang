@@ -81,16 +81,16 @@ No. The exam owner’s rules say whether Start Deutsch 1 is retaken as a whole a
 
 ### What if local instructions conflict?
 
-Pause, save the official links or written replies, and ask the responsible source which instruction applies before booking or submitting documents.
+Do not book the next attempt while two official instructions disagree. Save both links or written replies with their dates, and ask the responsible source which applies to your case before paying for another sitting.
 
 ## A1 decision tools and next steps
 
-These planning aids organise questions; they do not decide an exemption, certificate acceptance, fees, result timing, or your individual case.
+These aids help you organise a retake plan; none of them can promise a seat, a date, a result, or acceptance by the mission.
 
-- Return to the [Germany A1 family reunion hub](/germany-family-reunion-a1/) to see the full decision order.
-- Start with [Route Finder](/tools/route-finder/) if the requirement or exemption question is still open.
-- Turn your official checks into a working list with the [Checklist Generator](/tools/checklist-generator/).
+- The [Germany A1 family reunion hub](/germany-family-reunion-a1/) shows where a retake fits in the full decision order.
+- If you are unsure whether you still need this certificate, recheck the requirement in [Route Finder](/tools/route-finder/) before paying again.
+- Turn your retake preparations into a working list with the [Checklist Generator](/tools/checklist-generator/).
 - Enter only locally confirmed buffers in the [Timeline Calculator](/tools/timeline-calculator/).
-- Compare the questions—not provider rankings—in [Exam Comparison](/tools/exam-comparison/).
+- Compare the questions each provider must answer—not provider rankings—in [Exam Comparison](/tools/exam-comparison/).
 - The [A1 Family Reunion Pack](/contact/?interest=a1-family-reunion-pack) is a proposed planning pack; requesting access only opens a contact-intent path.
 - [Route Review](/contact/?interest=route-review) is proposed informational support, not legal, visa, or acceptance advice.

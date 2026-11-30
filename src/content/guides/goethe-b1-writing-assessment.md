@@ -40,10 +40,22 @@ First draft: “Hallo, ich komme nicht. Danke.” Risk, not a guaranteed lost ma
 - Writing “this loses points” as if the unread criterion sheet had been applied.
 - Treating a formal or informal opening as a universal rule the opened PDF did not state for your task.
 
+## How to run the self-check daily
+
+Write the message inside the 60-minute module budget, without a dictionary, and number the four prompt slots (reader, day, reason, request) in the margin before you start. The numbering forces you to notice an empty slot before the draft is finished — the draft above failed because three of the four slots were empty, and that failure is visible in ten seconds when the slots are numbered.
+
+Keep a one-line log per run: the date, which slot was missing or thin, and whether you finished inside the time budget. After several logged runs you will see whether your misses are slot omissions (task fulfilment) or language slips inside filled slots (grammar). The two need different fixes, and this page does not tell you which one an examiner would weigh more.
+
+## When the same slot keeps failing
+
+A reader slot that keeps failing means you are writing to yourself instead of to the person in the prompt: practise naming the reader in the first sentence (“Guten Tag,” plus who they are) before writing anything else. A reason slot that stays thin usually means the reason is implied rather than stated — “ich komme nicht” implies a problem but does not state one, so practise the “weil” clause until stating the cause is automatic. A request slot that keeps failing means you are closing politely instead of asking: the prompt asked for the homework, and “Danke” does not ask for anything. Practise ending every message with exactly one clear request.
+
+If your logged misses do not fit these patterns after several runs, stop and go back to the official B1 training material to re-identify where the misses actually happen. This page gives you a self-check method, not an examiner’s score.
+
 ## Next action
 
 Rewrite one new message with the four slots numbered before you start. Do not score it.
 
 ## Official sources
 
-- [B1 administration rules (PDF)](https://www.goethe.de/pro/relaunch/prf/de/Durchfuehrungsbestimmungen_B1.pdf) — Stand 1 September 2025. Adult sample papers were not reopened, so no point on a current sample is claimed.
+- [B1 administration rules (PDF)](https://www.goethe.de/pro/relaunch/prf/de/Durchfuehrungsbestimmungen_B1.pdf) — Stand 1 September 2025. This writing page claims nothing from a current sample because the adult sample papers were not reopened.
