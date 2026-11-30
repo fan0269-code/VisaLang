@@ -2,6 +2,13 @@
 
 Updated: 2026-11-30
 
+## Day 4 Vercel release and public recheck — 2026-11-30
+
+- Scope: the owner authorised publication. Pushed `e780688..b6627a3` to `origin/main`. `b500c68` pins Astro `7.4.13` and `path-to-regexp` `6.3.0`. `b6627a3` carries the explicit noindex/ads flags and the trust-page wording. Advertising runtime stays false. This entry does not submit an AdSense application and does not turn ads on. The Day 2 and Day 3 lines that say “not deployed” describe the state when those entries were written.
+- Vercel reported the GitHub deployment complete for `b6627a3`: https://vercel.com/oprah/visa-lang/7EFDgvUbpqGjN6u35JbgD3C7ojKg
+- Public read on 2026-11-30, `server: Vercel`: `/` and `/about/` returned 200 and did not load `pagead2.googlesyndication.com`. `/about/` contains “verification navigator” and “VisaLang Editorial team”, is not `noindex`, and is in `sitemap-0.xml`. `/editorial-policy/` returned 200 with `noindex,follow`, contains `sourceReviewedAt`, does not load the AdSense script, and is absent from `sitemap-0.xml`. The sitemap body had 53 URLs. `/guides/testdaf-germany-university-admissions/` rendered `noindex,follow` and no AdSense script. `https://www.visalang.org/` returned 301 to `https://visalang.org/`.
+- `bash deploy/smoke-test.sh` stopped at `/index.html`. That response is HTTP 301 with `Location: /`. The same-host guide redirects checked in the same pass also use a relative `Location`. The script expects the absolute `https://visalang.org/...` form. The destinations are the apex, the A1 hub, and the Finland guide. `vercel.json` was not changed in this push.
+
 ## Day 3 trust copy and first manual spot check — 2026-11-30
 
 - Scope: trust-page copy, the public content-update log, one internal spot-check record, and the About date assertion. Not merged and not deployed. Advertising runtime stays false. This entry does not enable ads, start an AdSense application, or authorise deployment.
