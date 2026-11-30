@@ -9,6 +9,8 @@ sourceReviewedAt: "2026-07-19"
 sourceReviewStatus: "reviewed"
 reviewedByRole: "source-review"
 contentStatus: "verification-pending"
+noindex: true
+adsEligible: false
 decisionStage: "requirement"
 comparisonScope: "same-route"
 primaryIntent: "Verify Staatsexamen NT2-II evidence for UvA Dutch-taught bachelor's admissions"

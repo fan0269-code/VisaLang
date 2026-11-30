@@ -1,6 +1,24 @@
 # VisaLang Task Log
 
-Updated: 2026-11-22
+Updated: 2026-11-30
+
+## Day 3 trust copy and first manual spot check — 2026-11-30
+
+- Scope: trust-page copy, the public content-update log, one internal spot-check record, and the About date assertion. Not merged and not deployed. Advertising runtime stays false. This entry does not enable ads, start an AdSense application, or authorise deployment.
+- `/about/` now says VisaLang is a verification navigator, that guides are signed VisaLang Editorial team, and that a bounded claim stays inside the opened official source. `verification-pending` stays a check workflow outside primary discovery. No personal name, job title, licence, or years in practice were added. No paid review and no official endorsement are claimed. The page stays indexable. It was not added to `noindexSitemapPaths`.
+- `/editorial-policy/` now says a factual claim needs an official source URL and `sourceReviewedAt`, that `updatedDate` does not replace `sourceReviewedAt`, and that a guide may enter the sitemap, the index, and the advertising-runtime candidate set only when it is `reviewed` and `complete-route` or `core-route`. Corrections go to `/contact/`. The page stays `noindex={true}`, `enableAds={false}`, and out of the sitemap.
+- `/content-update-log/` records the same wording change. No guide fact, fee, date, or eligibility line was rewritten.
+- `tests/site-audit-2026-11-07.test.js` now expects the About date constant `2026-11-30`. The sentence that this date is not a statutory re-read stays.
+- Spot check: `docs/MANUAL_SPOT_CHECK_2026-11-30.md`. Reviewer role: editorial reviewer. Five guides from the 14 `complete-route` Germany A1 guides and the 12 `core-route` Germany B1 guides. Each source file was compared with local `dist/guides/<slug>/index.html`. All five checklist rows passed. Official sources were not re-opened. The record is not a commit, push, deployment, or AdSense authorisation.
+- Verification on Node v22.23.5: `node tests/content-integrity.test.js` passed; `node tests/adsense-risk-exposure.test.js` passed; `npm test` passed every suite; `npm run launch-check` built 97 pages and passed 46/46 with `READY`.
+
+## Day 2 explicit noindex/ads coverage and category verification — 2026-11-30
+
+- Scope: repository frontmatter flags and verification only. Not merged and not deployed. Advertising runtime stays false. This entry does not enable ads, start an AdSense application, or authorise deployment.
+- Added the explicit `noindex: true` / `adsEligible: false` pair to the four TestDaF starter-overview guides (`testdaf-germany-university-admissions`, `testdaf-levels-and-scoring`, `testdaf-preparation-and-practice`, `testdaf-vs-goethe-dsh`) and the nine remaining `verification-pending` country guides (`ielts-ukvi-uk-visa`, `languagecert-selt-uk-visa`, `dele-a2-ccse-spanish-citizenship`, `dele-levels-spanish-citizenship`, `portuguese-ciple-a2-for-citizenship-and-residence`, `portuguese-language-for-golden-visa-and-citizenship`, `staatsexamen-nt2-for-work-and-higher-education`, `delf-b1-b2-french-work-study`, `tcf-irn-french-residence`). Every non-primary guide now carries the explicit pair, matching the telc cluster and the six pending guides that already had it.
+- The flags do not change rendered output: the fail-closed gate in `GuideLayout.astro` already withheld these routes from indexing, advertising, and the sitemap. The change makes the editorial intent explicit at the source instead of relying only on render-layer logic.
+- Country category verification: the eight country categories (uk, canada, italy, spain, france, finland, netherlands, portugal) all render `noindex,follow` and are absent from `dist/sitemap-0.xml`. Canonical tags are stripped on noindex pages, so the sitemap filter never sees them; no taxonomy or `astro.config.mjs` change was needed.
+- Verification: `node tests/content-integrity.test.js`, `node tests/adsense-risk-exposure.test.js`, `node tests/source-review-render.test.js`, `npm test` (all suites), and `npm run launch-check` (46/46, READY) all pass on Node v22.23.5.
 
 ## DELE A2 residence and sede attribution — 2026-11-22
 

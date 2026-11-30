@@ -16,7 +16,7 @@ const statusCounts = publishedEnglishGuides.reduce<Record<string, number>>((coun
   counts[status] = (counts[status] ?? 0) + 1;
   return counts;
 }, {});
-const updated = '2026-11-07';
+const updated = '2026-11-30';
 const jsonLD = { '@context': 'https://schema.org', '@type': 'AboutPage', name: 'About VisaLang' };
 ---
 
@@ -25,10 +25,13 @@ const jsonLD = { '@context': 'https://schema.org', '@type': 'AboutPage', name: '
     <article class="guide-article narrow-page">
         <p class="eyebrow">About</p>
         <h1>About VisaLang</h1>
-        <p class="guide-summary">VisaLang is a bilingual (English / Chinese) language-exam navigation site for the moment before you book an exam or submit a document that may require language proof.</p>
+        <p class="guide-summary">VisaLang is a verification navigator. It is a bilingual (English / Chinese) site for the moment before you book a language exam or file a document that may need language proof. The site points you to the authority that can decide. It does not decide the case.</p>
 
         <h2>What we do</h2>
-        <p>We separate who decides a language-proof question from who runs the exam, and we record the conflict when two official pages disagree. The primary library currently lists <strong>{totalGuideCount} English and Chinese guides</strong> in {publishedCategoryCount} developed route categories. That number is a discovery count, not a quality score.</p>
+        <p>We separate who decides a language-proof question from who runs the exam, and we record the conflict when two official pages disagree. A mission, immigration authority, university, employer, professional body, exam owner, or authorised centre keeps the decision. VisaLang keeps the check order. The primary library currently lists <strong>{totalGuideCount} English and Chinese guides</strong> in {publishedCategoryCount} developed route categories. That number is a discovery count, not a quality score.</p>
+
+        <h2>Who signs the guides</h2>
+        <p>Guides are signed <strong>VisaLang Editorial team</strong>. That byline is the organisational name for the content work on this site. It is not a personal name, a job title, a licence, or a statement of years in practice. We do not publish a named lawyer, immigration adviser, examiner, or government reviewer, and we do not invent those credentials.</p>
 
         <h2>How conflicts and tasks are handled</h2>
         <p>When a statute and an older administrative page disagree, the current statute is the line a reader is asked to follow, and the older page is labelled as a conflict. Preparation pages state which exam rule was read and which sample was not. A page is not treated as finished because its metadata says reviewed.</p>
@@ -39,11 +42,14 @@ const jsonLD = { '@context': 'https://schema.org', '@type': 'AboutPage', name: '
 
         <h2>Current discovery scope</h2>
         <p>{withheldEnglishGuideCount} additional English guides remain reachable by direct URL and stay out of the primary library, sitemap, and advertising. That count is produced from the current guide files. It is not a claim that every deployed URL has been audited, and it is not a reason to restore those pages to discovery. The separate route inventory names 15 non-German research guides and 2 product pages; they stay noindex. Adding words or changing a date does not return a held page to primary discovery.</p>
+        <p>A guide with content status <strong>verification-pending</strong> is still a check workflow. It does not close an individual route, exemption, or acceptance question, so it stays outside primary discovery. Changing <code>updatedDate</code> does not close that status.</p>
 
         <h2>What we do not do</h2>
         <ul>
           <li>We do not own exams, issue certificates, or verify results.</li>
-          <li>We do not provide legal, financial, or immigration advice.</li>
+          <li>We do not provide legal, financial, or immigration advice, and we do not decide a visa, residence, citizenship, admission, or exam result.</li>
+          <li>We do not sell a paid file review, an application check, or a case decision. The contact page is for corrections and questions.</li>
+          <li>We do not claim endorsement by a government, an exam owner, a university, or an employer. A link to an official page is a pointer to that page.</li>
           <li>We do not currently load display ads. A seller line in ads.txt is not AdSense approval and does not mean an advertisement is showing.</li>
           <li>We do not book exams on your behalf.</li>
           <li>We do not publish leaked questions or copied real exam items.</li>
@@ -60,7 +66,7 @@ const jsonLD = { '@context': 'https://schema.org', '@type': 'AboutPage', name: '
         <ul>
           <li><strong>Official-first.</strong> Every guide links to the official exam owner or government authority.</li>
           <li><strong>Safe preparation.</strong> We publish original practice guidance, never leaked questions.</li>
-          <li><strong>Up-to-date.</strong> Every guide shows a Last Updated date.</li>
+          <li><strong>Up-to-date.</strong> Every guide shows a Last Updated date. That date records the edit. It does not replace the source-review date.</li>
           <li><strong>Transparent.</strong> Affiliate relationships are clearly labeled. We never imply official endorsement.</li>
         </ul>
 
@@ -71,7 +77,9 @@ const jsonLD = { '@context': 'https://schema.org', '@type': 'AboutPage', name: '
         </ul>
 
         <h2>Editorial method</h2>
-        <p>Each mature guide starts from a single user task, maps who finally decides each claim, records official URLs with check dates, and adds original decision help (trees, checklists, responsibility splits, comparison tables, scenario pitfalls, or record templates). We do not invent fees, seats, acceptance outcomes, or personal professional licences. AI may assist drafting; humans verify high-risk facts against official sources.</p>
+        <p>Official sources come first. The receiving authority decides whether proof is required and which document it accepts. The exam owner decides the product. The authorised centre decides the booking in front of you. VisaLang records that order.</p>
+        <p>Each mature guide starts from a single user task, maps who finally decides each claim, records the official URL with the date that source was opened, and adds original decision help (trees, checklists, responsibility splits, comparison tables, scenario pitfalls, or record templates). A bounded claim stays inside what that opened source supports. A fee, date, seat, exemption, accepted certificate, or individual result stays with the authority or the centre unless the opened source states it for the case. When the fact is not in a source we opened, the page gives the official page to check.</p>
+        <p>AI tools may help with drafting, structure, and checklists. They are not an official source, and an AI pass is not a source review. A person checks a high-risk fact against the official page before the guide treats the fact as reviewed. That work is signed VisaLang Editorial team. The role label is not a professional qualification, and we do not invent personal licences.</p>
         <p>See the <a href="/editorial-policy/">Editorial Policy</a> for the full hierarchy, and the <a href="/content-update-log/">Content Update Log</a> for dated deepenings and rechecks.</p>
 
         <h2>Our editorial standards</h2>
@@ -86,7 +94,7 @@ const jsonLD = { '@context': 'https://schema.org', '@type': 'AboutPage', name: '
         <h2>Important verification boundary</h2>
         <p>VisaLang provides independent, informational guidance only. We are not official and do not provide legal or immigration advice. Before booking or filing, verify your exact requirement with the local German mission or competent authority, and—where relevant—the school, employer, professional body, exam owner, or authorised test centre.</p>
         <p class="compliance-line">VisaLang is an independent publication. We are not a government authority, exam owner, immigration lawyer, or visa agency.</p>
-        <p class="last-updated">Last updated: {updated}. This date records the route-scope note above. It is not a new statutory re-read.</p>
+        <p class="last-updated">Last updated: {updated}. This date records the trust wording on this page. It is not a new statutory re-read.</p>
     </article>
   </main>
 </BaseLayout>

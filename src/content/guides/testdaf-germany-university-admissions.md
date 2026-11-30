@@ -9,6 +9,8 @@ sourceReviewedAt: "2026-07-23"
 sourceReviewStatus: "reviewed"
 reviewedByRole: "source-review"
 contentStatus: "starter-overview"
+noindex: true
+adsEligible: false
 primaryIntent: "TestDaF for German University Admissions decision support"
 decisionStage: "requirement"
 nextGuideSlug: "testdaf-levels-and-scoring"

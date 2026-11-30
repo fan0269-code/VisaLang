@@ -6,6 +6,8 @@ slug: "ielts-ukvi-uk-visa"
 publishedDate: "2026-07-01"
 updatedDate: "2026-11-14"
 contentStatus: "verification-pending"
+noindex: true
+adsEligible: false
 decisionStage: "requirement"
 nextGuideSlug: "languagecert-selt-uk-visa"
 comparisonScope: "same-route"

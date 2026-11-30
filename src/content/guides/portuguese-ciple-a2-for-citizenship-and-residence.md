@@ -6,6 +6,8 @@ slug: "portuguese-ciple-a2-for-citizenship-and-residence"
 publishedDate: "2026-07-01"
 updatedDate: "2026-11-14"
 contentStatus: "verification-pending"
+noindex: true
+adsEligible: false
 decisionStage: "choice"
 comparisonScope: "same-route"
 sourceReviewedAt: "2026-07-29"

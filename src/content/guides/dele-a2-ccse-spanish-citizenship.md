@@ -9,6 +9,8 @@ sourceReviewedAt: "2026-07-19"
 sourceReviewStatus: "reviewed"
 reviewedByRole: "source-review"
 contentStatus: "verification-pending"
+noindex: true
+adsEligible: false
 decisionStage: "requirement"
 nextGuideSlug: "dele-levels-spanish-citizenship"
 comparisonScope: "same-route"

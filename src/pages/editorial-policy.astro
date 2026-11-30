@@ -1,6 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-const updated = '2026-11-07';
+const updated = '2026-11-30';
 ---
 
 <BaseLayout title="Editorial Policy" description="How VisaLang researches, writes, and maintains guides." noindex={true} enableAds={false}>
@@ -15,7 +15,9 @@ const updated = '2026-11-07';
 
         <h2>Official-first sourcing</h2>
         <ul>
-          <li>Every guide cites the official exam owner or government authority.</li>
+          <li>Every factual claim that states a requirement, an accepted document, an exam rule, a fee, a date, a centre term, or a policy detail needs the official source URL and a <code>sourceReviewedAt</code> date.</li>
+          <li><code>sourceReviewedAt</code> is the date that source was opened for the claim. <code>updatedDate</code> is the date the page text was edited. An edit date does not replace a source-review date. If the source was not opened again, <code>sourceReviewedAt</code> stays on the earlier check.</li>
+          <li>Every guide cites the official exam owner or government authority that the claim actually uses.</li>
           <li>We use blogs, forums, and third-party materials only for user-language context, never for factual requirements.</li>
           <li>We never invent fees, dates, accepted exams, or policy details.</li>
         </ul>
@@ -43,23 +45,23 @@ const updated = '2026-11-07';
         <ol>
           <li><strong>Task definition:</strong> one primary user decision per page; merge pages that share the same task.</li>
           <li><strong>Authority map:</strong> name who decides the route, who owns the exam product, and who runs local booking—before drafting claims.</li>
-          <li><strong>Source capture:</strong> record URL, check date, what the source may support, and what it cannot support.</li>
+          <li><strong>Source capture:</strong> record the official URL, the <code>sourceReviewedAt</code> date, what the source may support, and what it cannot support. A bounded claim stays inside that support. <code>updatedDate</code> records the edit and does not stand in for the source-review date.</li>
           <li><strong>Original decision help:</strong> add VisaLang-owned structure such as decision trees, checklists, responsibility tables, comparison tables, scenario pitfalls, or reader record templates—without inventing dynamic facts.</li>
-          <li><strong>Fail-closed maturity:</strong> starter and verification-pending pages stay outside primary discovery and advertising until a page-specific review closes recorded gaps.</li>
-          <li><strong>AI assistance boundary:</strong> drafting and restructuring may use AI tools; factual immigration, exam, fee, seat, and acceptance claims require human source verification against official pages. AI output is never treated as an official source.</li>
+          <li><strong>Fail-closed discovery:</strong> a guide may enter the sitemap, the index, and the advertising-runtime candidate set only when <code>sourceReviewStatus</code> is <code>reviewed</code> and <code>contentStatus</code> is <code>complete-route</code> or <code>core-route</code>. An explicit <code>noindex</code> flag keeps that guide out. <code>adsEligible: false</code> keeps it out of the advertising runtime. <code>starter-overview</code> and <code>verification-pending</code> guides stay reachable by direct URL, stay noindex, stay out of the sitemap, and stay out of the advertising runtime. <code>verification-pending</code> means the guide is still a check workflow and does not close an individual route, exemption, or acceptance question. It is not a hidden approval, and changing <code>updatedDate</code> does not clear it. The site-wide advertising runtime stays off until the owner turns it on, so eligibility does not load an advertisement.</li>
+          <li><strong>AI assistance boundary:</strong> drafting and restructuring may use AI tools; factual immigration, exam, fee, seat, and acceptance claims require a person to check the official page. AI output is never treated as an official source, and an AI pass is not a source review.</li>
         </ol>
         <p>We do not publish invented personal lawyer or immigration-adviser credentials. “Editorial team”, “Source review”, and “Translation review” are work roles.</p>
 
         <h2>Content update log</h2>
         <p>Substantive deepenings and source-review windows are summarised in the public <a href="/content-update-log/">Content Update Log</a>. A Last Updated date on a guide is not a guarantee that a local fee or seat remains available.</p>
         <h2>Updates and accuracy</h2>
-        <p>Every guide shows a Last Updated date. We review high-risk facts such as requirements, fees, dates, centres, accepted certificates, and policy claims against official sources before presenting them. A Last Updated date is not a promise that a time-sensitive fact remains current; readers must re-check before paying or filing. If you spot an error, <a href="/contact/">send the page URL and official source</a>.</p>
+        <p>Every guide shows a Last Updated date. That date is <code>updatedDate</code>. It does not replace <code>sourceReviewedAt</code>. We review high-risk facts such as requirements, fees, dates, centres, accepted certificates, and policy claims against official sources before presenting them. A Last Updated date is not a promise that a time-sensitive fact remains current; readers must re-check before paying or filing.</p>
 
         <h2>Responsibility and review labels</h2>
         <p>Guide bylines, source-review status, and review roles come from the guide’s maintained content record. “Editorial team”, “Source review”, and “Translation review” describe work roles, not professional credentials. A pending review label means that no completed review is being claimed.</p>
 
         <h2>Corrections and affiliate boundary</h2>
-        <p>We log a correction, check the source hierarchy above, update the affected page when warranted, and retain a clear official-source reminder. Commercial partners cannot choose a route recommendation, change an acceptance statement, or place a paid option ahead of the official check.</p>
+        <p>To report an error, use the <a href="/contact/">contact page</a>. Include the page URL, the sentence that looks wrong, the official source URL, and the date you opened that source. We log the correction, check the source hierarchy above, update the affected page when the source supports a change, and retain a clear official-source reminder. The contact page does not accept a paid review and does not decide a visa, residence, admission, or exam result. Commercial partners cannot choose a route recommendation, change an acceptance statement, or place a paid option ahead of the official check.</p>
 
         <h2>Safe preparation</h2>
         <p>We only recommend original practice materials. We do not link to sites selling leaked questions or "guaranteed pass" shortcuts.</p>

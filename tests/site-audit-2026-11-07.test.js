@@ -64,7 +64,7 @@ assert.ok(selector.includes('Guide hub') && selector.includes('Official check fi
 assert.ok(!selector.includes('Route available'), 'route chips do not call every purpose available');
 assert.ok(site.includes("coverage: 'guide-hub'") && site.includes("coverage: 'verification'"), 'route data records hub versus verification coverage');
 assert.ok(site.includes("lastSystemReview: '2026-11-07'"), 'system review date matches this audit');
-assert.ok(about.includes("const updated = '2026-11-07'"), 'About records this route-scope edit date');
+assert.ok(about.includes("const updated = '2026-11-30'"), 'About records the 2026-11-30 trust-copy date');
 assert.ok(about.includes('It is not a new statutory re-read.'), 'About date is a scope label, not a statutory re-read');
 assert.ok(site.includes('advertisingRuntimeEnabled: false'), 'advertising runtime stays off');
 assert.ok(header.includes("'/guides/?language=zh'") && header.includes('中文指南'), 'Chinese header opens the Chinese guide filter');

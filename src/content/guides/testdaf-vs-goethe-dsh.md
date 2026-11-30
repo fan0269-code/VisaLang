@@ -9,6 +9,8 @@ sourceReviewedAt: "2026-07-23"
 sourceReviewStatus: "reviewed"
 reviewedByRole: "source-review"
 contentStatus: "starter-overview"
+noindex: true
+adsEligible: false
 primaryIntent: "TestDaF vs Goethe C1 vs DSH for University Entry decision support"
 decisionStage: "choice"
 nextGuideSlug: "testdaf-preparation-and-practice"

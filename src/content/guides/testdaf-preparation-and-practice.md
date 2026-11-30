@@ -9,6 +9,8 @@ sourceReviewedAt: "2026-07-23"
 sourceReviewStatus: "reviewed"
 reviewedByRole: "source-review"
 contentStatus: "starter-overview"
+noindex: true
+adsEligible: false
 primaryIntent: "TestDaF Preparation Plan and Official Practice Sources decision support"
 decisionStage: "local-execution"
 comparisonScope: "same-route"

@@ -16,6 +16,7 @@ Source of truth: `src/content/guides/*.md`, `src/data/zh-germany-a1.ts`, and the
 - 2026-11-07: the owner advertising runtime stays off (`advertisingRuntimeEnabled: false`). Discovery eligibility does not load the AdSense script. Privacy and cookie pages describe that off state.
 - Content maturity is not evidence maturity. An updated or mature page may still have pending official-source review.
 - Primary discovery is fail-closed: only `reviewed` guides with `complete-route` or `core-route` maturity may enter the Guide Library, category discovery, sitemap, or advertising runtime. Starter and pending guides remain directly reachable for review but are noindex, ad-free, and absent from the sitemap.
+- 2026-11-30: the explicit `noindex: true` / `adsEligible: false` frontmatter pair now covers every non-primary guide, including the four TestDaF starter-overview guides and the nine remaining `verification-pending` country guides. The eight country categories (uk, canada, italy, spain, france, finland, netherlands, portugal) were verified to render `noindex,follow` and stay absent from the sitemap; no taxonomy change was needed.
 
 ## Priority rules
 

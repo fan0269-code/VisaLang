@@ -9,6 +9,8 @@ sourceReviewedAt: "2026-07-23"
 sourceReviewStatus: "reviewed"
 reviewedByRole: "source-review"
 contentStatus: "starter-overview"
+noindex: true
+adsEligible: false
 primaryIntent: "TestDaF Levels (TDN 3/4/5) and How Scoring Works decision support"
 decisionStage: "choice"
 nextGuideSlug: "testdaf-vs-goethe-dsh"
