@@ -1,4 +1,5 @@
 {
+  "name": "VisaLang",
   "scripts": {
     "dev": "astro dev",
     "clean:astro": "rm -rf .astro node_modules/.astro",
@@ -16,12 +17,12 @@
   "dependencies": {
     "@astrojs/markdown-remark": "^7.3.4",
     "@astrojs/sitemap": "^3.7.4",
-    "astro": "7.4.1"
+    "astro": "7.4.13"
   },
   "overrides": {
     "@astrojs/prism": "4.1.0"
   },
   "devDependencies": {
-    "path-to-regexp": "6.1.0"
+    "path-to-regexp": "6.3.0"
   }
 }

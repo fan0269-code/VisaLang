@@ -30,32 +30,32 @@ assert.match(auditRecord, /conservative supply-chain screening decision/);
 assert.match(auditRecord, /`for f in deploy\/\*\.sh; do bash -n/);
 
 // Current remediation keeps the Node 22.23.x production floor.
-assert.equal(packageJson.dependencies.astro, '7.4.1', 'manifest pins the patched Astro release');
+assert.equal(packageJson.dependencies.astro, '7.4.13', 'manifest pins the patched Astro release');
 assert.equal(packageLock.name, 'VisaLang', 'lockfile preserves the project name');
-assert.equal(packageLock.packages[''].dependencies.astro, '7.4.1', 'lockfile root mirrors the Astro pin');
+assert.equal(packageLock.packages[''].dependencies.astro, '7.4.13', 'lockfile root mirrors the Astro pin');
 assert.equal(packageJson.dependencies['@astrojs/markdown-remark'], '^7.3.4', 'Markdown integration meets the Astro 7.4 peer range');
 assert.equal(packageJson.dependencies['@astrojs/sitemap'], '^3.7.4', 'sitemap integration stays on the reviewed patch line');
 assert.equal(packageJson.overrides['@astrojs/prism'], '4.1.0', 'Prism is overridden below the Node 22.23.4 engine floor');
-assert.equal(astroPackage.dependencies['@astrojs/internal-helpers'], '0.13.0', 'Astro pins its internal helpers');
-assert.equal(astroPackage.dependencies['@astrojs/markdown-satteri'], '0.4.4', 'Astro pins its Markdown engine');
+assert.equal(astroPackage.dependencies['@astrojs/internal-helpers'], '^0.13.2', 'Astro pins its internal helpers');
+assert.equal(astroPackage.dependencies['@astrojs/markdown-satteri'], '^0.4.10', 'Astro pins its Markdown engine');
 assert.equal(astroPackage.dependencies.svgo, '^4.1.0', 'Astro reaches svgo through its dependency');
-assert.equal(astroPackage.dependencies.vite, '^8.3.4', 'Astro reaches vite through its dependency');
+assert.equal(astroPackage.dependencies.vite, '^8.3.8', 'Astro reaches vite through its dependency');
 assert.equal(astroPackage.optionalDependencies.sharp, '^0.35.4', 'Astro reaches sharp through its optional dependency');
 assert.equal(astroPackage.dependencies['js-yaml'], undefined, 'Astro 7.4 no longer depends on js-yaml');
 assert.equal(markdownRemarkPackage.dependencies['@astrojs/internal-helpers'], '0.13.0', 'root Markdown integration pins internal helpers');
-assert.equal(markdownSatteriPackage.dependencies['@astrojs/internal-helpers'], '0.13.0', 'Astro Markdown integration pins internal helpers');
+assert.equal(markdownSatteriPackage.dependencies['@astrojs/internal-helpers'], '^0.13.2', 'Astro Markdown integration pins internal helpers');
 assert.equal(internalHelpersPackage.dependencies['js-yaml'], undefined, 'Astro internal helpers no longer depend on js-yaml');
-assert.equal(vitePackage.dependencies.postcss, '^8.5.30', 'Astro Vite reaches postcss');
+assert.equal(vitePackage.dependencies.postcss, '^8.5.33', 'Astro Vite reaches postcss');
 assert.equal(postcssPackage.dependencies.nanoid, '^3.3.20', 'PostCSS reaches nanoid');
 
 const remediatedVersions = {
-  astro: '7.4.1',
+  astro: '7.4.13',
   '@astrojs/markdown-remark': '7.3.4',
   '@astrojs/sitemap': '3.7.4',
   sharp: '0.35.5',
   svgo: '4.1.0',
-  vite: '8.3.5',
-  postcss: '8.5.31',
+  vite: '8.4.0',
+  postcss: '8.5.34',
   nanoid: '3.3.20',
 };
 
@@ -79,8 +79,8 @@ assert.match(remediationRecord, /not reproducible after a clean `npm ci`/);
 for (const advisory of ['GHSA-26w7-cxv4-gfx2', 'GHSA-376h-93r7-7g6f', 'GHSA-98hj-9722-w3j8', 'GHSA-mpr7-6m5w-76rw']) {
   assert.match(remediationRecord, new RegExp(advisory), `remediation record cites ${advisory}`);
 }
-assert.match(remediationRecord, /`astro@7\.4\.2` is the latest registry release, but its `engines\.node` is `>=22\.23\.4`/);
-assert.match(remediationRecord, /recorded production runtime is Node `v22\.23\.1`/);
+assert.match(remediationRecord, /`astro@7\.4\.13` is the current patched release/);
+assert.match(remediationRecord, /recorded production runtime is Node `v22\.23\.5`/);
 assert.match(remediationRecord, /declares the exact dependency `@astrojs\/prism: 4\.1\.1`/);
 assert.match(remediationRecord, /differ only in their `version` and `engines\.node` fields/);
 assert.match(remediationRecord, /package `overrides` entry therefore pins `@astrojs\/prism` to `4\.1\.0`/);
