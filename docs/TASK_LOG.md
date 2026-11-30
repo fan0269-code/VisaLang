@@ -2,6 +2,15 @@
 
 Updated: 2026-11-30
 
+## Content deduplication and practice-guide deepening — 2026-11-30
+
+- Scope: 16 guide files plus the audit record, committed as `e6f2e33`. This is the content-quality remediation against the AdSense "low value content" rejection. Advertising runtime stays `false`; no frontmatter, status, noindex, or ads flag changed; no new exam fact was added.
+- Paragraph-level duplicate scan across the 26 primary guides went from 8 exact-duplicate clusters to 0, and near-duplicate pairs (Jaccard ≥ 0.5) from 28 to 3 (remaining pairs are acceptable boundary variants). The shared A1 FAQ tail and identical 7-item decision-tools list on `goethe-a1-fees-by-country`, `goethe-a1-retake-policy`, and `goethe-a1-test-centers` were rewritten per page intent; the FAQ conflict answer on `german-family-reunion-language-requirement` was differentiated.
+- Eight practice guides were deepened from 364–523 to 605–871 words: `goethe-a1-listening-practice`, `goethe-a1-speaking-topics`, `goethe-a1-writing-practice`, `goethe-b1-listening-deep-dive`, `goethe-b1-speaking-topics`, `goethe-b1-writing-assessment`, `goethe-b1-mock-exam-routine`, and `goethe-b1-fees-and-booking`. Each gained a "how to run it daily" section and a "when the same miss keeps coming back" section. All exam facts in the new text restate each page's own existing statements; no fees, dates, eligibility, exemptions, accepted certificates, results, visa outcomes, or pass rates were added.
+- Source notes that were identical across pages (A1 sample HTML, B1 sample papers, the settlement statutory boundary on `germany-b1-citizenship-language-proof` / `germany-b1-settlement-citizenship-checklist` / `germany-b1-settlement-citizenship-timeline`, and the mission-pages sample on `goethe-a1-germany-family-reunion`) were reworded per page without changing facts.
+- Test-locked strings (German example sentences, answers, document names) are intact. Verification on Node v22.23.5: `node tests/germany-a1-cluster.test.js`, `node tests/germany-b1-cluster.test.js`, `node tests/content-integrity.test.js`, `npm test` (all suites), `npm run launch-check` (97 pages, 46/46, READY), `git diff --check` clean.
+- Independent review: the VisaLang Independent Auditor reviewed the 16-file scope read-only and returned PASS with findings `[]`; the report is `docs/CONTENT_DEDUP_AUDIT_2026-11-30.md`. Owner authorization and deployment remain separate gates; this entry does not submit or authorise an AdSense review.
+
 ## Day 6 evidence pack and operations status — 2026-11-30
 
 - Scope: repository documentation only. New file `docs/ADSENSE_RESUBMISSION_EVIDENCE_PACK_2026-11-30.md` and a new AdSense resubmission window section in `docs/OPERATIONS_STATUS.md`. No content, code, sitemap, advertising, or deployment change. `advertisingRuntimeEnabled` stays `false`.
