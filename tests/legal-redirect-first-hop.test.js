@@ -11,7 +11,7 @@ const config = JSON.parse(fs.readFileSync('vercel.json', 'utf8'));
 const astroConfig = fs.readFileSync('astro.config.mjs', 'utf8');
 const pathToRegexpPackage = JSON.parse(fs.readFileSync('node_modules/path-to-regexp/package.json', 'utf8'));
 
-assert.equal(pathToRegexpPackage.version, '6.3.0', 'route compiler matches the path-to-regexp release Vercel routing-utils uses');
+assert.equal(pathToRegexpPackage.version, '6.3.0', 'fixture pins the remediated path-to-regexp release; Vercel routing-utils 6.6.1 returns the 6.1.0 regexp, and all 37 redirect sources below compile identically on 6.1.0 and 6.3.0');
 assert.equal(Object.hasOwn(config, 'trailingSlash'), false, 'trailingSlash is omitted');
 assert.equal(config.cleanUrls, false, 'cleanUrls stays false');
 assert.match(astroConfig, /trailingSlash:\s*'always'/, 'Astro still builds trailing-slash directory URLs');

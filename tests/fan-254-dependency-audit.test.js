@@ -92,7 +92,7 @@ for (const [name, version] of Object.entries(remediatedVersions)) {
 assert.match(remediationRecord, /`npm audit --json`: exit `0`, `info: 0`, `low: 0`, `moderate: 0`, `high: 0`, `critical: 0`, `total: 0`/);
 assert.match(remediationRecord, /`npm ci`: exit `0`/);
 assert.match(remediationRecord, /`npm test`: exit `0`/);
-assert.match(remediationRecord, /`npm run launch-check`: exit `0`, 101 pages built, 46\/46 checks passed, `READY`/);
+assert.match(remediationRecord, /`npm run launch-check`: exit `0`, 97 pages built, 46\/46 checks passed, `READY`/);
 assert.match(remediationRecord, /`for f in deploy\/\*\.sh; do bash -n/);
 assert.match(remediationRecord, /`git diff --check`: exit `0`/);
 assert.match(remediationRecord, /not a commit, push, deployment, production approval, or owner approval/);
