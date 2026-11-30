@@ -1,7 +1,16 @@
 # VisaLang Operations Status
 
-Updated: 2026-08-21
+Updated: 2026-11-30
 Window: split Security/App production release and post-release reconciliation
+
+## AdSense resubmission window — 2026-11-30
+
+- **生产托管为 Vercel。** Day 1–4 的改动已通过 `e780688..b6627a3` 部署：astro 7.4.13 依赖安全升级（npm audit 0 漏洞）、23 篇非 primary 指南显式 `noindex: true` / `adsEligible: false`、8 个国家分类页 noindex 且不在 sitemap、`/about/` 与 `/editorial-policy/` 信任文案、公网复查 53 个 sitemap URL 且无广告脚本。本地另有 Day 4 审计修复（`3420718`）与 Day 5 清单文档（`01e3116`）两个 commit 待 push，均为 docs/tests 改动，不改变生成站点行为。
+- **独立审计两轮闭环。** Day 4 release 与 Day 5 checklist 均 round 1 FAIL 后修复、round 2 PASS（记录见 `docs/INDEPENDENT_REVIEW_DAY4_RELEASE_2026-11-30.md` 与 `docs/ADSENSE_ACCOUNT_CHECKLIST_AUDIT_2026-11-30.md`）。Agent 评审与 owner 授权、部署证据相互独立。
+- **技术门禁全绿。** Node v22.23.5：npm audit total 0、npm ci 333/334、npm test 全部套件、launch-check 97 页 46/46 READY、git diff --check 干净。
+- **广告运行时保持关闭。** `advertisingRuntimeEnabled: false`；隐私与 cookie 页描述与该状态一致；未新增任何跟踪、CMP 或广告集成。AdSense 批准前不开启。
+- **硬依赖在站长账户侧。** `docs/ADSENSE_ACCOUNT_CHECKLIST.md` 列出的 AdSense Policy Center、站点验证与 ads.txt、Auto ads 与页面排除、Privacy & messaging/CMP、Search Console 所有权、索引覆盖、sitemap、404/重定向链、Core Web Vitals 全部待站长本人核验；代理未且不得操作账户，未伪造任何账户截图或状态。
+- **证据包。** `docs/ADSENSE_RESUBMISSION_EVIDENCE_PACK_2026-11-30.md` 汇总时间线、审计判定、门禁与公网证据、one-vote-veto 自检与边界声明。整改降低显性风险但不保证 AdSense 批准；提交复审是 Day 7 的 owner gate。
 
 ## Decision at a glance
 

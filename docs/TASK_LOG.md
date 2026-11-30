@@ -2,6 +2,13 @@
 
 Updated: 2026-11-30
 
+## Day 6 evidence pack and operations status — 2026-11-30
+
+- Scope: repository documentation only. New file `docs/ADSENSE_RESUBMISSION_EVIDENCE_PACK_2026-11-30.md` and a new AdSense resubmission window section in `docs/OPERATIONS_STATUS.md`. No content, code, sitemap, advertising, or deployment change. `advertisingRuntimeEnabled` stays `false`.
+- The evidence pack collects the Day 1–5 remediation timeline, both independent-audit round-2 PASS records (`docs/INDEPENDENT_REVIEW_DAY4_RELEASE_2026-11-30.md`, `docs/ADSENSE_ACCOUNT_CHECKLIST_AUDIT_2026-11-30.md`), the technical gate numbers (npm audit total 0; npm ci 333/334; npm test all suites; launch-check 97 pages 46/46 READY; git diff --check clean), the public-web evidence (53 sitemap URLs; 23 non-primary guides and 8 country categories noindex and absent; no ad script on checked pages), the one-vote-veto self-check, and the owner hard dependencies from `docs/ADSENSE_ACCOUNT_CHECKLIST.md`.
+- `docs/OPERATIONS_STATUS.md` gains a 2026-11-30 window section recording the same state in operations form, including that two local commits (`3420718`, `01e3116`) are pending push and are docs/tests-only.
+- Boundary: this entry does not approve deployment, does not submit or authorise an AdSense review, and does not claim any account-side verification. The AdSense review submission on Day 7 remains an owner gate; remediation can reduce obvious risk but cannot guarantee approval.
+
 ## Day 5 account-side checklist and repo-side preparation — 2026-11-30
 
 - Scope: repository documentation only. New file `docs/ADSENSE_ACCOUNT_CHECKLIST.md` plus this log entry and a local Vault fallback record `docs/ADSENSE_ACCOUNT_CHECKLIST_OBSIDIAN_SYNC_2026-11-30.md`. Baseline for this window is `main` at `a8275bf` (the Day 4 window pushed `e780688..b6627a3` and deployed it on Vercel). No commit, push, deployment, AdSense application, account change, CMP integration, tracking code, or source/content edit. `advertisingRuntimeEnabled` stays `false`.

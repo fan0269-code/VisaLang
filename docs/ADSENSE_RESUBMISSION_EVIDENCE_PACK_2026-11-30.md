@@ -1,0 +1,58 @@
+# AdSense resubmission evidence pack — 2026-11-30
+
+Purpose: a single entry point for the owner before submitting the AdSense review request. It collects what was changed, what was independently verified, what is verified on the public web, and what remains an owner-side dependency. This pack is evidence, not approval: remediation can reduce obvious risk but cannot guarantee AdSense approval.
+
+## 1. Remediation timeline (all commits on origin/main ancestry)
+
+| Day | Window | Commits | State |
+| --- | --- | --- | --- |
+| Day 1 | Dependency security: astro 7.4.1 → 7.4.13, path-to-regexp 6.1.0 → 6.3.0, npm audit 2 → 0 vulnerabilities | `b500c68` | deployed |
+| Day 2 | Explicit `noindex: true` / `adsEligible: false` on all 23 non-primary guides (4 TestDaF starter-overview + 9 verification-pending, matching telc×4 and the 6 pending guides that already had them); 8 country category pages verified noindex and absent from sitemap | `b6627a3` | deployed |
+| Day 3 | Trust copy on `/about/` and `/editorial-policy/`; first manual spot-check record | `b6627a3` | deployed |
+| Day 4 | Vercel release `e780688..b6627a3` + public recheck record | `a8275bf` | deployed |
+| Day 4 audit fixes | 5 P2 corrections to the remediation record and two test assertions | `3420718` | local, pending push |
+| Day 5 | Owner account-side checklist (`docs/ADSENSE_ACCOUNT_CHECKLIST.md`) + audit records + Vault fallback sync record + TASK_LOG Day 5 entry | `01e3116` | local, pending push |
+| Day 6 | This evidence pack + OPERATIONS_STATUS update | pending | — |
+| Day 7 | Owner executes `docs/ADSENSE_ACCOUNT_CHECKLIST.md` and submits the AdSense review | — | owner gate |
+
+## 2. Independent audit verdicts
+
+The VisaLang Independent Auditor (charter: `docs/VISALANG_INDEPENDENT_AUDITOR_AGENT.md`) reviewed each window read-only. Both reviews closed PASS on round 2:
+
+- **Day 4 release** — `docs/INDEPENDENT_REVIEW_DAY4_RELEASE_2026-11-30.md`: round 1 FAIL with 5 P2 findings (severity label for GHSA-mh32-jxcr-mh9f, stale 2026-10-23 verification counts presented as the 7.4.13 record, a test message claiming path-to-regexp 6.3.0 is what Vercel returns, a missing GHSA-9wv6-86v2-598j record, and a wrong sitemap-removal mechanism sentence). Round 2 re-review (2026-11-30): **PASS**, `agent_review_status: pass`, findings `[]`.
+- **Day 5 checklist** — `docs/ADSENSE_ACCOUNT_CHECKLIST_AUDIT_2026-11-30.md`: round 1 FAIL with 3 P1 and 6 P2 findings (wrong country-category URLs that made a 404 look like a passing noindex page, a wrong Search Console removal instruction, a pre-written PASS line in TASK_LOG, tool pages wrongly described as absent from the sitemap, a miscounted account-side list, an unsourced CMP claim, a wrong AdSense entry URL, and a count error). Round 2 re-review (2026-11-30): **PASS**, findings `[]`.
+
+Owner authorization and deployment evidence are separate from Agent review in both reports. Neither audit approves a commit, push, deployment, account change, AdSense submission, or any individual visa/exam/admission outcome.
+
+## 3. Technical gates (Node v22.23.5, run for the current pin)
+
+- `npm audit --json`: exit 0; info 0, low 0, moderate 0, high 0, critical 0, total 0
+- `npm ci`: exit 0; 333 packages added, 334 audited, no engine warnings
+- `npm test`: exit 0; entry suite plus 28 required suite files passed
+- `npm run launch-check`: exit 0; 97 pages built, 46/46 checks passed, READY
+- `git diff --check`: exit 0
+
+Record: `docs/security/DEPENDENCY_REMEDIATION_2026-10-23.md` (2026-11-30 verification section; the 2026-10-23 section is preserved as the earlier record).
+
+## 4. Public-web evidence (read-only, 2026-11-30, apex on Vercel)
+
+- `/`, `/ads.txt`, `/robots.txt`, `/sitemap-index.xml`, `/sitemap-0.xml`, `/privacy-policy/`, `/cookie-policy/` returned HTTP 200; `www` returned 301 to the apex; a missing path returned 404 with `noindex,follow`.
+- `sitemap-0.xml` contains 53 URLs. The 23 non-primary guides (15 `verification-pending` + 8 `starter-overview`) render `noindex,follow` and are absent from the sitemap. The 8 country category pages (`/guides/category/<country>/`) return 200 with `noindex,follow` and are absent from the sitemap. Mechanism: noindex pages keep self-canonicals; `scripts/enrich-sitemap-lastmod.js` removes noindex+canonical URLs from the sitemap.
+- Tool pages are intentionally indexable, are in the sitemap, and load no ad script. No checked page contains `adsbygoogle`/`googlesyndication`. Top-level paths such as `/uk/` are not category pages; they return 404, whose document also emits `noindex,follow`, so status checks must read the HTTP code, not the robots tag alone.
+
+Records: TASK_LOG Day 4 and Day 5 entries; `docs/MANUAL_SPOT_CHECK_2026-11-30.md` for the first manual spot check.
+
+## 5. One-vote-veto self-check (from `docs/ADSENSE_CONTENT_STANDARDS_AND_REMEDIATION_SPEC.md`)
+
+- No fabricated authors or credentials: all 49 English guides and the 8 Chinese records use the author string `VisaLang Editorial team` with role-based `reviewedByRole`; no invented person, qualification, or endorsement.
+- No bulk pending→reviewed flip: the 15 `verification-pending` guides keep that status with the explicit `noindex: true` / `adsEligible: false` pair.
+- No ads on immature pages: the 23 non-primary guides, 8 country categories, 5 commercial placeholders, legal pages, and 404 do not load the advertising runtime; `advertisingRuntimeEnabled` stays `false` in `src/data/site.ts`.
+- No unconfirmed prices or service claims on commercial pages: no confirmed price, no payment, no delivery, no review-acceptance workflow.
+
+## 6. Owner hard dependencies (only the site owner can do these)
+
+Every account-side item in `docs/ADSENSE_ACCOUNT_CHECKLIST.md`: AdSense Policy Center, site verification and ads.txt authorization, Auto ads and manual ad-unit state, page exclusions, Privacy & messaging / CMP status, Search Console ownership, index coverage for the 23 noindex guides and 8 category pages, sitemap status, 404 and redirect-chain health, Core Web Vitals, and confirmation that no automatic ad serves on noindex/thin/legal/404/commercial pages. No account screenshot or status has been fabricated; all of these are unverified until the owner reports them.
+
+## 7. Boundary
+
+This pack is evidence only. It does not approve deployment, does not submit or authorise an AdSense review, and does not claim any account-side verification. Commit, push, deployment, and any external account action remain separate owner-authorisation gates. `advertisingRuntimeEnabled` stays `false` until AdSense approval is granted.
