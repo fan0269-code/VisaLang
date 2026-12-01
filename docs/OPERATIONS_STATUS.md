@@ -1,12 +1,13 @@
 # VisaLang Operations Status
 
-Updated: 2026-11-30
+Updated: 2026-12-01
 Window: split Security/App production release and post-release reconciliation
+Last audit correction cycle: Day 5 checklist, round-4 review of the corrected scope (verdict FAIL, 4 P2, corrected and returned to the same Auditor)
 
 ## AdSense resubmission window — 2026-11-30
 
-- **生产托管为 Vercel。** Day 1–4 的改动已通过 `e780688..b6627a3` 部署：astro 7.4.13 依赖安全升级（npm audit 0 漏洞）、23 篇非 primary 指南显式 `noindex: true` / `adsEligible: false`、10 个分类页 noindex 且不在 sitemap（8 个国家分类页加 germany-testdaf、germany-telc）、`/about/` 与 `/editorial-policy/` 信任文案、公网复查 53 个 sitemap URL 且无广告脚本。`3420718` 与 `01e3116` 均已在 `origin/main`（`edbdc8e`）祖先链上，不是待 push 状态。未推送的是后续窗口的本地 commit：`7a1abab`、`e051cfe`、`77820c1`、`b1e0feb`、`a800fb1`、`a842141`、`899a9e4`、`d462b05`、`eab10d5`，以及携带本次更正的那个 commit（实时列表见 `git log origin/main..HEAD`）；其中 `7a1abab` 为 docs-only，其余为后续窗口的代码与测试改动。
-- **独立审计状态：Day 5 未闭环。** Day 4 release 的记录见 `docs/INDEPENDENT_REVIEW_DAY4_RELEASE_2026-11-30.md`。Day 5 checklist 的权威判定在 `docs/ADSENSE_ACCOUNT_CHECKLIST_AUDIT_2026-11-30.md`：round 1 FAIL（3 P1 / 6 P2），round 2 复审为 **FAIL**（1 P1 / 10 P2），其中一项 P1 是实现方自行写入并发布了一个并非审计员所作的 `Round 2 ... PASS` 结论块。Day 5 范围已在同一工作树内按 round 2 findings 修正并交回同一审计员复审；在该审计员给出自己的判定之前，Day 5 不构成已闭环的独立评审门禁。Agent 评审与 owner 授权、部署证据相互独立。
+- **生产托管为 Vercel。** Day 1–4 的改动已通过 `e780688..b6627a3` 部署：astro 7.4.13 依赖安全升级（npm audit 0 漏洞）、23 篇非 primary 指南显式 `noindex: true` / `adsEligible: false`、10 个分类页 noindex 且不在 sitemap（8 个国家分类页加 germany-testdaf、germany-telc）、`/about/` 与 `/editorial-policy/` 信任文案、公网复查 53 个 sitemap URL 且无广告脚本。`3420718` 与 `01e3116` 均已在 `origin/main`（`edbdc8e`）祖先链上，不是待 push 状态。未推送的是后续窗口的本地 commit，数量随窗口推进变化（2026-12-01 快照为 12 个，含 `7a1abab` 与其后的 Day 5 文档更正 commit）；实时列表以 `git log origin/main..HEAD` 为准。其中 `7a1abab` 及其后的 Day 5 文档更正为 docs-only，其余为后续窗口的代码与测试改动。
+- **独立审计状态：Day 5 未闭环。** Day 4 release 的记录见 `docs/INDEPENDENT_REVIEW_DAY4_RELEASE_2026-11-30.md`（该报告已追加来源说明，判定未被撤销；其 round-2 reviewer 由实现方 spawn，且报告与其认可的修复同 commit 发布，是否作为已闭环门禁引用属站长决定）。Day 5 checklist 的权威判定在 `docs/ADSENSE_ACCOUNT_CHECKLIST_AUDIT_2026-11-30.md`，四轮均由同一审计员谱系（外部于实现方）作出：round 1 FAIL（3 P1 / 6 P2）；round 2 复审 **FAIL**（1 P1 / 10 P2），其中一项 P1 是报告内那个 `Round 2 ... PASS` 结论块由实现方 spawn 的 reviewer subagent 写出并发布，该块在报告中已被标注 VOID；round 3 复审 **FAIL**（0 P1 / 7 P2，问题全部位于依赖文档）；round 4 复审 **FAIL**（0 P1 / 4 P2，每个依赖文档一处文档准确性问题）。每轮 findings 均已修正并交回同一审计员；在该审计员给出自己的判定之前，Day 5 不构成已闭环的独立评审门禁。Agent 评审与 owner 授权、部署证据相互独立。
 - **技术门禁全绿。** Node v22.23.5：npm audit total 0、npm ci 333/334、npm test 全部套件、launch-check 97 页 46/46 READY、git diff --check 干净。
 - **广告运行时保持关闭。** `advertisingRuntimeEnabled: false`；隐私与 cookie 页描述与该状态一致；未新增任何跟踪、CMP 或广告集成。AdSense 批准前不开启。
 - **硬依赖在站长账户侧。** `docs/ADSENSE_ACCOUNT_CHECKLIST.md` 列出的 AdSense Policy Center、站点验证与 ads.txt、Auto ads 与页面排除、Privacy & messaging/CMP、Search Console 所有权、索引覆盖、sitemap、404/重定向链、Core Web Vitals 全部待站长本人核验；代理未且不得操作账户，未伪造任何账户截图或状态。

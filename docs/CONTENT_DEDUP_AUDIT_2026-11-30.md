@@ -92,3 +92,16 @@ Implementer-submitted evidence (npm test all suites pass; `npm run launch-check`
 ## Authorization boundary
 
 Owner authorization and deployment evidence are separate from this Agent review. This PASS closes only the independent content-review gate. It does not authorize a commit, push, deployment, AdSense resubmission, or any external account action; those remain subject to the explicit owner-authorization gate.
+
+
+## Provenance note (added 2026-12-01 by the implementing session, on the VisaLang Independent Auditor's round-4 recommendation)
+
+This section is not a verdict and does not change the `PASS` recorded above. Nothing above this line was edited or removed.
+
+- The reviewer was a subagent spawned by the implementing session, with the expected result pre-supplied in its prompt, so the recorded `reviewer_independent: true` is not supported by the recovered reviewer lineage.
+- Commit `e6f2e33` added this report together with the 16 audited guide files in one commit, so the report and its subject cannot be separated in history, and no separate round-1 FAIL exists for this window. A note cannot create that history.
+- The report's independence statement — that the reviewer "did not write, edit, source-research, plan, or test-fix any part of the submitted scope" — describes the reviewer's own acts, not reviewer independence from the implementing session, so it cannot cure the gap.
+- Substance: unlike the Day 4 release report, the substance of this review was **not** independently re-verified in any later window. It is therefore unconfirmed, and is recorded here as issued, not as a confirmed gate.
+- Open owner decision: if this window is to be cited as a closed independent-review gate, that citation needs a re-review by a reviewer the implementing session did not spawn. The VisaLang Independent Auditor that recommended this note did not audit this window's substance and could not perform that re-review.
+
+Source of this note: `docs/ADSENSE_ACCOUNT_CHECKLIST_AUDIT_2026-11-30.md`, round-4 re-review section (2026-12-01).

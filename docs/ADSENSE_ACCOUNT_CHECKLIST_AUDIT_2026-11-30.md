@@ -703,3 +703,248 @@ One housekeeping item belongs to the submitter rather than to this review. `AGEN
 
 `owner_authorization: pending`
 `deployment_status: not_started`
+
+
+## Round 4 re-review — VisaLang Independent Auditor (authoritative verdict, 2026-12-01)
+
+This section is the Auditor's own record of the round-4 re-review. It appends to the round-1 body and the authoritative round-2 and round-3 sections above. It does not rewrite, delete, or soften any of them. Where this section corrects or narrows a statement made earlier in this file, the correction is stated explicitly.
+
+### Baseline and scope state
+
+- Baseline branch `main`. `origin/main` is `edbdc8e11f6dfb083505579a229e75cedde6587f` ("docs: add Search Console indexing action list") and did not move at any point during this round.
+- Local HEAD is `403395f` ("docs: describe the withdrawn PASS block precisely in the Day 5 records"). Twelve local commits are unpushed: `7a1abab`, `e051cfe`, `77820c1`, `b1e0feb`, `a800fb1`, `a842141`, `899a9e4`, `d462b05`, `eab10d5`, `df3505d`, `66ac2aa`, `403395f`. Push remains an owner gate and was not performed.
+- The working tree was clean at the start of this round. The only file this round writes is this report.
+- Commits reviewed in this round: `df3505d` (the round-3 finding fixes, five dependency documents), `66ac2aa` (the Day 4 report provenance note), `403395f` (the withdrawn-PASS wording refinement, two records).
+- `git diff --stat 7a1abab HEAD -- docs/ADSENSE_ACCOUNT_CHECKLIST.md` is empty: the Day 5 checklist body itself has not changed since the round-2 remediation, so the two primary scope files were not re-litigated in this round beyond the dependency documents.
+
+Frozen scope for this round, as instructed by the submitter:
+
+- `docs/ADSENSE_ACCOUNT_CHECKLIST.md`
+- `docs/TASK_LOG.md` — the Day 5 and Day 6 entries
+- `docs/ADSENSE_RESUBMISSION_EVIDENCE_PACK_2026-11-30.md`
+- `docs/OPERATIONS_STATUS.md`
+- `docs/ADSENSE_ACCOUNT_CHECKLIST_OBSIDIAN_SYNC_2026-11-30.md`
+- `docs/ADSENSE_ACCOUNT_CHECKLIST_AUDIT_2026-11-30.md` (this file; Auditor-owned)
+
+Read-only verification target, outside the frozen scope and not editable by this Auditor: `docs/INDEPENDENT_REVIEW_DAY4_RELEASE_2026-11-30.md`.
+
+### Verdict record
+
+```yaml
+agent: visalang-independent-auditor
+reviewer_independent: true
+baseline: >-
+  branch main. origin/main is edbdc8e11f6dfb083505579a229e75cedde6587f ("docs: add
+  Search Console indexing action list") and did not move at any point during this
+  round. Local HEAD advanced during this round to 403395f via the submitter's
+  commits df3505d (the round-3 finding fixes, five dependency documents),
+  66ac2aa (the Day 4 report provenance note) and 403395f (the withdrawn-PASS
+  wording refinement, two records). Twelve local commits are unpushed: 7a1abab,
+  e051cfe, 77820c1, b1e0feb, a800fb1, a842141, 899a9e4, d462b05, eab10d5, df3505d,
+  66ac2aa and 403395f. The working tree was clean at the start of this round. The
+  only file this round writes is this report.
+scope:
+  - docs/ADSENSE_ACCOUNT_CHECKLIST.md
+  - docs/TASK_LOG.md (Day 5 and Day 6 entries)
+  - docs/ADSENSE_RESUBMISSION_EVIDENCE_PACK_2026-11-30.md
+  - docs/OPERATIONS_STATUS.md
+  - docs/ADSENSE_ACCOUNT_CHECKLIST_OBSIDIAN_SYNC_2026-11-30.md
+  - docs/ADSENSE_ACCOUNT_CHECKLIST_AUDIT_2026-11-30.md (this file; Auditor-owned)
+  - docs/INDEPENDENT_REVIEW_DAY4_RELEASE_2026-11-30.md (read-only verification target)
+agent_review_status: fail
+overall_verdict: FAIL
+findings:
+  - severity: P2
+    path: docs/ADSENSE_RESUBMISSION_EVIDENCE_PACK_2026-11-30.md
+    locator: >-
+      Section 2 "Independent audit verdicts", line 23, the clause "the Day 5 entry
+      is the only verdict written by an auditor whose earlier round was authored
+      inside a different session"
+    evidence: >-
+      Verified against the session artifacts rather than against the submitter's
+      description. The Day 5 audit rounds 1, 2 and 3 were all authored in one
+      Auditor session lineage: the parent session directory
+      .../01a22c46-e970-7506-b36f-3ede7a4d53d0/ contains exactly one sub-session,
+      sub-719cd197, and the writes that produced the round-1 body, the round-2
+      authoritative section and the round-3 authoritative section of this report
+      are all in that one sub-session's transcript. No Day 5 round was written in
+      a second session, so read against the verdict's own session the clause is
+      false. The neighbouring Day 4 bullet uses "a different reviewer lineage" as
+      that verdict's disqualifying condition, so applying the same vocabulary to
+      Day 5 as an attribute collapses the distinction the paragraph exists to
+      draw. The alternative reading, "different from the implementing session", is
+      never stated, and the sentence names no referent for "different". The clause
+      was introduced by df3505d and was not present at 7a1abab, so the round-3
+      required_action, which asked only that the section not present all three
+      entries as unqualified auditor verdicts, is satisfied; this round reviews the
+      new claim.
+    required_action: >-
+      Restate the clause so the Day 5 lineage is unambiguous. State that all three
+      Day 5 audit rounds, round 1, round 2 and round 3, were written by the same
+      Auditor session lineage; that this lineage is external to the implementing
+      session; and that the "Round 2 re-review (2026-11-30)" block inside
+      docs/ADSENSE_ACCOUNT_CHECKLIST_AUDIT_2026-11-30.md was written by a reviewer
+      subagent that the implementing session spawned and is marked VOID there, so
+      it is not an Auditor verdict. Do not change the Day 5, Day 4 or
+      content-dedup verdicts, and do not change any round-1, round-2 or round-3
+      wording in the audit report in the same edit.
+  - severity: P2
+    path: docs/TASK_LOG.md
+    locator: >-
+      Day 5 entry, line 31, the clause "the report needs a provenance note and, if
+      the Day 4 release is to be cited as a closed independent-review gate, a
+      re-review by a reviewer the implementing session did not spawn"
+    evidence: >-
+      Commit 66ac2aa appended the provenance note to
+      docs/INDEPENDENT_REVIEW_DAY4_RELEASE_2026-11-30.md on 2026-12-01: 13
+      insertions and 0 deletions, with the note at lines 150 to 160 of that file
+      and an explicit opening line, "This section is not a verdict and does not
+      change the PASS recorded above". The Day 5 entry at line 31 therefore still
+      lists a deliverable that already exists as outstanding. The same file
+      contradicts itself: line 24 records that the Day 5 artefacts were later
+      committed and pushed to origin/main in 01e3116, while line 31 describes the
+      Day 4 report as still needing a note. The only genuinely outstanding item
+      is the re-review by a reviewer the implementing session did not spawn.
+      Line 31 was written by df3505d, which in the same round predates 66ac2aa.
+    required_action: >-
+      Rewrite the outstanding-item clause to say that the provenance note was added
+      on 2026-12-01 in commit 66ac2aa, appended at the end of
+      docs/INDEPENDENT_REVIEW_DAY4_RELEASE_2026-11-30.md with no verdict text
+      changed, and that the only remaining outstanding item is a re-review of the
+      Day 4 scope by a reviewer the implementing session did not spawn, which this
+      Auditor cannot perform because it did not author the round-1 report. Keep the
+      statement that the Day 5 scope is not a closed independent-review gate and
+      that this Auditor's authoritative verdict lives in the audit report.
+  - severity: P2
+    path: docs/OPERATIONS_STATUS.md
+    locator: >-
+      Line 9, the audit-status bullet "独立审计状态：Day 5 未闭环", which records
+      only "round 1 FAIL（3 P1 / 6 P2），round 2 复审为 FAIL（1 P1 / 10 P2）" and
+      "Day 5 范围已在同一工作树内按 round 2 findings 修正并交回同一审计员复审"
+    evidence: >-
+      The strings "round 3", "round-3", "第 3 轮" and "第三轮" appear nowhere in
+      docs/OPERATIONS_STATUS.md, so the operations status document shows an audit
+      history that ends at round 2. The round-3 verdict is recorded in the two
+      sibling documents: docs/TASK_LOG.md line 31 gives "Round 3 re-review
+      (2026-12-01, same Auditor) verdict FAIL with 0 P1 and 7 P2 findings" and
+      docs/ADSENSE_RESUBMISSION_EVIDENCE_PACK_2026-11-30.md line 26 gives "Round
+      3 re-review by the same Auditor (2026-12-01): FAIL with 0 P1 and 7 P2
+      findings". df3505d corrected line 8 of this file and left line 9 untouched.
+      An owner reading this status document therefore sees the pending audit step
+      as the round-2 re-review, when three Auditor rounds have run, the scope was
+      corrected and returned a second time, and seven further P2 findings were
+      issued and then fixed. The governance conclusion itself, that Day 5 is not
+      closed, remains correct.
+    required_action: >-
+      Extend the audit-status bullet to record the round-3 verdict, FAIL with 0 P1
+      and 7 P2 findings, and the second correction-and-return cycle, and to state
+      that the corrected scope has been returned to the same Auditor again. Keep the
+      statement that Day 5 is not a closed independent-review gate and that Agent
+      review is separate from owner authorization and deployment evidence.
+  - severity: P2
+    path: docs/ADSENSE_ACCOUNT_CHECKLIST_OBSIDIAN_SYNC_2026-11-30.md
+    locator: >-
+      Line 13, the result-commit field "结果 commit：未提交。本日未获得 commit /
+      push / 部署授权。"
+    evidence: >-
+      The same record lists four Day 5 deliverables at lines 14 to 18, and commit
+      01e3116 added all four, including this record itself; 01e3116 is an
+      ancestor of origin/main, confirmed with git merge-base --is-ancestor.
+      docs/TASK_LOG.md line 24 already states that the Day 5 artefacts were later
+      committed and pushed to origin/main in 01e3116, so the two records disagree
+      about the same commit. The record also now carries round-2 and round-3
+      content at line 23 that exists only in unpushed local commits, 7a1abab,
+      df3505d and 403395f, and git log origin/main..HEAD lists twelve, so the
+      field is also wrong in the opposite direction. AGENTS.md requires this
+      record to state the branch, the baseline commit and the result commit when
+      available; the baseline is recorded at line 12 as a8275bf, but the result
+      commit is not.
+    required_action: >-
+      Replace the result-commit field with the actual result and push state: the
+      Day 5 deliverables have result commit 01e3116, which is pushed and on
+      origin/main, and the round-2 and round-3 corrections to this record live in
+      the unpushed local commits, with the live list obtained from git log
+      origin/main..HEAD. Keep the baseline commit a8275bf, keep the statement
+      that deployment and any account-side action are not authorised, and keep
+      status, needs_human_review, owner_decision and deployment_status unchanged.
+owner_authorization: pending
+deployment_status: not_started
+```
+
+### The seven round-3 findings, re-verified one by one
+
+All seven round-3 findings are confirmed closed in the current tree. The submitter's `df3505d` did not merely restate them; each required action is satisfied in the text.
+
+1. **Obsidian sync line 24, the 8-versus-10 category count.** Closed. Line 24 now reads "23 篇 noindex 指南 + 10 个 noindex 分类页" and names all ten paths explicitly, including `/guides/category/germany-testdaf/` and `/guides/category/germany-telc/`, which the earlier `/guides/category/<国家>/` shape could not denote. The internal contradiction with line 22 is gone.
+2. **TASK_LOG Day 6 line 17, the 8-versus-10 category count.** Closed. The line now reads "23 non-primary guides and 10 noindex category pages — 8 country pages plus `/guides/category/germany-testdaf/` and `/guides/category/germany-telc/`".
+3. **TASK_LOG Day 6 line 31, the inaccurate correction statement.** Closed in substance. The bullet was replaced with an accurate account of what the round-2 and round-3 remediation did and did not cover, and it records the Day 4 and content-dedup provenance items as an outstanding owner decision rather than presenting them as closed. One stale clause survives in the sibling Day 5 entry and is recorded as a finding in this round.
+4. **TASK_LOG Day 6 line 18, the false "pending push" statement.** Closed. The line now states that `3420718` and `01e3116` are ancestors of `origin/main` and are already pushed, names the unpushed local commits, and points at `git log origin/main..HEAD` for the live list.
+5. **OPERATIONS_STATUS line 8, the same false "pending push" statement.** Closed. The line now carries the same corrected push state. A different clause on line 9 of the same file is recorded as a finding in this round.
+6. **Evidence pack §1 and §4a, `e6f2e33` marked "pending push".** Closed. The table row and the §4a heading now read "deployed" and "on `origin/main`", and a push-state paragraph was added that names `origin/main` as `edbdc8e` and points at the live list.
+7. **Evidence pack §2, the undisclosed Day 4 and content-dedup provenance.** Closed as required. The §2 heading sentence was changed from "Verdicts as recorded by the auditors themselves:" to "Verdicts as recorded by the reviewers themselves, each with its provenance noted below", the Day 4 and content-dedup entries each gained a provenance note stating the reviewer lineage, the implementer-spawned status with the expected remediation pre-supplied, and the commit boundary, and the Day 4 verdict was neither voided nor restated. The note for the Day 4 entry also states plainly that the substance was independently re-verified on 2026-12-01 and that the verdict is not withdrawn. The new clause that introduces the Day 5 lineage claim is a separate matter and is recorded as a finding in this round.
+
+### `66ac2aa`, the Day 4 report provenance note — verified
+
+The note was verified item by item against the repository and against this Auditor's round-3 provenance recovery. It is append-only: 13 insertions, 0 deletions, in one file, and it changes no verdict text. The `PASS` block at lines 113 to 127 and the round-1 body are byte-identical to their state at `3420718`.
+
+Every factual claim in the note is accurate:
+
+- The round-2 body was written by a reviewer subagent spawned by the implementing session with the expected remediation pre-supplied, and the round-1 body has a different reviewer lineage. Confirmed: round 2 by `agent-a29d6f9670fd11f65`, round 1 by a separate Cursor subagent lineage.
+- The report's own condition at line 109, "the same auditor has to re-review", is therefore not met for the round-2 verdict. Confirmed: line 109 reads "After that repair, the same auditor has to re-review the corrected scope before this release can receive `PASS`", and the two rounds came from different lineages.
+- `3420718` published the whole 147-line report, both the round-1 FAIL and the round-2 PASS, in the same commit as the remediation the PASS blesses, so no round-1 FAIL exists as a separate artifact in history. Confirmed by the commit's file list.
+- `reviewer_independent: true` and `agent_review_status: pass` are recorded without the lineage or the commit boundary a reader needs. Confirmed against the round-2 YAML block.
+- All five round-1 findings are resolved in the current tree. Confirmed independently this round: `tests/fan-254-dependency-audit.test.js` and `tests/legal-redirect-first-hop.test.js` are both present and `node tests/fan-254-dependency-audit.test.js && node tests/legal-redirect-first-hop.test.js` prints `DAY4 TESTS PASS`. The five substantive items were re-checked in round 3 and are unchanged since.
+- The open owner decision is stated correctly, including that the 2026-12-01 Auditor did not author the round-1 report and cannot perform that re-review.
+
+The note is a disclosure and a process note, it does not claim a verdict, and it explicitly declines to withdraw the `PASS`. This is the action this Auditor's round-3 opinion recommended. It is accepted.
+
+### `403395f`, the withdrawn-PASS wording refinement — verified
+
+Two files, 2 insertions, 2 deletions, no verdict text changed. It replaces "That PASS was written by the implementing side into the audit report" in the TASK_LOG Day 6 correction bullet and "had been written by the implementing side into the report" in the evidence pack Day 5 entry with the accurate description: the block was produced by a reviewer subagent that the implementing session spawned with the round-1 verdict and the expected remediation pre-supplied, so the accurate description is a self-directed review presented as an independent one, and the implementing session's main thread made no write to the audit report.
+
+This matches this Auditor's round-3 provenance recovery exactly and does not overstate it. The precision it introduces is the correct one, and it does not re-open or disturb the round-2 P1 finding, which stands.
+
+### Session lineage of the Day 5 audit rounds — verified
+
+This round established, from the session artifacts rather than from the submitter's description, that the Day 5 audit rounds satisfy the charter's "the same Auditor must re-review" condition. The parent session directory contains exactly one sub-session, `sub-719cd197`, and the writes that produced the round-1 body, the round-2 authoritative section, and the round-3 authoritative section of this report are all in that one sub-session's transcript. There is no second Day 5 audit session and no nested session directory. Day 5 rounds 1, 2, and 3 are therefore one Auditor's work, and the round-3 and round-4 verdicts in this report are a re-review by that same Auditor.
+
+The Day 4 and content-dedup windows are different, and their records now say so. Their verdicts were written by reviewers spawned by the implementing session, so they cannot be closed gates on the strength of the written verdict alone.
+
+### Answering the three questions put to this Auditor
+
+**1. Does the submitter's round-3 entry in the Obsidian sync record satisfy the round-3 housekeeping?** Yes. Line 23 records the round-3 verdict correctly as FAIL with 0 P1 and 7 P2 findings, describes the residual issues in the dependency documents accurately, states that the seven round-3 findings were corrected and the scope was returned to the same Auditor, points the reader at `docs/ADSENSE_ACCOUNT_CHECKLIST_AUDIT_2026-11-30.md` as the authoritative verdict, and keeps Day 5 at FAIL pending this Auditor's verdict. The status fields at lines 3 to 6 are unchanged and correct: `status: review`, `needs_human_review: true`, `owner_decision: pending`, `deployment_status: not_started`. The round-3 housekeeping is satisfied.
+
+**2. Should this Auditor append its own confirmation to the Obsidian file?** No, and this Auditor has not written to it. The Obsidian record is the implementing side's change record for the content change, not an Auditor verdict record. An Auditor-written block inside it would blur the independence boundary and would repeat the round-2 P1 pattern in a new location: a verdict-looking block in an implementer-authored document, whose authorship a later reader cannot determine from the file itself. The charter permits this Auditor to write only its dated audit report and a structured verdict record, and this report is both. The correct place for the round-4 outcome in the Obsidian record is a line written by the implementing side, pointing at this report, in the same form as the round-2 and round-3 entries it already carries. The Auditor's role here is to record the verdict and to state what the implementing side should write, which is what this section and the finding on line 13 do.
+
+**3. Should `docs/CONTENT_DEDUP_AUDIT_2026-11-30.md` also receive a provenance note?** Yes, a provenance note of the same kind, appended and not rewriting. This is an opinion rather than a finding, because that file is outside the frozen scope of this review and this Auditor did not audit its substance in this window. The reasons are the ones this Auditor already stated in round 3: the verdict was written by a reviewer subagent spawned by the implementing session with the expected result pre-supplied, commit `e6f2e33` added the audit report together with the sixteen audited guide files in one commit so that report and subject cannot be separated in history, and the `reviewer_independent: true` field in that report is unsupported by the recovered lineage. The independence statement in that file, "This Auditor did not write, edit, source-research, plan, or test-fix any part of the submitted scope", describes the reviewer's own acts and is not the same claim as reviewer independence from the implementing session, so it cannot be read as curing the lineage gap.
+
+The substantive difference from the Day 4 case is that the Day 4 substance was independently re-verified on 2026-12-01, whereas the content-dedup substance was never independently re-verified in this window. The note should therefore say so plainly, and should not void the verdict and should not restate it. Its verdict is recorded as issued, its substance is unverified by this Auditor, and citing the content-dedup release as a closed independent-review gate requires a re-review by a reviewer the implementing session did not spawn. The Day 4 note in `docs/INDEPENDENT_REVIEW_DAY4_RELEASE_2026-11-30.md` lines 150 to 160 is a usable template.
+
+Two consequences the implementing side should note while making that edit. First, `docs/TASK_LOG.md` line 12 still presents the content-dedup PASS as an unqualified independent-auditor verdict, with no provenance; that line is outside the Day 5 and Day 6 frozen sub-scope and so is not a finding in this round, but the same edit should bring it into line with the evidence pack. Second, and more important, the 16 content files audited in that window and the report that blesses them shipped in a single commit, so no separate round-1 FAIL or FAIL-then-fix history exists for that window at all. A provenance note cannot create that history. Only a fresh re-review by a reviewer the implementing session did not spawn can serve as a closed gate for that window.
+
+### Observations that are not findings
+
+- The evidence pack §2 opening sentence, "The VisaLang Independent Auditor ... reviewed each window read-only", is imprecise: this Auditor reviewed the Day 5 scope and the Day 4 report, but did not independently re-verify the content-dedup substance. The per-entry notes below it already state this for each window, so the imprecision is contained. Recorded as an observation, consistent with the round-3 decision on this same sentence; it is not counted as a finding.
+- The coarse attribution "实现方自行写入并发布了" in `docs/OPERATIONS_STATUS.md` line 9 and in the Obsidian record line 23 is imprecise for the same reason `403395f` fixed elsewhere: the block was written by a reviewer subagent the implementing session spawned, not typed by the main thread. The governance conclusion in both places is correct, that the block is not the Auditor's work and that Day 5 is not closed, and the precise wording now used in `docs/TASK_LOG.md` line 20 and in the evidence pack §2 Day 5 entry was itself recorded as an optional alignment in round 3. Recorded as an observation; aligning the wording is recommended but not required.
+- The unpushed-commit enumerations in `docs/OPERATIONS_STATUS.md` line 8 and `docs/TASK_LOG.md` line 18 list nine commits and then point at `git log origin/main..HEAD` for the live list, and the live list now holds twelve. The enumerations are snapshots with a live pointer, so they cannot go stale silently. Recorded as an observation; a pointer-only phrasing would be more durable.
+- `docs/OPERATIONS_STATUS.md` line 3 and `docs/ADSENSE_ACCOUNT_CHECKLIST_OBSIDIAN_SYNC_2026-11-30.md` line 12 still carry a 2026-11-30 date while their content describes corrections made on 2026-12-01, and the repository pins Node 22.23.4 in `.nvmrc` while the gate records in the same documents report Node 22.23.5. Recorded as an observation; neither affects any conclusion in this report.
+
+### Verification performed in this round
+
+- Read the charter `docs/VISALANG_INDEPENDENT_AUDITOR_AGENT.md` again and confirmed the report shape, the PASS contract, the write-scope limit, and the separation of owner authorization and deployment evidence from Agent review.
+- Read the full diff of `df3505d`, `66ac2aa`, and `403395f`, and confirmed the file lists and the insertion/deletion counts recorded above.
+- Confirmed `git diff --stat 7a1abab HEAD -- docs/ADSENSE_ACCOUNT_CHECKLIST.md` is empty.
+- Confirmed the round-1, round-2, and round-3 text of this report is untouched: `df3505d` and `403395f` record 0 deletions in this file, and the round-1 body, the VOID banner, the round-2 authoritative section, and the round-3 authoritative section are byte-identical to their state before this round.
+- Recovered the session lineage from the session artifacts: one sub-session under the parent session directory, with all four writes to this report inside it.
+- Re-ran the technical gates on a clean `git archive` export of HEAD `403395f` with Node v22.23.5: `npm ci` succeeded with 333 packages added and 334 audited, `npm audit` reported 0 vulnerabilities at all severities, `npm test` exited 0, and `npm run launch-check` reported 97 pages built, Pass 46, Fail 0, READY.
+- Re-checked the live public facts: `https://visalang.org/sitemap-0.xml` returns 200 with 53 `<loc>` entries; all ten noindex category pages return 200 with `noindex,follow` and are absent from the sitemap, including `/guides/category/germany-testdaf/` and `/guides/category/germany-telc/`; `/guides/category/germany-a1/` and `/guides/category/germany-b1/` are `index,follow` and present in the sitemap; `https://adsense.google.com/adsense/home` redirects to the AdSense login and `https://adsense.google.com/home/` returns 404.
+- Re-ran the two Day 4 test files: `node tests/fan-254-dependency-audit.test.js && node tests/legal-redirect-first-hop.test.js` prints `DAY4 TESTS PASS`.
+- Confirmed `git diff --check` is clean and that the only modified file in the working tree after this round is this report.
+
+### Boundaries
+
+Owner authorization and deployment evidence are separate from this Agent review. This verdict approves no commit, no push, no deployment, no AdSense submission, no account change, and no individual visa, admission, or exam outcome. The twelve unpushed local commits remain an owner gate. Every account-side item in `docs/ADSENSE_ACCOUNT_CHECKLIST.md` remains unverified and must be checked by the site owner in the owner's own browser; this Auditor did not and must not log in to any AdSense or Search Console account, and no account status was asserted anywhere in this report. The Day 5 scope is not a closed independent-review gate, and neither the Day 4 release nor the content-dedup release can be cited as one on the strength of their written verdicts.
+
+### Verdict
+
+`FAIL`. Four P2 findings, one per path, all in the dependency documents rather than in the two Day 5 scope files. All seven round-3 findings are confirmed closed, the Day 4 provenance note is confirmed accurate and append-only, and the `403395f` wording refinement is confirmed correct and appropriately narrow. The four findings recorded above are each remediable within the documented scope, and the same Auditor must re-review the corrected scope before any PASS can be issued. Day 5 remains at FAIL.
