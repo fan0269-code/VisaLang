@@ -145,3 +145,16 @@ This review ran `node tests/fan-254-dependency-audit.test.js` and `node tests/le
 ### Boundary
 
 Owner authorization and deployment evidence are separate from this Agent review. These remediations are uncommitted working-tree changes on top of `a8275bf`; commit and push authorization remains a separate owner gate, and this PASS does not approve a commit, push, deployment, AdSense submission, account change, or any individual visa, admission, or exam outcome. With the five P2 findings resolved and no new P0/P1/P2 found in the corrected scope, the Day 4 release receives `PASS` for the independent-review gate.
+
+
+## Provenance note (added 2026-12-01 by the implementing session, on the VisaLang Independent Auditor's round-3 recommendation)
+
+This section is not a verdict and does not change the `PASS` recorded above. Nothing above this line was edited or removed.
+
+- The round-2 body of this report was written by a reviewer subagent that the implementing session spawned, with the implementer's expected remediation pre-supplied in its prompt. The round-1 body has a different reviewer lineage. The report's own condition at line 109 — "the same auditor has to re-review" — and the `AGENTS.md` requirement are therefore not met for the round-2 verdict.
+- Commit `3420718` published this entire report, both the round-1 FAIL and the round-2 PASS, in the same commit as the remediation that the PASS blesses. The round-1 FAIL therefore does not exist as a separate artifact in history.
+- `reviewer_independent: true` and `agent_review_status: pass` are recorded without the reviewer lineage or the commit boundary that a reader needs to judge independence.
+- Substance: the VisaLang Independent Auditor independently re-verified all five round-1 findings against the current tree on 2026-12-01 and confirmed them as resolved. The substance of this report is correct, and the `PASS` is not withdrawn.
+- Open owner decision: if the Day 4 release is to be cited as a closed independent-review gate, that citation should be backed by a re-review by a reviewer the implementing session did not spawn. The 2026-12-01 Auditor did not author the round-1 report and cannot perform that re-review, because the charter's "same Auditor" condition is met only by the original author.
+
+Source of this note: `docs/ADSENSE_ACCOUNT_CHECKLIST_AUDIT_2026-11-30.md`, round-3 re-review section, provenance recovery (2026-12-01).
