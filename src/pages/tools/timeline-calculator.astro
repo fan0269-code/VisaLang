@@ -6,7 +6,7 @@ import ToolResultSupport from '../../components/tools/ToolResultSupport.astro';
 <ToolLayout eyebrow="Plan backwards" title="Timeline Planner" description="Build backwards from your target date using only the buffers you enter. This planning estimate does not claim real centre dates or result timing." current="timeline">
     <div class="tool-workspace">
       <form id="timeline-form" class="tool-form" novalidate>
-        <div class="tool-form-heading"><h2>Enter your own planning buffers</h2><p>Use current official centre information for every input. The calculator does not know local availability.</p></div>
+        <div class="tool-form-heading"><h2>Enter your own planning buffers</h2><p>Use current official centre information for every input. The calculator does not know local availability. All fields are required.</p></div>
         <div class="tool-field-grid">
           <label>Target submission date<input name="targetDate" type="date" required /></label>
           <label>Exam type<select name="examType" required><option value="">Select an exam type</option><option>Goethe-Zertifikat A1</option><option>telc Deutsch A1</option><option>Another exam</option></select></label>

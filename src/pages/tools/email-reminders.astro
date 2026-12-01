@@ -6,7 +6,7 @@ import ToolResultPanel from '../../components/ToolResultPanel.astro';
 <ToolLayout eyebrow="Local planning only" title="Reminder Planner" description="Create a reminder plan for your own calendar, local storage, notes, or printer. No email service is connected." current="reminders">
   <div class="tool-workspace">
     <form id="reminder-form" class="tool-form" novalidate>
-      <div class="tool-form-heading"><h2>Create a verification reminder</h2><p>After a successful result, the visible planning fields can be restored from this page’s URL. No email is sent and no account is created.</p></div>
+      <div class="tool-form-heading"><h2>Create a verification reminder</h2><p>After a successful result, the visible planning fields can be restored from this page’s URL. No email is sent and no account is created. Topic, date, and route are required. The official source can be left blank.</p></div>
       <div class="tool-field-grid">
         <label>Reminder topic<select name="topic" required><option value="">Select a topic</option><option>Confirm the language requirement</option><option>Check an official test centre</option><option>Review my requirement checklist</option><option>Recalculate my timeline</option></select></label>
         <label>Reminder date<input name="date" type="date" required /></label>

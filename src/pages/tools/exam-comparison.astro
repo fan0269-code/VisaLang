@@ -7,7 +7,7 @@ import { examComparisonOptions } from '../../data/route-tools';
 <ToolLayout eyebrow="Planning aid, not an acceptance decision" title="Exam Comparison" description="Compare configured verification questions for two A1 exam options. This tool does not rank providers or decide which certificate an authority will accept." current="comparison">
     <div class="tool-workspace">
       <form id="comparison-form" class="tool-form" novalidate>
-        <div class="tool-form-heading"><h2>Choose two configured exams</h2><p>Fees, result timing, centre coverage, and acceptance are always local checks—not comparison claims.</p></div>
+        <div class="tool-form-heading"><h2>Choose two configured exams</h2><p>Fees, result timing, centre coverage, and acceptance are always local checks—not comparison claims. Both fields are required.</p></div>
         <div class="tool-field-grid">
           <label>First exam<select name="first" required><option value="">Select an exam</option>{examComparisonOptions.map((exam) => <option value={exam.id}>{exam.label}</option>)}</select></label>
           <label>Second exam<select name="second" required><option value="">Select an exam</option>{examComparisonOptions.map((exam) => <option value={exam.id}>{exam.label}</option>)}</select></label>

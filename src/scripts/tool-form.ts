@@ -7,7 +7,7 @@ interface ToolFormOptions {
 
 const fieldLabel = (field: ToolField) => {
   const label = field.closest('label');
-  const named = label?.querySelector(':scope > span:not(.tool-field-error)')?.textContent?.trim();
+  const named = label?.querySelector(':scope > span:not(.tool-field-error):not(.tool-field-required)')?.textContent?.trim();
   if (named) return named;
   const text = [...(label?.childNodes || [])].find((node) => node.nodeType === Node.TEXT_NODE && node.textContent?.trim());
   return text?.textContent?.trim() || field.name;
@@ -93,6 +93,15 @@ export function setupToolForm(form: HTMLFormElement, options: ToolFormOptions) {
     if (field instanceof HTMLInputElement || field instanceof HTMLSelectElement || field instanceof HTMLTextAreaElement) { field.value = value; restored = true; }
   });
   fields.forEach((field) => {
+    if (field.required) {
+      const label = field.closest('label');
+      if (label && !label.querySelector(':scope > .tool-field-required')) {
+        const marker = document.createElement('span');
+        marker.className = 'tool-field-required';
+        marker.textContent = 'Required';
+        label.append(marker);
+      }
+    }
     errorElement(field);
     const repair = () => {
       if (!errorFor(field)) {
