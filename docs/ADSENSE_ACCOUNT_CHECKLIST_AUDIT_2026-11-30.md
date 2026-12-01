@@ -1936,3 +1936,133 @@ Owner authorization and deployment evidence are separate from this Agent review.
 ### Verdict
 
 `PASS`. No P0, P1 or P2 issue remains in the reviewed Day 5 documentation scope, so `findings` is empty. The round-9 finding is confirmed closed by the exact correction the round-9 `required_action` specified, with the result commit, the owner-authorization clause and the front matter all preserved and no hand-written commit list and no snapshot count left behind. The round-9 housekeeping was carried out in all four records, each of which now states nine rounds with an enumeration of the same nine and states the round-9 verdict as FAIL with one P2 while leaving the gate pending. Every verdict in the four records is scope-limited, no record makes a false account-side, indexing or deployment claim, the reviewed commit is documentation-only, the technical gates are green, and the public and repository facts re-verified in this round match what the documents state. The day-5 audit lineage is confirmed to be a single Auditor session lineage external to the implementing session, and this re-review was performed by that lineage. The verdict applies to the Day 5 documentation scope as reviewed at `b0478ca`. The closure record updates listed above are implementation-side housekeeping that follow from this verdict; they must state the closed state of the Day 5 documentation gate without overstating it, and they leave the owner account-side work, the Day 4 release review gate, the content-dedup review gate, push, deployment and the AdSense resubmission as separate open gates.
+
+## Round 11 re-review — VisaLang Independent Auditor (authoritative verdict, 2026-12-01)
+
+This section is the Auditor's eleventh and current verdict on the Day 5 AdSense remediation scope. It is appended; the round-1, round-2, round-3, round-4, round-5, round-6, round-7, round-8, round-9 and round-10 sections of this report are unchanged and remain in force as history. The Verdict contract in `docs/VISALANG_INDEPENDENT_AUDITOR_AGENT.md` is unchanged, and the write-scope limit is unchanged: the only file this round writes is this report. This round confirms the round-10 closure update, so the reviewed scope is the same frozen scope as in the previous ten rounds.
+
+### Verdict record
+
+```yaml
+agent: visalang-independent-auditor
+reviewer_independent: true
+baseline: >-
+  branch ui-fix/phase-1, local HEAD 30e4f5d ("docs: record the round-10 PASS and close the Day 5
+  documentation gate"). origin/main is edbdc8e11f6dfb083505579a229e75cedde6587f ("docs: add
+  Search Console indexing action list") and did not move at any point during this round.
+  Twenty-two local commits are unpushed: 7a1abab, e051cfe, 77820c1, b1e0feb, a800fb1, a842141,
+  899a9e4, d462b05, eab10d5, df3505d, 66ac2aa, 403395f, e24cba7, a76a3dd, dbb334f, c56a4c4,
+  1910808, 961c45e, 821076b, 8070fe7, b0478ca and 30e4f5d. The working tree was clean at the start
+  of this round. The only file this round writes is this report.
+scope:
+  - docs/ADSENSE_ACCOUNT_CHECKLIST.md
+  - docs/ADSENSE_ACCOUNT_CHECKLIST_OBSIDIAN_SYNC_2026-11-30.md
+  - docs/ADSENSE_RESUBMISSION_EVIDENCE_PACK_2026-11-30.md
+  - docs/OPERATIONS_STATUS.md
+  - docs/TASK_LOG.md
+  - docs/CONTENT_DEDUP_AUDIT_2026-11-30.md
+  - docs/ADSENSE_ACCOUNT_CHECKLIST_AUDIT_2026-11-30.md (this file; Auditor-owned)
+  - docs/INDEPENDENT_REVIEW_DAY4_RELEASE_2026-11-30.md (read-only verification target)
+agent_review_status: pass
+overall_verdict: PASS
+findings: []
+owner_authorization: pending
+deployment_status: not_started
+```
+
+### The commit reviewed in this round
+
+`30e4f5d` changes five files, all documentation: `docs/ADSENSE_ACCOUNT_CHECKLIST_AUDIT_2026-11-30.md` (+148/-0, the round-10 section this Auditor wrote), `docs/OPERATIONS_STATUS.md` (+2/-2), `docs/TASK_LOG.md` (+2/-2), `docs/ADSENSE_RESUBMISSION_EVIDENCE_PACK_2026-11-30.md` (+2/-2) and `docs/ADSENSE_ACCOUNT_CHECKLIST_OBSIDIAN_SYNC_2026-11-30.md` (+2/-2). The checklist `docs/ADSENSE_ACCOUNT_CHECKLIST.md`, the Day 4 release report and the content-dedup report are not touched. The file list was read with `git show --name-only --format= 30e4f5d`, not with a truncated `--stat` output.
+
+The four record edits are exactly the closure housekeeping the round-10 section listed. `docs/OPERATIONS_STATUS.md` line 5 moves from the round-9 cycle to "round-10 review of the corrected scope (verdict PASS, findings [], documentation scope only; no account-side item closed)". `docs/OPERATIONS_STATUS.md` line 10 changes "九轮" to "十轮", gains the round-10 clause, replaces the pending-review wording with the closed state, and replaces the loose "每轮 findings 均已修正" generalisation with the precise "round 1 至 round 7 与 round 9 的 findings 均已修正并交回同一审计员；round 8 与 round 10 无 findings，判定为 PASS". `docs/TASK_LOG.md` line 20 records the round-10 PASS and the closed state, and line 31 adds the round-10 verdict as the tenth Auditor verdict. The evidence pack line 23 moves the lineage sentence to "rounds 1, 2, 3, 4, 5, 6, 7, 8, 9 and 10" and line 26 adds the round-10 clause and the closed state. The Obsidian fallback record line 18 moves to "十轮判定段落" and line 24 gains the round-10 clause and the closed state. The Obsidian line 13 result-commit field is byte-identical to `b0478ca`, so the round-9 pointer form was preserved exactly.
+
+### The round-9 correction, re-verified as still closed
+
+- `docs/ADSENSE_ACCOUNT_CHECKLIST_OBSIDIAN_SYNC_2026-11-30.md` line 13 is still the pointer form the round-9 `required_action` specified. It reads "Day 5 之后的独立审计修正只存在于未推送的本地 commit，实时列表以 `git log origin/main..HEAD` 为准（本文件不维护手写的 commit 列表）". The hand-written enumeration is gone, no snapshot count was reintroduced, the result commit `01e3116` and its statement that it is pushed and an ancestor of `origin/main` are intact, and the push-and-deploy owner-authorization clause is intact.
+- The record's front matter is unchanged: `status: review`, `needs_human_review: true`, `owner_decision: pending`, `deployment_status: not_started`. The Auditor did not write to this file, which is the implementing side's own change log, and did not modify any of its fields.
+
+### The five review criteria, item by item
+
+- **Criterion 1, accurate round counts.** Pass. This report holds ten authoritative verdict sections at this baseline: the round-1 body marked by its `## Report shape` and `## Verdict` headings, plus the round-2 to round-10 re-review headings, and the report carried exactly ten `yaml` verdict fences at that baseline, before this section was appended. The four records agree with that count and with their own enumerations. `docs/OPERATIONS_STATUS.md` line 10 reads "十轮均由同一审计员谱系（外部于实现方）作出" and enumerates round 1 plus round 2 to round 10 re-reviews, ten clauses separated by nine `；` and containing no `。`. `docs/TASK_LOG.md` line 31 records round 1 plus Round 2 to Round 10 re-reviews. `docs/ADSENSE_RESUBMISSION_EVIDENCE_PACK_2026-11-30.md` line 23 names rounds 1 to 10, and `docs/ADSENSE_ACCOUNT_CHECKLIST_OBSIDIAN_SYNC_2026-11-30.md` line 18 reads "十轮判定段落均由该审计员写入".
+- **Criterion 2, the per-round verdicts and severities match the report.** Pass. Every per-round verdict and severity split stated in the four records was parsed out of the text and compared against this report's own `yaml` verdict fences, read back with `yaml.safe_load`. The report is the ground truth: round 1 `FAIL` 3 P1 and 6 P2, round 2 `FAIL` 1 P1 and 10 P2, round 3 `FAIL` 0 P1 and 7 P2, round 4 `FAIL` 0 P1 and 4 P2, round 5 `FAIL` 0 P1 and 2 P2, round 6 `FAIL` 0 P1 and 1 P2, round 7 `FAIL` 0 P1 and 1 P2, round 8 `PASS` findings `[]`, round 9 `FAIL` 0 P1 and 1 P2, round 10 `PASS` findings `[]`. All four records reproduce exactly those ten verdicts and severity splits, with no discrepancy. The round-2 VOID block in this report is still a `text` fence and is still marked "VOID, NOT AUDITOR-AUTHORED", so it is not counted as an authoritative verdict by any record.
+- **Criterion 3, scope-limited verdict wording.** Pass. Every record limits the closure to the documentation scope and states what it does not do. `docs/OPERATIONS_STATUS.md` line 10: "该门禁仅覆盖文档范围：账户侧各项仍未核验，Day 4 release 评审与内容去重窗口的闭环复审仍未完成（该审计员未撰写 Day 4 round-1 报告，也未独立复核内容去重的实质），push、部署与 AdSense 复审提交仍为站长门禁". `docs/TASK_LOG.md` line 20: "That closure covers the documentation scope only: it closes no account-side item, shows that no page was indexed or advertising-eligible, does not close the Day 4 release review or the content-dedup window, and authorises no commit, push, deployment or AdSense resubmission". The evidence pack line 26: "The closure covers the documentation scope only: it closes no account-side item, shows that no page was indexed or advertising-eligible, does not close the Day 4 release review or the content-dedup window, and authorises no push, deployment or AdSense resubmission". The Obsidian fallback record line 24: "该闭环仅覆盖文档范围：账户侧各项仍未核验，没有任何页面被标记为已索引或可投放广告，Day 4 release 评审与内容去重窗口仍未闭环，push、部署与 AdSense 复审提交仍需站长单独授权".
+- **Criterion 4, pointer-based rather than stale or hardcoded push state.** Pass. All four records are pointer-based and none carries a frozen commit or snapshot count. `docs/OPERATIONS_STATUS.md` line 9, `docs/TASK_LOG.md` line 18 and `docs/ADSENSE_RESUBMISSION_EVIDENCE_PACK_2026-11-30.md` line 19 all name `origin/main` at `edbdc8e` and defer to `git log origin/main..HEAD` as the live list, and the Obsidian line 13 field does the same. A sweep of the four records for an unpushed-commit snapshot count finds none. The evidence pack line 19 still names `7a1abab` as an anchor for the corrections that follow it and then explicitly defers the count to the live list, so it does not present itself as complete.
+- **Criterion 5, no false account, indexing or deployment claims.** Pass. A scan of the four records, the checklist and this report for "AdSense approved", "account verified", "indexed by Google", "deployed and live" and "published to production" finds no such statement. The repository still holds `advertisingRuntimeEnabled: false` at `src/data/site.ts:9`. The live pages `/`, `/privacy-policy/`, `/cookie-policy/` and `/guides/category/germany-a1/` all return 200 with zero `adsbygoogle`, `googlesyndication`, `pagead2.googlesyndication` or `doubleclick` markers.
+- **Criterion 6, clean in-scope diffs and green technical gates.** Pass. `git diff --check` is clean on the working tree and on the `b0478ca..30e4f5d` diff. On a clean `git archive 30e4f5d` export with Node v22.23.5: `npm ci` exit 0 with 333 packages added and 334 audited, `npm audit` reports 0 vulnerabilities, `npm test` exits 0 with all suites passing, and `npm run launch-check` exits 0 with Pass 46, Fail 0 and READY over 97 built pages.
+
+### Cross-record consistency, checked field by field
+
+- The closure narrative is consistent across all four records and none contradicts another. The evidence pack line 26 states the sequence precisely: "The Day 5 documentation scope was closed by the round-8 review, re-opened by the round-9 FAIL, and closed again by the round-10 PASS, so it is a closed documentation gate." The Obsidian line 24 carries the same sequence in Chinese, and `docs/OPERATIONS_STATUS.md` line 10 carries it as ten enumerated clauses.
+- The name of the fallback record is now consistent. `docs/OPERATIONS_STATUS.md` line 10 and `docs/TASK_LOG.md` line 31 call it the Vault fallback record, and the evidence pack line 26 now calls it "the Vault fallback record (`docs/ADSENSE_ACCOUNT_CHECKLIST_OBSIDIAN_SYNC_2026-11-30.md`)", which also supplies the path. The "Obsidian fallback record" wording that the round-10 section recorded as drift is gone from every record.
+- The correction chain is stated accurately everywhere. Every FAIL round in the report is recorded as corrected and returned to the same Auditor, and the two PASS rounds are recorded as carrying no findings.
+- The scope limitations are carried in all four records without exception: account-side items unverified, no page marked indexed or advertising-eligible, the Day 4 release review still open, the content-dedup window still open, and push, deployment and the AdSense resubmission all still owner decisions.
+
+### Session lineage
+
+One sub-session holds every verdict section of this report. The round-1 body, marked by its `## Report shape` and `## Verdict` headings and the `3 P1 and 6 P2` summary, and the authoritative round-2 through round-11 re-review headings, all appear in the same session artifact at `/Users/a1-6/.prime/agent/session-artifacts/01a22c46-e970-7506-b36f-3ede7a4d53d0/sub-719cd197/01a22c4a-d26f-756e-99ca-8f3712e3e259.jsonl`, and that directory is the only child session artifact under the parent. The implementing session's own main transcript contains no occurrence of this report's round-10 or round-11 section headings, so it did not author either verdict. The charter's "the same Auditor must re-review" condition is satisfied for this round.
+
+### Technical gates re-run in this round
+
+- `npm ci` exit 0 on a clean `git archive 30e4f5d` export with Node v22.23.5, 333 of 334 packages installed, no engine error, 0 vulnerabilities. The export used for the gate runs was verified byte-identical to a fresh `git archive 30e4f5d` extraction.
+- `npm audit` reports 0 vulnerabilities.
+- `npm test` exits 0, with the site, route, guide, tool, SEO, accessibility, migration, FAN and deployment suites all passing.
+- `npm run launch-check` exits 0 with Pass 46, Fail 0 and READY over 97 built pages, and confirms all 49 guide pages carry Article/Breadcrumb data, one TOC, one disclaimer and eight ordered semantic sections.
+- `git diff --check` clean on the working tree and on the `b0478ca..30e4f5d` diff.
+
+### Public facts re-checked in this round
+
+- `https://visalang.org/sitemap-0.xml` returns 200 and carries 53 `<loc>` entries.
+- All 10 noindex category pages (`uk`, `canada`, `italy`, `spain`, `france`, `finland`, `netherlands`, `portugal`, `germany-testdaf`, `germany-telc`) return 200, render `noindex`, and are absent from the sitemap. `germany-a1` and `germany-b1` return 200, render indexable, and are present in the sitemap.
+- `https://visalang.org/ads.txt` returns 200 with 187 bytes, sha256 prefix `616ae8b8ff752046`, byte-identical to the repository `public/ads.txt`.
+- `/`, `/privacy-policy/`, `/cookie-policy/` and `/guides/category/germany-a1/` all return 200 with no ad script.
+- No account-side state was read and no authenticated context was used.
+
+### Repository facts re-checked in this round
+
+- `src/data/site.ts:9` holds `advertisingRuntimeEnabled: false`.
+- 49 guides in total, of which 23 carry `noindex: true` and `adsEligible: false`, and 26 are primary-discovery-eligible and therefore advertising-eligible. The noindex 23 split into 15 `verification-pending` and 8 `starter-overview`. All 49 keep an author field.
+- 12 category pages in total, of which 10 render noindex: the 8 country pages carry `noindex: true` in `src/data/guide-taxonomy.ts`, and `germany-testdaf` and `germany-telc` render noindex because `src/pages/guides/category/[category].astro` line 27 computes `indexEligible` from the count of primary-discovery-eligible guides in the category and all 8 of their guides are withheld.
+- 3 top-level pages set `enableAds={true}`: `src/pages/index.astro`, `src/pages/germany-family-reunion-a1.astro` and `src/pages/germany-b1-settlement-citizenship.astro`. With the 26 eligible guides, that is the 29 advertising surfaces the checklist records.
+- 33 URLs require confirmation of non-indexing: the 23 noindex guides plus the 10 noindex category pages.
+- `src/layouts/BaseLayout.astro` line 37 defaults `enableAds` to false, and line 40 gates the advertising runtime on `site.advertisingRuntimeEnabled`.
+- `.nvmrc` reads `22.23.4` at `30e4f5d`, unchanged from the round-10 baseline, so the evidence pack section 3 chronology remains accurate.
+
+### Observations that are not findings
+
+- `docs/TASK_LOG.md` line 20 still generalises the correction history as "each round's findings were corrected and the scope returned". Rounds 8 and 10 returned no findings, so the generalisation is loose for those two rounds. The same sentence states round 8's PASS, round 9's FAIL and round 10's PASS immediately afterwards, so no reader is misled about the current gate state, and the sentence is not contradicted by any other record. `docs/OPERATIONS_STATUS.md` line 10 was tightened on this point in `30e4f5d`; `docs/TASK_LOG.md` line 20 was not. The difference is a wording asymmetry, not a factual error, and both statements are true as written. Observation only.
+- `docs/ADSENSE_ACCOUNT_CHECKLIST_OBSIDIAN_SYNC_2026-11-30.md` line 24 describes the round-9 finding as a conflict with "本文件第 24 行所述"第 5–8 轮修正已落入本记录"". That quoted string appears only inside this clause, so the quotation presents a one-line summary of what line 24 says as if it were a verbatim excerpt. The substance is correct and verifiable: line 24 does carry the round-5 "这二项已修正", the round-6 "该项已修正", the round-7 "该项已修正并再次交回同一审计员" clauses and the round-8 PASS clause, which is exactly what the round-9 finding described. Observation only.
+- The `docs/ADSENSE_RESUBMISSION_EVIDENCE_PACK_2026-11-30.md` table still shows the Day 5 row with commit `01e3116` and a `deployed` cell. That row describes the Day 5 artefacts whose result commit is on `origin/main` and therefore on the live site, and the push-state paragraph immediately below states that the corrections exist only in unpushed local commits and that the remote copy of the pack and of `docs/TASK_LOG.md` is outdated until the owner authorises the push. The two statements are consistent. Observation only, unchanged from rounds 9 and 10.
+- `docs/OPERATIONS_STATUS.md` line 10 uses a single `。 ` sentence separator between the round-10 enumeration and the sentence that follows it. That separator matches the file's own convention elsewhere in the same file. Observation only.
+- The round-8 `baseline` field in this report still reads "branch main." The branch checked out at that baseline was `ui-fix/phase-1`. This report is append-only, so the round-8 section is history and is not rewritten; the commit, HEAD and `origin/main` anchors recorded in the round-8 verdict were correct, and every later `baseline` field states the branch correctly. Observation only, unchanged from rounds 8, 9 and 10.
+- The Node version used for the recorded gate runs is v22.23.5 while `.nvmrc` reads 22.23.4. The evidence pack states this precisely, so the documentation is accurate. Aligning the pin is a code-scope item for a later window and is outside this documentation audit. Observation only, unchanged from rounds 8, 9 and 10.
+- Durable recommendation, not a finding: the round count is maintained by hand in three records, and it is the part of this scope that has produced a P2 twice, in round 6 when the count word disagreed with its own enumeration and in round 9 when a hand-maintained enumeration went stale. Replacing the count word with a pointer to this report would remove the recurring source of the defect rather than fixing it again each round.
+
+### What the implementing side still owns, and why this scope is closed
+
+The remaining work is mechanical closure housekeeping that this Auditor does not perform and does not write to the Obsidian fallback record. Because this report now holds eleven authoritative verdict sections, the four records' count words become one behind at the moment of this append. The implementing side must move them to "十一轮" and "rounds 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 and 11", add the round-11 clause to each enumeration, and record this round-11 PASS and the closed state of the Day 5 documentation scope, keeping every scope limitation, the pointer form of the push-state fields, the `01e3116` result commit and the Obsidian front matter exactly as they are. Each count word must move together with its own enumeration.
+
+That update is a transcription of this report and introduces no new substantive claim, no new URL and no new scope, so it does not reopen the Day 5 documentation gate and does not require a further Auditor round. The one thing that would change that is a defect of the kind this scope has actually produced before, so if the update introduces any new substantive claim, any new URL, any new scope, any overstatement, a count word that disagrees with its own enumeration, or a hand-maintained commit or snapshot enumeration, it must come back to this same Auditor for a round-12 review. The round-9 correction remains the reason for stating that condition explicitly rather than assuming it.
+
+### Verification performed in this round
+
+- Re-read the charter `docs/VISALANG_INDEPENDENT_AUDITOR_AGENT.md` and confirmed the report shape, the PASS contract (`findings` must be `[]` for PASS), the write-scope limit and the separation of owner authorization and deployment evidence from Agent review.
+- Read the full diff of `30e4f5d` file by file and confirmed the file list, the insertion and deletion counts and the untouched Obsidian line 13.
+- Confirmed the round-1 to round-10 text of this report is untouched by the implementing side: the first 1790 lines of the report at `30e4f5d` are byte-identical to the whole report at `b0478ca`, and the committed round-10 section is byte-identical to the text this Auditor wrote in round 10.
+- Read every scope document in full at HEAD and checked each factual claim it makes against the repository and the live public site, rather than against the submitter's description or the earlier rounds' summaries.
+- Parsed the per-round verdict and severity split out of each of the four records and compared all forty comparisons against this report's own parsed `yaml` verdict fences. No discrepancy was found.
+- Swept the four dependency records, the checklist and this report for count words against their enumerations, for stale or hardcoded push-state wording, for leftover snapshot counts, for false account, indexing or deployment claims, and for any claim that the Day 5 gate is still open.
+- Confirmed the Day 4 release report and the content-dedup report still carry their own verdicts and their own reviewer-lineage disclosures, and that neither is treated as a closed gate anywhere in the four records.
+- Recovered the session lineage from the session artifacts and confirmed that one sub-session holds all eleven round sections and that the implementing session's main transcript did not author the round-10 or round-11 verdict text.
+- Re-ran the technical gates on a clean `git archive 30e4f5d` export with Node v22.23.5, with the results recorded above, and confirmed the export was byte-identical to the commit.
+- Re-checked the live public facts, the official-source behaviour and the repository counts listed above.
+- Confirmed `git diff --check` is clean and that the only modified file in the working tree after this round is this report.
+
+### Boundaries
+
+Owner authorization and deployment evidence are separate from this Agent review. This verdict approves no commit, no push, no deployment, no AdSense submission, no account change, and no individual visa, admission or exam outcome. The twenty-two unpushed local commits remain an owner gate, and push was not performed. Every account-side item in `docs/ADSENSE_ACCOUNT_CHECKLIST.md` remains unverified and remains the owner's task in the owner's own browser. The Day 4 release review gate and the content-dedup review gate remain open, because this Auditor did not author the Day 4 round-1 report and did not independently re-verify the content-dedup substance. This PASS covers the Day 5 documentation scope only.
+
+### Verdict
+
+`PASS`. No P0, P1 or P2 issue remains in the reviewed Day 5 documentation scope, so `findings` is empty. The round-9 finding remains closed: the Obsidian line 13 result-commit field is still the pointer form the round-9 `required_action` specified, with no hand-written commit list and no snapshot count, and the `01e3116` result commit, the owner-authorization clause and the front matter are all preserved. The four dependency records accurately reflect this report: their ten round counts agree with the ten authoritative verdict sections at this baseline, their per-round verdicts and severity splits match this report's parsed verdict fences exactly, their closure wording is limited to the documentation scope and states what it does not close, and their push-state fields are pointer-based with no stale enumeration. The round-10 closure update introduced no new substantive claim, no new URL and no new scope, and the two open items it inherits, the Day 4 release review and the content-dedup window, are still recorded as open in all four records.
+
+This round confirms the closure update and does not reopen the Day 5 documentation gate. The mechanical count-and-clause update the implementing side still owns is a transcription of this report and does not require a further Auditor round unless it introduces a new claim, a new URL, a new scope, an overstatement, a count word inconsistent with its own enumeration, or a hand-maintained commit or snapshot enumeration, in which case it returns to this same Auditor as a round-12 review.
