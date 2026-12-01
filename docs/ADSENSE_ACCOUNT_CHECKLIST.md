@@ -23,24 +23,24 @@
 | 站点首页 | HTTP 200 | `curl -sI https://visalang.org/` |
 | `ads.txt` | HTTP 200，内容与仓库 `public/ads.txt` 一致 | `curl -s https://visalang.org/ads.txt` |
 | `robots.txt` | HTTP 200，含 `Sitemap: https://visalang.org/sitemap-index.xml` | `curl -s https://visalang.org/robots.txt` |
-| sitemap | `sitemap-index.xml` 200；`sitemap-0.xml` 200，含 53 条 URL（可索引页面；工具页在列，noindex 指南与分类页不在列） | `curl -s https://visalang.org/sitemap-0.xml` |
+| sitemap | `sitemap-index.xml` 200；`sitemap-0.xml` 200，含 53 条 URL。其中 23 篇 noindex 指南与 10 个 noindex 分类页不在列；`/guides/category/germany-a1/`、`/guides/category/germany-b1/` 在列且可索引；工具页也在列 | `curl -s https://visalang.org/sitemap-0.xml` |
 | `www` 跳转 | 301 → `https://visalang.org/` | `curl -sI https://www.visalang.org/` |
 | 404 页 | 404 且 `noindex,follow`。注意：404 页面同样输出 `noindex,follow`，所以只查 robots 标签会把 404 误判为通过，务必同时看 HTTP 状态码 | `curl -s -o /dev/null -w "%{http_code}\n" https://visalang.org/不存在的路径/` |
 | 广告脚本 | 抽查页面未出现 `googlesyndication` / `adsbygoogle` | `curl -s <页面> \| grep -c adsbygoogle` |
 | noindex 指南 | 共 23 篇（15 篇 `verification-pending` + 8 篇 `starter-overview`）渲染为 `noindex,follow`；本次逐页 curl 抽验了其中 13 篇，完整清单见 6.5 | 逐页抓取 `<meta name="robots">` |
-| noindex 国家分类页 | 8 个，位于 `/guides/category/uk/`、`/guides/category/canada/`、`/guides/category/italy/`、`/guides/category/spain/`、`/guides/category/france/`、`/guides/category/finland/`、`/guides/category/netherlands/`、`/guides/category/portugal/`；均 HTTP 200 且渲染 `noindex,follow`，不在 sitemap 中 | 逐页抓取 + sitemap 比对 |
+| noindex 分类页 | 共 10 个（8 个国家分类页 + `/guides/category/germany-testdaf/`、`/guides/category/germany-telc/`）；均 HTTP 200 且渲染 `noindex,follow`，不在 sitemap 中。`/guides/category/germany-a1/` 与 `/guides/category/germany-b1/` 可索引且在 sitemap 中 | 逐页抓取 + sitemap 比对 |
 | 本地门禁 | `npm test` 全套通过；`npm run launch-check` 46/46，READY | 本地执行 |
 
 `ads.txt` 中的发布商 ID 是仓库既有文件 `public/ads.txt` 的原文，**不是本清单生成或推测的**。站长需要自行在 AdSense 后台核对它与账号显示的发布商 ID 是否一致（见 3.2）。
 
-国家分类页的真实路径是 `/guides/category/<国家>/`。顶层 `/uk/`、`/canada/` 这类路径返回 404；因为 404 页面也输出 `noindex,follow`，只看 robots 标签会误判。第 8 节的命令会同时打印 HTTP 状态码。
+分类页的真实路径是 `/guides/category/<slug>/`，共 12 个分类页，其中 10 个是 noindex（8 个国家分类页，加上内容全部 noindex 的 `germany-testdaf` 与 `germany-telc`）。顶层 `/uk/`、`/canada/` 这类路径返回 404；因为 404 页面也输出 `noindex,follow`，只看 robots 标签会误判。第 8 节的命令会同时打印 HTTP 状态码。
 
 ## 2. Google AdSense — 政策中心（Policy Center）
 
 ### 2.1 查看政策状态
 
-- [ ] **操作入口**：`https://adsense.google.com/home/`（AdSense 账户内）→ 账户首页顶部“政策状态 / Policy status”卡片 → “查看详情”；也可从左侧菜单“政策（Policy）”进入“政策中心（Policy Center）”。官方说明：`https://support.google.com/adsense/answer/9485926`（Overview of the Policy center）。注意：`adreview.google.com` 是 Google Ads（广告主）控制台的审核页，不是 AdSense 政策中心的入口。
-- **预期看到什么**：账户状态显示“没有未解决的问题 / You're in good standing”；政策中心列出 Google Ads 政策与 YouTube 政策两组条目。
+- [ ] **操作入口**：登录后从 AdSense 左侧导航进入“政策（Policy）”→“政策中心（Policy Center）”。控制台域名下的控制台路径形如 `https://adsense.google.com/adsense/home`（2026-11-30 核对：未登录访问会 302 跳转到登录页 `…/adsense/login?continue=…`；该域下未登录的 `/adsense/*` 路径一律这样跳转，因此该 URL 只能证明域名与登录路由，具体菜单位置请以登录后的左侧导航为准；不要用 `https://adsense.google.com/home/`，该路径返回 404）。官方说明：`https://support.google.com/adsense/answer/9485926`（Overview of the Policy center）。注意：`adreview.google.com` 是 Google Ads（广告主）控制台的审核页，不是 AdSense 政策中心的入口。
+- **预期看到什么**：政策中心列出该账号下的**政策问题（policy issues）**、**监管问题（regulatory issues）**与**广告主偏好（advertiser preferences）**条目，以及广告投放状态（广告服务是否被暂停等）。这些类别来自 Google 官方说明 `https://support.google.com/adsense/answer/9485926`（2026-11-30 核对）。账号整体状态以站长实际看到的文字为准，本清单不预设具体措辞。
 - **通过标准**：政策中心没有任何标记为“需要修复 / 违规 / Action required / Rejected”的条目；也没有任何处于“部分完成”的待办。
 - **发现问题怎么办**：先不要重新提交。截图记录违规类型、涉及的具体页面 URL、提示的整改方向，逐条写进第 7 节的自检表，再回到仓库逐项处理。
 
@@ -67,7 +67,7 @@
 - [ ] **操作入口**：AdSense → “网站”→ 选中 `visalang.org` → “广告设置 / Ad settings”或账户级“诊断（Diagnostics）→ ads.txt”；不同界面版本位置不同，可用 AdSense 帮助搜索 “ads.txt status”。官方说明：`https://support.google.com/adsense/answer/12171612`（Ads.txt guide）。
 - **预期看到什么**：ads.txt 状态显示为“已找到 / Authorized / 已授权”（或英文 Authorized/Found）。
 - **通过标准**：后台显示 ads.txt 有效；并且后台记录的发布商 ID 与 `https://visalang.org/ads.txt` 中的 `google.com, pub-..., DIRECT, ...` 行一致。
-- **发现问题怎么办**：先跑第 8 节的 curl 命令确认公网文件确实可访问且内容一致。如果公网正常但后台报错，通常是缓存延迟（等待 24–48 小时后重查）；如果内容不一致，以 AdSense 后台显示的 ID 为准，请把差异回报给 Agent，不要自行猜测修改。
+- **发现问题怎么办**：先跑第 8 节的 curl 命令确认公网文件确实可访问且内容一致。如果公网正常但后台仍未更新，按 Google 官方说明处理：`https://support.google.com/adsense/answer/12171612`（Ads.txt guide，2026-11-30 核对）写明，ads.txt 的改动“可能需要几天才会在 AdSense 中体现，最长可达一个月”。请按这个时间窗复查并记录复查日期与结果。如果内容不一致，以 AdSense 后台显示的 ID 为准，请把差异回报给 Agent，不要自行猜测修改。
 
 ## 4. Google AdSense — Auto Ads 与广告位
 
@@ -83,13 +83,14 @@
 - [ ] **操作入口**：AdSense → “广告”→ “Auto ads”→ 选中站点 → “页面排除 / Page exclusions”。官方说明：`https://support.google.com/adsense/answer/2782667`（AdSense guide to allow and block ads on your site）。
 - **预期看到什么**：当前没有针对 `visalang.org` 的排除规则（因为 Auto ads 本就不投放，排除列表可以是空的）。若已有排除项，列出具体 URL。
 - **通过标准**：若 Auto ads 保持关闭，则不依赖排除列表兜底；但排除列表应与下面的仓库规则一致，作为第二层保险。
-- **发现问题怎么办**：如果站长决定在审核通过后开启 Auto ads，请先在此处排除以下路径（仓库规则见第 7 节），再开启开关。
+- **发现问题怎么办**：如果站长决定在审核通过后开启 Auto ads，请先在此处排除下面第 4.3 节列出的全部“广告关闭”路径（仓库规则见第 7 节），再开启开关。仓库当前的广告资格集合很小：只有 3 个顶层页面（`/`、`/germany-family-reunion-a1/`、`/germany-b1-settlement-citizenship/`）和 26 篇可索引指南；其余页面全部不加载广告。
 
 ### 4.3 仓库侧对应事实（供站长核对，不需改动）
 
 - 仓库当前不加载广告脚本：`src/layouts/BaseLayout.astro` 中的广告脚本由 `site.advertisingRuntimeEnabled` 总开关控制，该值为 `false`。页面级 `enableAds` 只是“未来可投放表面”的标记。
-- 本站在仓库层面已排除广告的表面：404、Privacy/Cookie/Terms/Editorial Policy/Affiliate Disclosure、工具页与工具 hub、指南库索引页、8 个国家分类页（`/guides/category/<国家>/`）、15 篇 `verification-pending` 指南、8 篇 `starter-overview` 指南、5 个商业占位页。工具页不加载广告，但它们是刻意可索引的，并出现在 sitemap 中。
-- **通过标准**：`advertisingRuntimeEnabled` 保持 `false`，且审核通过前不新增广告位。
+- **广告资格集合（仓库侧）**：只有 3 个顶层页面（`src/pages/index.astro`、`src/pages/germany-family-reunion-a1.astro`、`src/pages/germany-b1-settlement-citizenship.astro`，均为 `enableAds={true}`）和 26 篇指南（`src/layouts/GuideLayout.astro` 的判定为 `primaryDiscoveryEligible && enableAds !== false`；`primaryDiscoveryEligible` 由 `isGuidePrimaryDiscoveryEligible` 判定，即 `sourceReviewStatus === 'reviewed'` 且状态为 `complete-route` 或 `core-route`，并且 `noindex !== true`，共 26 篇；其 `adsEligible` 前置字段默认 true 且未被显式关闭）。这 29 个表面是未来开启广告运行时后唯一可能加载广告脚本的位置。
+- **广告关闭集合（仓库侧，其余全部）**：全部 12 个分类页（`src/pages/guides/category/[category].astro` 统一 `enableAds={false}`）、`/guides/`、`/exams/`、`/routes/`、`/about/`、`/contact/`、`/content-update-log/`、`/zh/` 及全部 `/zh/*` 页面、`/tools/` 与 5 个工具页（`src/layouts/ToolLayout.astro`）、Privacy/Cookie/Terms/Editorial Policy/Affiliate Disclosure、404、5 个商业占位页、23 篇带 `noindex: true` / `adsEligible: false` 的指南（15 篇 `verification-pending` + 8 篇 `starter-overview`）。这些页面多数是刻意可索引的（工具页、`/about/`、`/exams/`、`/routes/`、`/guides/`、`/zh/*` 等），但都不加载广告。
+- **通过标准**：广告关闭集合里的每个页面都不加载广告运行时；即使某页面可索引、可进入 sitemap，也不代表它具备广告资格。同时 `advertisingRuntimeEnabled` 保持 `false`，且审核通过前不新增广告位。
 
 ## 5. Google AdSense — 隐私与消息（Privacy & messaging / CMP）
 
@@ -100,7 +101,7 @@
 - **通过标准**：后台的同意消息状态与仓库事实一致——站点代码不加载同意消息，`/privacy-policy/` 与 `/cookie-policy/` 均明确写明“未加载广告运行时、未加载同意消息”。若后台显示存在已生效的同意消息或已投放广告，则与仓库事实冲突。
 - **发现问题怎么办**：
   - 如果后台显示“同意消息已生效”而仓库没有 CMP：说明账号侧与站点状态不一致。请记录该状态截图，并确认站点上是否真的向访客显示了横幅。
-  - 如果站长准备在审核通过后投放广告：按 Google 的公开政策，Google 产品要求在 EEA、英国和瑞士向终端用户作出相应披露，并在法律要求的情况下，就 cookie 或本地存储的使用、以及广告个性化所涉数据的收集、共享与使用取得同意。官方来源（2026-11-30 核对）：`https://www.google.com/about/company/user-consent-policy.html`（EU user consent policy）、`https://support.google.com/adsense/answer/10961068`（About European regulations messages）、`https://support.google.com/adsense/answer/10960768`（Create a European regulations message）、`https://support.google.com/adsense/answer/10207733`（How IAB requirements affect European regulations messages）。Google 的说明写明：无论站长使用哪一家 CMP，只要用 IAB Europe TCF 框架创建欧洲法规消息，就需满足 IAB Europe 的相应要求——即 CMP 供应商不止一家。
+  - 如果站长准备在审核通过后投放广告：按 Google 的公开政策，Google 产品要求在 EEA、英国和瑞士向终端用户作出相应披露。这里包含两项不同的义务：① 就 cookie 或其他本地存储的使用，在法律要求的情况下取得同意；② 就广告个性化所涉个人数据的收集、共享与使用，取得同意。原文中的 “where legally required” 只限定第 ① 项，不限定第 ② 项。官方来源（2026-11-30 核对）：`https://www.google.com/about/company/user-consent-policy.html`（EU user consent policy）、`https://support.google.com/adsense/answer/10961068`（About European regulations messages）、`https://support.google.com/adsense/answer/10960768`（Create a European regulations message）、`https://support.google.com/adsense/answer/10207733`（How IAB requirements affect European regulations messages）。Google 的说明写明：无论站长使用哪一家 CMP，只要用 IAB Europe TCF 框架创建欧洲法规消息，就需满足 IAB Europe 的相应要求——即 CMP 供应商不止一家。
   - 在 AdSense 的 “Privacy & messaging” 里可以创建“European regulations message”（面向合格的 EEA / UK 用户）；同时 `privacy-policy/` 与 `/cookie-policy/` 的描述必须同步更新为实际生效状态。这两件事必须一起做，且需要站长明确授权仓库改动范围。本清单不预先承诺具体法律合规结论，也不代替法律意见。
 
 ## 6. Google Search Console
@@ -116,9 +117,9 @@
 
 - [ ] **操作入口**：Search Console → 左侧“索引 / Indexing”→“页面 / Pages”（旧版称“网址检查 / URL Inspection”）。官方说明：`https://support.google.com/webmasters/answer/7440203`（Page indexing report）、`https://support.google.com/webmasters/answer/9012289`（URL Inspection tool）。
 - **预期看到什么**：
-  - 已编入索引的 URL 中，不包含第 6.5 节列出的 23 篇 noindex 指南和 8 个国家分类页；
+  - 已编入索引的 URL 中，不包含第 6.5 节列出的 23 篇 noindex 指南和 10 个 noindex 分类页；
   - 抽查任意一个 noindex URL（用“网址检查”输入具体路径），结果显示“已编入索引：否 / Indexed: No”，并显示 `noindex` 元标签。
-- **通过标准**：23 篇指南 + 8 个分类页在索引报告中不被计为已编入索引；且公网 HTML 的 `<meta name="robots">` 确为 `noindex,follow`（Agent 已用 curl 抽验 13 篇，站长可按第 8 节命令复验全部 23 篇）。
+- **通过标准**：23 篇指南 + 10 个分类页在索引报告中不被计为已编入索引；且公网 HTML 的 `<meta name="robots">` 确为 `noindex,follow`（Agent 已用 curl 抽验 13 篇指南与 10 个分类页，站长可按第 8 节命令复验全部 23 篇指南与 12 个分类页）。
 - **发现问题怎么办**：若某页被索引，先确认页面是否真的输出了 `noindex`；如果已输出但仍被索引，属于历史残留，请在“网址检查 → 移除 / Request removal”中提交移除请求，并记录该 URL。官方说明：`https://support.google.com/webmasters/answer/7479439`（Remove information on your website from Google）。noindex 页面不得使用“请求编入索引 / Request indexing”，也不要为了索引覆盖率把 noindex 页面改成可索引。
 
 ### 6.3 Sitemap
@@ -138,13 +139,13 @@
 - **通过标准**：404 与重定向类问题数量属于正常范围，核心网页指标没有红色失败项。
 - **发现问题怎么办**：把具体 URL 与问题类型回报给 Agent；重定向链的修复会涉及 `vercel.json` / `public/_redirects`，属于仓库改动范围，需要单独授权后才能修改。
 
-### 6.5 需要确认“未被索引”的页面清单（23 篇指南 + 8 个分类页）
+### 6.5 需要确认“未被索引”的页面清单（23 篇指南 + 10 个分类页）
 
 - [ ] **23 篇 noindex 指南**（15 篇 `verification-pending` + 8 篇 `starter-overview`）：
   - `verification-pending`（15 篇）：`cils-b1-cittadinanza-for-italian-citizenship`、`cils-vs-celi-vs-plida-for-italian-citizenship`、`dele-a2-ccse-spanish-citizenship`、`dele-levels-spanish-citizenship`、`delf-b1-b2-french-work-study`、`dutch-inburgering-a2-b1-for-integration-and-citizenship`、`ielts-ukvi-uk-visa`、`languagecert-selt-uk-visa`、`portuguese-ciple-a2-for-citizenship-and-residence`、`portuguese-language-for-golden-visa-and-citizenship`、`staatsexamen-nt2-for-work-and-higher-education`、`tcf-canada-vs-tef`、`tcf-irn-french-residence`、`tef-canada-immigration`、`yki-finnish-citizenship`
   - `starter-overview`（8 篇）：`telc-b1-b2-exam-format-and-preparation`、`telc-b1-b2-fees-and-test-centers`、`telc-b1-b2-germany-work-nursing`、`telc-vs-goethe-for-german-visa`、`testdaf-germany-university-admissions`、`testdaf-levels-and-scoring`、`testdaf-preparation-and-practice`、`testdaf-vs-goethe-dsh`
-- [ ] **8 个 noindex 国家分类页**：`/guides/category/uk/`、`/guides/category/canada/`、`/guides/category/italy/`、`/guides/category/spain/`、`/guides/category/france/`、`/guides/category/finland/`、`/guides/category/netherlands/`、`/guides/category/portugal/`。顶层 `/uk/` 这类路径不是分类页（返回 404，404 页同样输出 `noindex,follow`），核对时必须看 HTTP 状态码。
-- **通过标准**：以上 31 个 URL 在索引报告中均不被计为已编入索引。
+- [ ] **10 个 noindex 分类页**：8 个国家分类页 `/guides/category/uk/`、`/guides/category/canada/`、`/guides/category/italy/`、`/guides/category/spain/`、`/guides/category/france/`、`/guides/category/finland/`、`/guides/category/netherlands/`、`/guides/category/portugal/`，加上 `/guides/category/germany-testdaf/`、`/guides/category/germany-telc/`（这两个分类下的指南全部 noindex，分类页因此也被判为不可索引）。顶层 `/uk/` 这类路径不是分类页（返回 404，404 页同样输出 `noindex,follow`），核对时必须看 HTTP 状态码。可索引的分类页只有 `/guides/category/germany-a1/` 与 `/guides/category/germany-b1/`，这两个在 sitemap 中属于正常收录项。
+- **通过标准**：以上 33 个 URL 在索引报告中均不被计为已编入索引。
 
 ## 7. 重新提交前的最终自检（一票否决项）
 
@@ -152,7 +153,8 @@
 
 - [ ] **未编造作者、审阅人或资质**：全部 49 篇指南的作者字段统一为 `VisaLang Editorial team`，`reviewedByRole` 是角色名而非个人姓名；页面不声称官方认可、人工审批或人工复核以外的资质。检查路径：`src/content/guides/*.md` 前置字段、`/about/`、`/editorial-policy/`。
 - [ ] **未批量把 pending 翻成 reviewed**：15 篇 `contentStatus: "verification-pending"` 指南仍然保持 pending 状态，并保留 `noindex: true` / `adsEligible: false`。这些页面的 `sourceReviewStatus: "reviewed"` 指的是“来源复核状态”，与页面成熟度状态是两个字段，不得互相覆盖。检查路径：`src/content/guides/*.md`、`docs/MANUAL_SPOT_CHECK_2026-11-30.md`。
-- [ ] **未成熟页面不挂广告，且不在 sitemap 中**：15 篇 pending 指南 + 8 篇 `starter-overview` 指南 + 8 个国家分类页（`/guides/category/<国家>/`）+ 5 个商业占位页 + 404 + 所有法律页，均不加载广告运行时，且都不在 sitemap 中。检查路径：`src/layouts/GuideLayout.astro`、`src/layouts/BaseLayout.astro`、`src/components/products/CommercialPageShell.astro`、`tests/adsense-risk-exposure.test.js`。
+- [ ] **未成熟页面不挂广告，且不在 sitemap 中**：15 篇 pending 指南 + 8 篇 `starter-overview` 指南 + 10 个 noindex 分类页（`/guides/category/<slug>/`）+ 5 个商业占位页 + 404 + 所有法律页，均不加载广告运行时，且都不在 sitemap 中。检查路径：`src/layouts/GuideLayout.astro`、`src/layouts/BaseLayout.astro`、`src/components/products/CommercialPageShell.astro`、`tests/adsense-risk-exposure.test.js`。
+- [ ] **广告关闭集合与第 4.3 节完全一致**：广告运行时关闭时，站点上不加载广告脚本的页面集合应与第 4.3 节列出的“广告关闭集合”逐条对应：全部 12 个分类页、`/guides/`、`/exams/`、`/routes/`、`/about/`、`/contact/`、`/content-update-log/`、`/zh/` 及全部 `/zh/*`、`/tools/` 与 5 个工具页、Privacy/Cookie/Terms/Editorial Policy/Affiliate Disclosure、404、5 个商业占位页、23 篇 noindex 指南。只有第 4.3 节列出的 3 个顶层页面与 26 篇可索引指南属于广告资格集合；集合外的任何页面出现广告脚本即为不合格。检查路径：`src/layouts/GuideLayout.astro`、`src/layouts/ToolLayout.astro`、`src/layouts/BaseLayout.astro`、`src/data/site.ts`。
 - [ ] **工具页不挂广告，但刻意可索引**：工具页与工具 hub（`/tools/` 及 5 个工具页）使用 `enableAds={false}`，不加载广告运行时；同时它们是刻意可索引的，出现在 sitemap 中，robots 为可索引。工具页在 sitemap 里不等于具备广告资格，不要把它误判为违规，也不要为了统一而把工具页改成 noindex。检查路径：`src/layouts/ToolLayout.astro`、`src/pages/tools/index.astro`、`dist/sitemap-0.xml`。
 - [ ] **商业页没有虚假价格**：商业占位页与定价页把价格标为**未确认**——`/pricing/` 显示 “Price to be confirmed”，产品页与 `/route-review/` 显示等效的“价格与交付条款尚未确认、不能收款、不能交付”表述（各页措辞不完全相同）。核查时按语义核对，不要只按单一字符串核对。定价页写明在价格、货币、税费、退款与交付方式确认前不展示付费价格。检查路径：`src/data/commercial-offers.ts`、`src/pages/pricing.astro`、`src/pages/products/*.astro`、`src/pages/route-review.astro`。
 - [ ] **广告运行时仍是关闭状态**：`src/data/site.ts` 中 `advertisingRuntimeEnabled: false`。
@@ -196,18 +198,27 @@ for s in cils-b1-cittadinanza-for-italian-citizenship cils-vs-celi-vs-plida-for-
   echo "$s => $code | $meta"
 done
 
-# 7. 8 个 noindex 国家分类页：真实路径是 /guides/category/<国家>/，状态码应为 200
-for c in uk canada italy spain france finland netherlands portugal; do
+# 7. 12 个分类页：真实路径是 /guides/category/<slug>/，状态码应为 200
+#    其中 10 个应渲染 noindex,follow 且不在 sitemap 中；germany-a1 与 germany-b1 应渲染 index,follow 且在 sitemap 中
+for c in germany-a1 germany-b1 germany-testdaf germany-telc uk canada italy spain france finland netherlands portugal; do
   code=$(curl -s -o /dev/null -w "%{http_code}" "https://visalang.org/guides/category/$c/")
   meta=$(curl -s "https://visalang.org/guides/category/$c/" | grep -o 'name="robots" content="[^"]*"' | head -1)
-  echo "$c => $code | $meta"
+  in_sitemap=$(curl -s https://visalang.org/sitemap-0.xml | grep -o "guides/category/$c/" | wc -l | tr -d ' ')
+  echo "$c => $code | $meta | in_sitemap=$in_sitemap"
 done
 
 # 7b. 顶层 /uk/ 不是分类页：状态码应为 404（不要把它当成分类页通过）
 curl -s -o /dev/null -w "uk-top:%{http_code}\n" https://visalang.org/uk/
 
-# 8. sitemap 中不应出现 8 个国家分类页与 23 篇 noindex 指南（输出应为 0）
-curl -s https://visalang.org/sitemap-0.xml | grep -c "guides/category/uk/\|guides/category/canada/\|guides/category/italy/\|guides/category/spain/\|guides/category/france/\|guides/category/finland/\|guides/category/netherlands/\|guides/category/portugal/\|guides/tcf-irn-french-residence/\|guides/yki-finnish-citizenship/"
+# 8. sitemap 中不应出现 10 个 noindex 分类页与 23 篇 noindex 指南（输出应为 0）
+#    用 grep -o | wc -l 计数；sitemap 是压缩成一行，grep -c 只能给出 0 或 1
+curl -s https://visalang.org/sitemap-0.xml > /tmp/visalang-sitemap.xml
+for c in germany-testdaf germany-telc uk canada italy spain france finland netherlands portugal; do
+  grep -o "guides/category/$c/" /tmp/visalang-sitemap.xml | wc -l
+done | sort | uniq -c
+for s in cils-b1-cittadinanza-for-italian-citizenship cils-vs-celi-vs-plida-for-italian-citizenship dele-a2-ccse-spanish-citizenship dele-levels-spanish-citizenship delf-b1-b2-french-work-study dutch-inburgering-a2-b1-for-integration-and-citizenship ielts-ukvi-uk-visa languagecert-selt-uk-visa portuguese-ciple-a2-for-citizenship-and-residence portuguese-language-for-golden-visa-and-citizenship staatsexamen-nt2-for-work-and-higher-education tcf-canada-vs-tef tcf-irn-french-residence tef-canada-immigration yki-finnish-citizenship telc-b1-b2-exam-format-and-preparation telc-b1-b2-fees-and-test-centers telc-b1-b2-germany-work-nursing telc-vs-goethe-for-german-visa testdaf-germany-university-admissions testdaf-levels-and-scoring testdaf-preparation-and-practice testdaf-vs-goethe-dsh; do
+  grep -o "guides/$s/" /tmp/visalang-sitemap.xml | wc -l
+done | sort | uniq -c
 
 # 9. 工具页刻意可索引：在 sitemap 中、robots 可索引、但不加载广告脚本
 curl -s https://visalang.org/sitemap-0.xml | grep -o "visalang.org/tools/[a-z-]*/" | sort -u   # 预期 5 个工具页
@@ -229,7 +240,8 @@ Auto ads：<关闭 / 开启>
 Privacy & messaging / CMP 状态：<未设置 / 已生效 / 其他>
 Search Console 所有权：<已验证 / 未验证>
 23 篇 noindex 指南是否被索引：<是 / 否>
-8 个分类页（/guides/category/<国家>/）是否被索引：<是 / 否>
+可索引分类页 germany-a1 / germany-b1 是否正常收录：<是 / 否>
+10 个 noindex 分类页（/guides/category/<slug>/）是否被索引：<是 / 否>
 sitemap 状态：<已读取 / 错误>
 404 / 重定向链：<正常 / 有问题：URL>
 Core Web Vitals：<无红色失败 / 有红色失败：指标>
