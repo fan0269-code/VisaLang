@@ -111,8 +111,10 @@ const header = home.match(/<header class="global-header"[\s\S]*?<\/header>/)?.[0
 for (const href of ['/routes/', '/exams/', '/tools/', '/guides/', '/about/']) {
   if (home.includes(`href="${href}"`)) pass(`Primary navigation exposes ${href}`); else fail(`Primary navigation is missing ${href}`);
 }
-const directMenuLinkFailures = [['/routes/', 'Routes'], ['/about/', 'About']].filter(([href, label]) => !header.includes(`class="nav-menu__link" href="${href}">${label}</a>`));
-if (!directMenuLinkFailures.length && (header.match(/class="nav-menu__disclosure"/g) || []).length === 2) pass('Routes and About keep direct links with separate disclosure controls.'); else fail(`Navigation menu controls are incomplete: ${directMenuLinkFailures.map(([, label]) => label).join(', ') || 'missing disclosure'}`);
+const routesDisclosureCount = (header.match(/class="nav-menu__disclosure"/g) || []).length;
+const routesMenuReady = routesDisclosureCount === 1 && header.includes('>Routes</summary>') && header.includes('href="/routes/">All routes</a>');
+const aboutLinkReady = header.includes('href="/about/">About</a>') && !header.includes('nav-menu__link');
+if (routesMenuReady && aboutLinkReady) pass('Routes uses one disclosure trigger and About stays a direct link.'); else fail('Navigation menu controls are incomplete.');
 if (home.includes('href="/pricing/"') && home.includes('href="/partners/"')) pass('Pricing and Partners remain available under the About navigation and footer surfaces.'); else fail('Pricing or Partners link missing.');
 if (!home.includes('route-console') && !home.includes('class="route-entry"') && home.includes('home-route-spotlight') && !home.includes('button--accent')) pass('Homepage uses the shared editorial route spotlight without old console or accent CTA styling.'); else fail('Homepage still exposes the old console or accent CTA styling.');
 

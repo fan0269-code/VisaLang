@@ -88,11 +88,12 @@ assert.ok(!src.header.includes("href=\"/pricing/\""), 'Pricing is not in the pri
 assert.ok(!src.header.includes("href=\"/partners/\""), 'Partners is not in the primary About menu');
 assert.ok(!src.header.includes('header-route-cta'), 'header does not duplicate the homepage Route Finder CTA');
 assert.ok(src.footer.includes('href="/pricing/"') && src.footer.includes('href="/partners/"'), 'Pricing and Partners remain available in the footer');
-assert.ok(src.header.includes('nav-menu__panel'), 'Routes and About use dropdown panels');
-assert.ok(src.header.includes('nav-menu__link') && src.header.includes('nav-menu__disclosure'), 'Routes and About keep a direct link separate from their disclosure control');
+assert.ok(src.header.includes('nav-menu__panel'), 'Routes keeps a dropdown panel');
+assert.ok(src.header.includes('nav-menu__disclosure') && !src.header.includes('nav-menu__link'), 'Routes uses one disclosure trigger instead of a separate link and button');
+assert.ok(src.header.includes("navLabel('routes')") && src.header.includes("isZh ? '全部路线（英文）' : 'All routes'"), 'the Routes summary keeps its visible label and the panel starts at All routes');
 assert.ok(src.header.includes("navigationCurrent(currentPath, item.key, href)") && src.mobile.includes("navigationCurrent(currentPath, item.key, href)"), 'desktop and mobile navigation reuse one current-location rule');
 assert.ok(src.navigationCurrent.includes("if (currentPath === href) return 'page'") && src.navigationCurrent.includes("return sectionActive(currentPath, key, href) ? 'location' : undefined"), 'navigation distinguishes exact pages from parent sections');
-assert.ok(src.header.includes('Open Routes menu') && src.header.includes('Open About menu'), 'Routes and About disclosures have names distinct from their page links');
+assert.ok(!src.header.includes('Open Routes menu') && !src.header.includes('Open About menu'), 'desktop navigation no longer uses an empty disclosure button beside the label');
 assert.ok(src.css.includes('.global-header__nav { margin-left: 0; flex: 1; overflow: visible;'), 'desktop navigation does not clip dropdown panels');
 assert.ok(src.mobile.includes('Mobile navigation'), 'mobile navigation has its own accessible label');
 assert.ok(src.base.includes('class="skip-link"'), 'shared layout exposes a skip link');
@@ -240,6 +241,8 @@ assert.ok(toolFormController.includes("setAttribute('aria-invalid', 'true')") &&
 assert.ok(toolFormController.includes("closest('li')?.remove()") && toolFormController.includes('summary.replaceChildren()'), 'corrected fields are also removed from the error summary');
 assert.ok(toolFormController.includes('data-error-summary') && toolFormController.includes('failures[0].field.focus()'), 'tool validation renders an error summary and focuses the first invalid field');
 assert.ok(toolFormController.includes('aria-describedby') && toolFormController.includes('field.id}-error'), 'tool validation connects stable field errors with aria-describedby');
+assert.ok(toolFormController.includes(":scope > span:not(.tool-field-error):not(.tool-field-required)") && toolFormController.includes("className = 'tool-field-required'"), 'required markers are real text and are excluded from field names');
+assert.ok(!src.css.includes('content: "Required"'), 'required state is not only CSS generated content');
 assert.ok(toolFormController.includes('setStep(1)') && toolFormController.includes('setStep(2)'), 'tool progress moves through input and result states');
 assert.ok(toolFormController.includes('new URLSearchParams(location.search)') && toolFormController.includes('history.replaceState'), 'tool state restores from and persists to a shareable URL');
 assert.ok(src.css.includes('.tool-error-summary') && src.css.includes('[aria-invalid="true"]'), 'tool errors use text, borders, and background rather than color alone');

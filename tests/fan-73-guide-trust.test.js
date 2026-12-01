@@ -64,7 +64,7 @@ assert.match(
 
 for (const contract of [
   'display: inline-flex;\n  min-height: 44px;\n  align-items: center;\n  padding: 6px 12px;',
-  '.nav-menu__disclosure > summary { min-width: 44px;',
+  '.nav-menu__disclosure > summary { padding: 6px 12px;',
   '.mobile-navigation > summary {\n  display: flex;\n  min-height: 44px;',
   '.filter-drawer > summary {\n  width: fit-content;\n  min-height: 44px;',
   '.od-guide-library .active-filter-chip { min-height: 44px;',
