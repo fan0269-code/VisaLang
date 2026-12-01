@@ -1,6 +1,6 @@
 # VisaLang Task Log
 
-Updated: 2026-11-30
+Updated: 2026-12-01
 
 ## Content deduplication and practice-guide deepening — 2026-11-30
 
