@@ -94,11 +94,40 @@ const structuredData = [
   <div id="main-content" tabindex="-1"><slot /></div>
   <GlobalFooter />
   <script is:inline>
+    const closeMenu = (menu, restoreFocus) => {
+      menu.removeAttribute('open');
+      if (restoreFocus) menu.querySelector('summary')?.focus();
+    };
     document.querySelectorAll('.nav-menu__disclosure').forEach((menu) => {
       menu.addEventListener('toggle', () => {
         if (!menu.open) return;
         document.querySelectorAll('.nav-menu__disclosure[open]').forEach((other) => { if (other !== menu) other.removeAttribute('open'); });
       });
+    });
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape') {
+        document.querySelectorAll('.nav-menu__disclosure[open], .mobile-navigation[open]').forEach((menu) => closeMenu(menu, true));
+        return;
+      }
+      if (event.key !== 'ArrowDown' && event.key !== 'ArrowUp') return;
+      const target = event.target;
+      if (!(target instanceof Element)) return;
+      const menu = target.closest('.nav-menu__disclosure');
+      if (!menu || !menu.open) return;
+      const links = [...menu.querySelectorAll('.nav-menu__panel a')];
+      if (!links.length) return;
+      const current = links.indexOf(target);
+      const next = current === -1
+        ? (event.key === 'ArrowDown' && target.closest('summary') ? links[0] : null)
+        : links[(current + (event.key === 'ArrowDown' ? 1 : -1) + links.length) % links.length];
+      if (!next) return;
+      event.preventDefault();
+      next.focus();
+    });
+    document.addEventListener('click', (event) => {
+      const target = event.target;
+      if (target instanceof Element && target.closest('.nav-menu')) return;
+      document.querySelectorAll('.nav-menu__disclosure[open]').forEach((menu) => closeMenu(menu, false));
     });
   </script>
 </body>

@@ -34,24 +34,11 @@ const currentPath = Astro.url.pathname;
         if (item.key === 'routes') {
           return (
             <div class="nav-menu">
-              <a class:list={['nav-menu__link', { active }]} href={linkHref} aria-current={current}>{navLabel('routes')}</a>
               <details class="nav-menu__disclosure">
-                <summary aria-label={isZh ? '打开路线菜单' : 'Open Routes menu'}></summary>
+                <summary class:list={[{ active }]} aria-current={current}>{navLabel('routes')}</summary>
                 <div class="nav-menu__panel">
+                  <a href="/routes/" aria-current={navigationCurrent(currentPath, 'route-item', '/routes/')}>{isZh ? '全部路线（英文）' : 'All routes'}</a>
                   {site.routes.map((route) => { const routeHref = isZh && route.id === 'family-reunion' ? '/zh/germany-family-reunion-a1/' : route.href; return <a href={routeHref} aria-current={navigationCurrent(currentPath, 'route-item', routeHref)}>{isZh ? `${route.zh}${route.id === 'family-reunion' ? '' : '（英文）'}` : route.label}</a>; })}
-                </div>
-              </details>
-            </div>
-          );
-        }
-        if (item.key === 'about') {
-          return (
-            <div class="nav-menu">
-              <a class:list={['nav-menu__link', { active }]} href={linkHref} aria-current={current}>{navLabel('about')}</a>
-              <details class="nav-menu__disclosure">
-                <summary aria-label={isZh ? '打开关于菜单' : 'Open About menu'}></summary>
-                <div class="nav-menu__panel">
-                  <a href="/about/" aria-current={navigationCurrent(currentPath, 'about-item', '/about/')}>{isZh ? '关于（英文）' : labels.about}</a>
                 </div>
               </details>
             </div>

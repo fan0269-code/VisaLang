@@ -10,8 +10,8 @@ const localHref = (href: string) => isZh && href === '/' ? '/zh/' : href;
 ---
 
 <details class="mobile-navigation">
-  <summary>{labels.menu}</summary>
-  <nav aria-label={isZh ? '移动端导航' : 'Mobile navigation'}>
+  <summary aria-expanded="false" aria-controls="mobile-navigation-panel">{labels.menu}</summary>
+  <nav id="mobile-navigation-panel" aria-label={isZh ? '移动端导航' : 'Mobile navigation'}>
     {navItems.map((item) => {
       const linkHref = isZh && item.key === 'guides' ? '/guides/?language=zh' : localHref(item.href);
       const href = linkHref.split('?')[0];
@@ -24,3 +24,11 @@ const localHref = (href: string) => isZh && href === '/' ? '/zh/' : href;
     <a href={switchHref} hreflang={isZh ? 'en' : 'zh-CN'}>{isZh ? 'English' : '中文'}</a>
   </nav>
 </details>
+<script is:inline>
+  document.querySelectorAll('.mobile-navigation').forEach((menu) => {
+    const summary = menu.querySelector('summary');
+    const sync = () => summary?.setAttribute('aria-expanded', menu.open ? 'true' : 'false');
+    sync();
+    menu.addEventListener('toggle', sync);
+  });
+</script>
