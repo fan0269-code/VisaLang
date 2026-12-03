@@ -20,19 +20,17 @@ primaryOfficialAuthorityUrl: "https://www.auswaertiges-amt.de/en/visa-service/bu
 examOwnerUrl: "https://www.telc.net/sprachpruefungen/zertifikatspruefung/deutsch/start-deutsch-1-/-telc-deutsch-a1/"
 localExecutionPrompt: "Open the current family-reunion instructions for your application location; confirm whether proof is required, the exact accepted certificate and document form, and any case-specific exception before booking."
 author: "VisaLang Editorial team"
-readingTime: "14"
+readingTime: "9"
 featured: true
 eyebrow: "Germany family reunion"
 route: "germany-a1"
 supportingGuideSlugs: ["goethe-a1-vs-telc-a1", "german-a1-documents-checklist"]
 ---
-
 ## Who this page is for
 
 Use this page if you are preparing a spouse or family-reunion file for Germany and the open question is whether to book a German A1 exam. It is the first decision page on the [Germany A1 family-reunion hub](/germany-family-reunion-a1/). It is not a settlement-permit or citizenship page. Those routes use the [Germany B1 hub](/germany-b1-settlement-citizenship/).
 
 This page does not decide whether your file needs a certificate, which certificate counts, or whether an exception applies.
-
 ## Decision tree: do you book an A1 exam yet?
 
 Use this sequence in order. Stop when a step is unresolved. Do not skip ahead to a seat.
@@ -45,7 +43,6 @@ Use this sequence in order. Stop when a step is unresolved. Do not skip ahead to
 6. **Only then** open [Goethe A1 for Germany family reunion](/guides/goethe-a1-germany-family-reunion/) and [Goethe A1 vs telc A1](/guides/goethe-a1-vs-telc-a1/). Booking before step 5 is the expensive order error on this route.
 
 If any step is unresolved, keep the exam decision open. A seat date is not an authority answer.
-
 ## What the opened sources support
 
 Checked on 2026-11-11. These points are orientation. They are not a decision for your file.
@@ -66,7 +63,6 @@ It then states the boundary that this page repeats: the German diplomatic missio
 The leaflet lists exception situations and says **not all possible exceptions are shown**. It tells readers to contact the responsible visa office or foreigners authority. Do not treat a summary, including this one, as proof that you are exempt. Recognition of a certificate stays with the mission. An exception question goes to the visa office or the foreigners authority, as the leaflet says.
 
 Residence Act section 30, opened on 2026-11-11, is the spouse-reunification statute the leaflet’s footnote points toward. For the route that section describes, it includes a simple-German condition and a list of cases in which that condition does not apply. It states no processing time, no fee, and no certificate age. Whether any listed case is yours is a question for the mission or the foreigners authority, not a conclusion this page can reach.
-
 ## Route and sponsor category
 
 Label the route before you compare exams.
@@ -76,7 +72,6 @@ Label the route before you compare exams.
 - **Sponsor’s residence title.** The leaflet describes situations in which proof is not normally required, including some sponsor nationalities and some residence titles. The mission or foreigners authority decides whether any of those situations is yours.
 
 Save the route label from the official page. Do not copy it from a forum thread because the relationship description sounds similar.
-
 ## Mission instruction checklist
 
 Open the mission page for **your** application country before you compare brands. The Federal Foreign Office visa-service page is a central entrance. It is not a worldwide certificate list. Each mission publishes its own family-reunion instruction.
@@ -90,7 +85,6 @@ On the mission page, record:
 - The date you opened the page.
 
 Mission pages opened on 2026-11-11 show why the local page matters. The Embassy in Dhaka describes its own certificate practice for family reunion. The Embassy in Yaoundé publishes its own note on spouse language skills and exemptions. Singapore’s family-reunion page and Bern’s page on joining a spouse are further samples of local instructions. None of them is a substitute for the mission that will take your application. “Interview instead of a certificate” and accepted product lists are mission-specific. The Federal Foreign Office certificate FAQ, Welche Sprachzertifikate werden im Visumsverfahren akzeptiert, read from the 2026-11-14 snapshot, says that as a rule (in der Regel) the exam date should not be more than one year old. If individual modules were repeated, the date of the oldest passed module applies. That “as a rule” guidance is not a statute that the certificate expires automatically, and the mission that receives the file can still give a case instruction. The shorter spouse-language FAQ does not state an age rule. Its silence does not cancel the certificate FAQ. The BAMF spousal leaflet (imprint 03/2023) also does not state a nationwide maximum age. Do not turn either silence into “the Foreign Office has no one-year guidance,” and do not turn the certificate FAQ into a hard nationwide expiry. Do not copy one mission’s list into another file. The phrase “central Foreign Office FAQ” on this page means the spouse-language FAQ when age is not the topic, and the certificate FAQ when age is the topic. Residence Act section 30 is the foreign-spouse provision. It does not by itself cover a German-citizen sponsor, EU free movement, or a child or parent route.
-
 ## Reader verification record
 
 Copy this into private notes. Leave a blank where the official page does not answer.
@@ -106,7 +100,15 @@ Copy this into private notes. Leave a blank where the official page does not ans
 | Document form (original, copy, translation) |  |  |  |
 | Exception question still open |  |  |  |
 | Stop rule: do not book until… |  |  |  |
+## A1 route FAQ
 
+### Can this page confirm whether I need A1?
+
+No. It separates the questions you need to ask; the responsible German mission or competent immigration authority decides the visa route and its document instructions. A selected exam centre controls only its current booking and test-day process.
+
+### What if local instructions conflict?
+
+Do not submit documents against either conflicting instruction. Save both official links or written replies with their dates, and ask the responsible mission or authority which instruction governs your file before booking or paying.
 ## Common mistakes
 
 - Booking because a friend used Goethe A1. Another certificate does not establish your requirement.
@@ -115,11 +117,9 @@ Copy this into private notes. Leave a blank where the official page does not ans
 - Treating “Start Deutsch 1”, a different telc A1 product, and the current ÖSD name as the same label. Match the words your mission uses. See [Goethe A1 vs telc A1](/guides/goethe-a1-vs-telc-a1/).
 - Assuming a certificate’s age, fee, or result date. Those are not in the BAMF leaflet. Ask the mission and the selected centre.
 - Using a Goethe product page you have not opened. On 2026-11-11 the Goethe-Institut examination HTML pages still did not load (**needs-verify**). The leaflet names “Start Deutsch 1” of the Goethe-Institut. Exam conduct sits in the Goethe regulation PDFs, which are not an acceptance list. This page does not invent fees or seats.
-
 ## Next action
 
 Save the current mission instruction for your route, then ask the mission or responsible authority to clarify any unresolved language-proof question before payment, booking, or submission. If that question is still open, [Route Finder](/tools/route-finder/) only helps you frame it. It does not decide an exemption or a certificate. When the accepted proof wording is clear, continue to [Goethe A1 for Germany family reunion](/guides/goethe-a1-germany-family-reunion/). Compare only products the mission named in [Goethe A1 vs telc A1](/guides/goethe-a1-vs-telc-a1/), use the [family-reunion FAQ](/guides/german-a1-family-reunion-faq/) for the next question, and keep exam-day papers separate from the visa file with the [documents checklist](/guides/german-a1-documents-checklist/).
-
 ## Official sources
 
 Opened on 2026-11-11 unless noted.
@@ -135,13 +135,3 @@ Opened on 2026-11-11 unless noted.
 - [Embassy Dhaka family-reunion FAQ](https://dhaka.diplo.de/bd-en/service/2689526-2689526), [Embassy Yaoundé](https://jaunde.diplo.de/cm-en/service/05-visaeinreise/german-language-skills-for-spouse-reunion-2445808), [Singapore](https://singapur.diplo.de/sg-de/service/05-visaeinreise/2437396-2437396), and [Bern](https://bern.diplo.de/ch-de/service/visa/national-visa/family-reunion/spouse-2641052) — **examples** of mission pages. Not your mission unless you apply there.
 
 Goethe-Institut product HTML: **needs-verify**. Not linked, because it was not readable on 2026-11-11. The exam guidelines PDF is a process source, not a substitute acceptance list: [Prüfungsordnung (1 September 2025)](https://www.goethe.de/pro/relaunch/prf/de/Pruefungsordnung.pdf).
-
-## A1 route FAQ
-
-### Can this page confirm whether I need A1?
-
-No. It separates the questions you need to ask; the responsible German mission or competent immigration authority decides the visa route and its document instructions. A selected exam centre controls only its current booking and test-day process.
-
-### What if local instructions conflict?
-
-Do not submit documents against either conflicting instruction. Save both official links or written replies with their dates, and ask the responsible mission or authority which instruction governs your file before booking or paying.

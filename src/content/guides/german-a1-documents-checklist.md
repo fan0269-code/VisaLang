@@ -20,7 +20,7 @@ primaryOfficialAuthorityUrl: "https://www.auswaertiges-amt.de/en/visa-service/bu
 examOwnerUrl: "https://www.telc.net/en/language-examinations/certificate-exams/german/start-german1-telc-german-a1/"
 localExecutionPrompt: "Tick an exam-day item only after the selected centre’s current instruction names it. Tick a visa-file item only after your own mission’s current page or written reply names it. Leave every other item unresolved."
 author: "VisaLang Editorial team"
-readingTime: "10"
+readingTime: "7"
 featured: true
 eyebrow: "Germany family reunion"
 route: "germany-a1"

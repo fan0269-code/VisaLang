@@ -19,7 +19,7 @@ finalDecisionAuthorityType: "TestDaF or g.a.s.t. for official preparation materi
 examOwnerUrl: "https://www.testdaf.de/de/"
 localExecutionPrompt: "Confirm the programme requirement and selected TestDaF format, use the matching official practice page, and recheck the selected centre's current instructions before registering."
 author: "VisaLang Editorial team"
-readingTime: "5"
+readingTime: "2"
 featured: false
 eyebrow: "Germany · University"
 route: "germany-testdaf"
@@ -80,5 +80,3 @@ Before changing an exam plan, return to the decision sequence:
 - [TestDaF: digital scoring](https://www.testdaf.de/de/teilnehmende/der-digitale-testdaf/auswertung-des-digitalen-testdaf/)
 
 Scope note, 2026-11-14: the digital preparation URL is an official entry. The practice loop on this page is editorial advice, not a tested course and not a required number of weeks. The sample exercises were not completed. The template’s pending line means there is still no programme authority URL. The page stays isolated.
-
-The source-review date above is the earlier full check. The 2026-11-14 wording is an edit. It does not mean DAAD, Make it in Germany, unread Goethe HTML, or an unpacked telc mock was freshly verified.

@@ -20,7 +20,7 @@ primaryOfficialAuthorityUrl: "https://www.einbuergerung.de/ablauf.php?l=en"
 examOwnerUrl: "https://www.telc.net/en/language-examinations/certificate-exams/german/certificate-german-telc-german-b1/"
 localExecutionPrompt: "Save the receiving authority’s accepted-proof wording first. Then confirm the exact product, fee, date, and certificate form with the exam owner and the selected centre. A CEFR B1 label is not that wording."
 author: "VisaLang Editorial team"
-readingTime: "10"
+readingTime: "9"
 featured: true
 eyebrow: "Germany B1 · exam comparison"
 route: "germany-b1"

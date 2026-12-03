@@ -20,7 +20,7 @@ primaryOfficialAuthorityUrl: "https://lettres.sorbonne-universite.fr/internation
 examOwnerUrl: "https://www.france-education-international.fr/diplome/delf-tout-public?langue=fr"
 localExecutionPrompt: "Before registering, check the current requirement with the authority that receives your application. This page helps you prepare the questions and official sources to use."
 author: "VisaLang Editorial team"
-readingTime: "5"
+readingTime: "1"
 featured: false
 eyebrow: "France · Sorbonne admissions"
 route: "france"

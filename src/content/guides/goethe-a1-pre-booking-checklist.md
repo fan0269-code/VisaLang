@@ -20,7 +20,7 @@ primaryOfficialAuthorityUrl: "https://www.bamf.de/SharedDocs/Anlagen/DE/Migratio
 examOwnerUrl: "https://www.goethe.de/en/spr/prf.html"
 localExecutionPrompt: "Confirm proof acceptance with the competent authority and save the selected centre's current date, fee, ID, payment, cancellation, rescheduling, result and certificate instructions before paying."
 author: "VisaLang Editorial team"
-readingTime: "9"
+readingTime: "2"
 featured: false
 eyebrow: "Germany family reunion"
 route: "germany-a1"

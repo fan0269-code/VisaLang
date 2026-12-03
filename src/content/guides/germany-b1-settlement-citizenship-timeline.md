@@ -20,7 +20,7 @@ primaryOfficialAuthorityUrl: "https://bamf-navi.bamf.de/en/Themen/Behoerden/?typ
 examOwnerUrl: "https://www.telc.net/en/language-examinations/certificate-exams/german/certificate-german-telc-german-b1/"
 localExecutionPrompt: "Use only dates entered by you or confirmed by the competent authority and selected centre; recheck each source before booking or submission."
 author: "VisaLang Editorial team"
-readingTime: "8"
+readingTime: "7"
 featured: true
 eyebrow: "Germany B1 · timeline planning"
 route: "germany-b1"

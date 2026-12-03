@@ -20,7 +20,7 @@ primaryOfficialAuthorityUrl: "https://migri.fi/en/language-skills"
 examOwnerUrl: "https://www.oph.fi/en/national-certificates-language-proficiency-yki"
 localExecutionPrompt: "Save Migri's current evidence wording for your exact certificate or education record; choose YKI only if it remains relevant, then verify the product and registration record with the Finnish National Agency for Education."
 author: "VisaLang Editorial team"
-readingTime: "8"
+readingTime: "4"
 featured: false
 eyebrow: "Finland · Citizenship"
 route: "finland"

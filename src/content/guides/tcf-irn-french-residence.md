@@ -20,7 +20,7 @@ primaryOfficialAuthorityUrl: "https://www.service-public.gouv.fr/particuliers/vo
 examOwnerUrl: "https://www.france-education-international.fr/test/tcf-irn"
 localExecutionPrompt: "Before registering, check the current requirement with the authority that receives your application. This page helps you prepare the questions and official sources to use."
 author: "VisaLang Editorial team"
-readingTime: "5"
+readingTime: "2"
 featured: false
 eyebrow: "France · Nationality procedure"
 route: "france"

@@ -20,7 +20,7 @@ primaryOfficialAuthorityUrl: "https://justica.gov.pt/Registos/Nacionalidade/Naci
 examOwnerUrl: "https://caple.letras.ulisboa.pt/exame/2/ciple"
 localExecutionPrompt: "Confirm that your exact nationality procedure accepts CIPLE evidence, then use CAPLE's current page to verify the A2 product, centre, session, fee and registration terms."
 author: "VisaLang Editorial team"
-readingTime: "7"
+readingTime: "2"
 featured: false
 eyebrow: "Portugal · Citizenship"
 route: "portugal"

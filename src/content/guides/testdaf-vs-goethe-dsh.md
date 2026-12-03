@@ -20,7 +20,7 @@ finalDecisionAuthorityType: "Target university and specific degree programme"
 examOwnerUrl: "https://www.testdaf.de/de/"
 localExecutionPrompt: "Save the exact programme accepted-proof list first, then open the official page for each listed product and the selected centre or DSH university before registering."
 author: "VisaLang Editorial team"
-readingTime: "5"
+readingTime: "3"
 featured: false
 eyebrow: "Germany · University"
 route: "germany-testdaf"
@@ -93,5 +93,3 @@ Save the programme's accepted-proof wording first. Then open the matching TestDa
 - Goethe-Zertifikat C1 — not re-read from a current regulation in this correction. No C1 module fact is stated above.
 
 Scope note, 2026-11-14: digital TestDaF’s four parts were read. DSH still depends on the university you have not selected. The pending template line stays, and this page stays out of primary discovery.
-
-The source-review date above is the earlier full check. The 2026-11-14 wording is an edit. It does not mean DAAD, Make it in Germany, unread Goethe HTML, or an unpacked telc mock was freshly verified.

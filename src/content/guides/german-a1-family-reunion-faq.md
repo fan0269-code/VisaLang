@@ -20,7 +20,7 @@ primaryOfficialAuthorityUrl: "https://www.auswaertiges-amt.de/en/visa-service/bu
 examOwnerUrl: "https://www.telc.net/sprachpruefungen/zertifikatspruefung/deutsch/start-deutsch-1-/-telc-deutsch-a1/"
 localExecutionPrompt: "Match each answer to the competent German mission's current instruction; after acceptance is confirmed, verify the chosen provider and authorised centre before booking."
 author: "VisaLang Editorial team"
-readingTime: "11"
+readingTime: "4"
 featured: false
 eyebrow: "Germany family reunion"
 route: "germany-a1"

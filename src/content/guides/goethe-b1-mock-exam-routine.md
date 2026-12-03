@@ -19,7 +19,7 @@ primaryOfficialAuthorityUrl: "https://www.goethe.de/en/spr/prf/ueb/pb1.html"
 examOwnerUrl: "https://www.goethe.de/ins/de/en/prf/prf/gzb1.html"
 localExecutionPrompt: "Use current Goethe B1 adult training for the mock, then confirm the selected centre's date, ID, arrival, cancellation, result and certificate instructions before exam day."
 author: "VisaLang Editorial team"
-readingTime: "7"
+readingTime: "3"
 featured: false
 eyebrow: "Germany B1+"
 route: "germany-b1"

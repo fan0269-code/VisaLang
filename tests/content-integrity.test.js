@@ -541,4 +541,82 @@ assert.match(deployScript, /SOURCE_DIR\/dist\/index\.html/, 'deployment blocks p
 assert.match(deployScript, /cp -a "\$SOURCE_DIR\/dist\/\." "\$RELEASE_DIR\//, 'deployment publishes the complete Astro dist output to a release candidate');
 assert.match(deployScript, /SUDO="sudo"/, 'deployment supports the ubuntu plus sudo server account');
 
-console.log('guide sources, related links, compliance, app data, dual-stack removal, and deployment checks passed');
+// The stated reading time must follow the body word count, so it never overstates a guide's length.
+const bodyWordCount = (body) => body.replace(/\]\([^)]*\)/g, ']').replace(/<[^>]+>/g, ' ').split(/\s+/).filter((word) => /[A-Za-z0-9À-ɏ]/.test(word)).length;
+for (const { file, source } of entries) {
+  const expected = String(Math.max(1, Math.round(bodyWordCount(bodyOnly(source)) / 225)));
+  assert.equal(field(source, 'readingTime'), expected, `${file}: readingTime must match its body word count (${expected} minute(s))`);
+}
+
+// Each guide's H2 sections follow one source order: who (first, optional), detail, mistakes, next, official (last).
+// The classifier mirrors classifyHeading in src/data/article-sections.ts on purpose; keep the two in step.
+const classifyHeadingForOrder = (heading) => {
+  const value = heading.trim().toLowerCase();
+  if (/^who\b|who this|who needs|who should/.test(value)) return 'who';
+  if (/common (mistakes|ways)|mistakes|lose money/.test(value)) return 'commonMistakes';
+  if (/next action|next step|what to do next|decision tools and next steps/.test(value)) return 'nextAction';
+  if (/^official sources?\b|^official links?\b/.test(value)) return 'officialSources';
+  return 'detailed';
+};
+for (const { file, source } of entries) {
+  const kinds = [...bodyOnly(source).matchAll(/^## (.+)$/gm)].map((match) => classifyHeadingForOrder(match[1]));
+  const sequence = kinds.join(' > ');
+  const count = (kind) => kinds.filter((k) => k === kind).length;
+  assert.ok(count('who') <= 1, `${file}: at most one "who" section (${sequence})`);
+  assert.ok(!kinds.includes('who') || kinds[0] === 'who', `${file}: the "who" section is first (${sequence})`);
+  assert.ok(count('commonMistakes') <= 1, `${file}: at most one "common mistakes" section (${sequence})`);
+  assert.ok(count('nextAction') <= 1, `${file}: at most one "next action" section (${sequence})`);
+  assert.ok(count('officialSources') <= 1, `${file}: at most one "official sources" section (${sequence})`);
+  assert.ok(kinds.indexOf('commonMistakes') < kinds.indexOf('nextAction') || !kinds.includes('commonMistakes') || !kinds.includes('nextAction'), `${file}: "common mistakes" precedes "next action" (${sequence})`);
+  assert.ok(kinds.indexOf('nextAction') < kinds.indexOf('officialSources') || !kinds.includes('nextAction') || !kinds.includes('officialSources'), `${file}: "next action" precedes "official sources" (${sequence})`);
+  assert.ok(kinds.indexOf('commonMistakes') < kinds.indexOf('officialSources') || !kinds.includes('commonMistakes') || !kinds.includes('officialSources'), `${file}: "common mistakes" precedes "official sources" (${sequence})`);
+  assert.ok(kinds.at(-1) === 'officialSources', `${file}: "official sources" is the last section (${sequence})`);
+}
+
+// The English ledger in docs/CONTENT_MAP.md must describe exactly the guides on disk.
+// A row for a guide that no longer exists is allowed only when it is marked "merged" and a redirect preserves the old URL.
+const ledger = fs.readFileSync('docs/CONTENT_MAP.md', 'utf8');
+const englishLedger = ledger.split('## English guide ledger')[1]?.split('## Chinese Germany A1 ledger')[0] || '';
+const ledgerRows = [...englishLedger.matchAll(/^\| ([a-z0-9-]+) \| EN \|(.*)\|$/gm)].map((match) => ({ slug: match[1], cells: match[2].split('|').map((cell) => cell.trim()) }));
+// cells (after "EN |"): category, route, maturity, primary intent, stage, deciding authority, exam owner, updated, source reviewed, ...
+const ledgerSlugs = ledgerRows.map((row) => row.slug);
+const liveLedgerSlugs = ledgerRows.filter((row) => !row.cells[2].startsWith('merged')).map((row) => row.slug);
+const guideSlugs = entries.map(({ source }) => field(source, 'slug'));
+const redirects = fs.readFileSync('public/_redirects', 'utf8');
+
+assert.equal(new Set(ledgerSlugs).size, ledgerSlugs.length, 'each guide appears once in the English ledger');
+assert.deepEqual([...liveLedgerSlugs].sort(), [...guideSlugs].sort(), 'the English ledger lists exactly the guides in src/content/guides; a missing or extra row means a guide was added, renamed or merged without updating the ledger');
+for (const row of ledgerRows) {
+  if (!row.cells[2].startsWith('merged')) continue;
+  assert.ok(!fs.existsSync(path.join(guideDir, `${row.slug}.md`)), `${row.slug}: only a guide that no longer exists may be marked merged`);
+  const target = row.cells[2].replace(/^merged /, '');
+  assert.ok(redirects.includes(`/guides/${row.slug}/ ${target} 301`), `${row.slug}: a merged row names the redirect target recorded in public/_redirects`);
+}
+for (const row of ledgerRows.filter((row) => guideSlugs.includes(row.slug))) {
+  const guide = bySlug.get(row.slug).source;
+  const columns = [[2, 'contentStatus'], [7, 'updatedDate'], [8, 'sourceReviewedAt']];
+  for (const [index, name] of columns) {
+    assert.equal(row.cells[index], field(guide, name), `${row.slug}: ledger column "${name}" (${row.cells[index]}) matches the guide frontmatter (${field(guide, name)})`);
+  }
+}
+
+// Chinese Germany A1 reading time follows the page's hanzi count: 400 characters per minute, rounded, at least 1.
+const zhGuideData = fs.readFileSync('src/data/zh-germany-a1.ts', 'utf8');
+const zhGuideRecords = [...zhGuideData.matchAll(/^\s*slug: '([^']+)',[\s\S]*?^\s*readingTime: '(\d+)',/gm)].map((match) => ({ slug: match[1], readingTime: match[2] }));
+const zhReadingMinutes = (slug) => {
+  const page = fs.readFileSync(`src/pages/zh/guides/${slug}.astro`, 'utf8');
+  const open = page.match(/<ZhGuideLayout\b[^>]*>/);
+  const start = open ? open.index + open[0].length : -1;
+  const end = start >= 0 ? page.indexOf('</ZhGuideLayout>', start) : -1;
+  assert.ok(open && end > start, `${slug}: the Chinese page body between ZhGuideLayout tags could not be counted`);
+  const text = page.slice(start, end).replace(/<[^>]+>/g, '');
+  const hanzi = (text.match(/[一-鿿]/g) || []).length;
+  return { hanzi, minutes: String(Math.max(1, Math.round(hanzi / 400))) };
+};
+assert.equal(zhGuideRecords.length, 8, 'the Chinese Germany A1 data has one reading time for each of the eight guides');
+for (const record of zhGuideRecords) {
+  const expected = zhReadingMinutes(record.slug);
+  assert.equal(record.readingTime, expected.minutes, `${record.slug}: readingTime is ${record.readingTime}, expected ${expected.minutes} from ${expected.hanzi} hanzi`);
+}
+
+console.log('guide sources, related links, compliance, app data, dual-stack removal, deployment, reading-time, section-order, ledger, and Chinese reading-time checks passed');

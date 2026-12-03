@@ -21,7 +21,7 @@ primaryOfficialAuthorityUrl: "https://www.auswaertiges-amt.de/en/visa-service/21
 examOwnerUrl: "https://www.telc.net/en/language-examinations/certificate-exams/"
 localExecutionPrompt: "After saving the responsible authority's instruction, verify the exact product and current local terms with the exam owner and selected official or authorised centre."
 author: "VisaLang Editorial team"
-readingTime: "9"
+readingTime: "4"
 featured: false
 eyebrow: "Germany · telc"
 route: "germany-telc"
@@ -116,5 +116,3 @@ Only if the responsible authority has confirmed that the exact Goethe A1 and tel
 - [telc certificate exams](https://www.telc.net/en/language-examinations/certificate-exams/)
 - [telc examination-centre finder](https://www.telc.net/en/language-examinations/find-a-telc-examination-centre/)
 - [telc exam FAQ](https://www.telc.net/en/language-examinations/language-examinations-support-faq/)
-
-The source-review date above is the earlier full check. The 2026-11-14 wording is an edit. It does not mean DAAD, Make it in Germany, unread Goethe HTML, or an unpacked telc mock was freshly verified.

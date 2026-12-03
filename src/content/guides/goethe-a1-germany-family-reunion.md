@@ -20,19 +20,12 @@ primaryOfficialAuthorityUrl: "https://www.bamf.de/SharedDocs/Anlagen/DE/Migratio
 examOwnerUrl: "https://www.goethe.de/pro/relaunch/prf/de/Pruefungsordnung.pdf"
 localExecutionPrompt: "Confirm the mission's current certificate wording before you pay. Then ask the selected centre for the fee, date, the exact identification document the test centre currently requires, and how it issues the certificate. Goethe product HTML was not opened."
 author: "VisaLang Editorial team"
-readingTime: "12"
+readingTime: "6"
 featured: true
 eyebrow: "Germany family reunion"
 route: "germany-a1"
 supportingGuideSlugs: ["german-family-reunion-language-requirement", "goethe-a1-pre-booking-checklist"]
 ---
-
-## Quick answer
-
-The German mission that receives your visa file decides whether a Goethe certificate is recognised. The BAMF leaflet on basic German for spousal reunification, rechecked on 2026-11-11, names “Start Deutsch 1” of the Goethe-Institut among the ALTE-standard certificates it currently associates with that spouse situation. That name is not a booking order and not a decision for your file.
-
-This page is the Goethe product path. Whether your file needs A1 at all stays on the [language-requirement guide](/guides/german-family-reunion-language-requirement/). Matching Goethe against telc, ÖSD, and TestDaF stays on [Goethe A1 vs telc A1](/guides/goethe-a1-vs-telc-a1/). This page does not decide a visa, an exemption, or an exam result.
-
 ## Who decides
 
 | Question | Who decides | What to save |
@@ -43,7 +36,11 @@ This page is the Goethe product path. Whether your file needs A1 at all stays on
 | Seat, result day, and certificate delivery | That centre | Only dates the centre confirms |
 
 The Federal Foreign Office spouse-language FAQ, opened 2026-11-11, states a general basic-knowledge rule and points you to BAMF and to the mission. It does not list certificates. Embassy pages for Dhaka, Yaoundé, Singapore, and Bern were opened the same day as samples of local instructions. They are not your list unless you apply at that mission.
+## Quick answer
 
+The German mission that receives your visa file decides whether a Goethe certificate is recognised. The BAMF leaflet on basic German for spousal reunification, rechecked on 2026-11-11, names “Start Deutsch 1” of the Goethe-Institut among the ALTE-standard certificates it currently associates with that spouse situation. That name is not a booking order and not a decision for your file.
+
+This page is the Goethe product path. Whether your file needs A1 at all stays on the [language-requirement guide](/guides/german-family-reunion-language-requirement/). Matching Goethe against telc, ÖSD, and TestDaF stays on [Goethe A1 vs telc A1](/guides/goethe-a1-vs-telc-a1/). This page does not decide a visa, an exemption, or an exam result.
 ## What this page covers, and what it leaves aside
 
 Use the other two pages for the questions they own.
@@ -53,7 +50,6 @@ Use the other two pages for the questions they own.
 - **Comparison page.** How the leaflet’s other names — telc “Start Deutsch 1”, ÖSD “Grundstufe Deutsch 1”, and TestDaF — line up with pages you can actually open. The telc English product page to use is [Start German 1 / telc German A1](https://www.telc.net/en/language-examinations/certificate-exams/german/start-german1-telc-german-a1/). A different guessed English path is not that page.
 
 Do not rebuild the requirement tree or the comparison table here.
-
 ## What the opened Goethe rules support
 
 Checked on 2026-11-11 against the Goethe-Institut Exam Guidelines (Stand 1 September 2025) and the A1 Start Deutsch 1 administration rules of the same date. Those PDFs describe the exam. They are not an acceptance list.
@@ -69,7 +65,6 @@ The same guidelines say:
 - The whole exam may be repeated. The centre can set a period before a resit and tells you that period when it notifies the result. There is no right to a particular next date. Ask the centre. Do not turn a neighbour’s gap into your plan.
 
 The certificate-check service at [goethe.de/verify](https://www.goethe.de/verify) was reachable on 2026-11-11. It checks whether a Goethe certificate is authentic. It does not accept the certificate for a visa and it does not show a seat.
-
 ## What stays needs-verify
 
 Goethe product, overview, and centre HTML returned HTTP 403 on 2026-11-11. They stay **needs-verify**. Do not treat [the overview](https://www.goethe.de/en/spr/prf.html) or [the A1 product page](https://www.goethe.de/ins/de/de/prf/prf/gzsd1.html) as pages this guide has read. The certificate name above comes from the BAMF leaflet and from the exam guidelines, not from those HTML pages.
@@ -80,7 +75,6 @@ These items are unknown until the office that owns them answers:
 - Certificate age, originals, copies, or translations. As a rule (in der Regel), the exam date should not be more than one year old, and a repeated module uses the oldest passed module. That is not automatic expiry, and the spouse FAQ’s silence does not cancel it. The full limit is on the [requirement guide](/guides/german-family-reunion-language-requirement/).
 - How your mission runs the interview sentence in the leaflet: if the interview shows you undoubtedly have the basic command, no separate certificate is needed. That is not a waiver you can award yourself.
 - The fee, the next seat, and the day the certificate will be in your hands.
-
 ## Product path, after the requirement is clear
 
 1. If you still do not know whether A1 applies, return to the [requirement guide](/guides/german-family-reunion-language-requirement/). Do not open a booking form.
@@ -88,7 +82,6 @@ These items are unknown until the office that owns them answers:
 3. If the mission has named this Goethe product, book only through a channel the exam owner or the mission identifies. Confirm the fee, the date, the exact identification document the test centre currently requires, cancellation, and how the certificate is issued. Write the centre’s figures in your notes. Do not copy them onto this page.
 4. Do not convert the “about five days” notice or the “usually 14 days” window between parts into a visa appointment. Unknown certificate days stay unknown.
 5. If the mission names more than one product, stop using brand familiarity. The comparison page is the next check.
-
 ## Reader record
 
 | Field | Entry | Source | Date checked |
@@ -101,7 +94,6 @@ These items are unknown until the office that owns them answers:
 | Fee and dates the centre confirmed |  |  |  |
 | Certificate delivery the centre confirmed |  |  |  |
 | Stop rule before payment |  |  |  |
-
 ## Common mistakes
 
 - Booking Goethe because the leaflet names it, before your mission’s page does.
@@ -110,11 +102,9 @@ These items are unknown until the office that owns them answers:
 - Treating telc “Start Deutsch 1” and “telc Deutsch A1 für Zuwanderer” as the same title. That split lives on the comparison page.
 - Using the five-day notice or the 14-day window between parts as a national result day.
 - Copying Dhaka, Yaoundé, Singapore, or Bern into a file for a different mission.
-
 ## Next action
 
 Save the mission instruction. If the Goethe name is not in it, stay on the [requirement guide](/guides/german-family-reunion-language-requirement/) or move to [Goethe A1 vs telc A1](/guides/goethe-a1-vs-telc-a1/). Use the [pre-booking checklist](/guides/goethe-a1-pre-booking-checklist/) only after the accepted proof is clear. The [Germany A1 hub](/germany-family-reunion-a1/) keeps the order. Settlement and citizenship are the [Germany B1 hub](/germany-b1-settlement-citizenship/).
-
 ## Official sources
 
 Opened on 2026-11-11 unless marked needs-verify.

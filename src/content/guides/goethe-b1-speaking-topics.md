@@ -19,7 +19,7 @@ primaryOfficialAuthorityUrl: "https://www.goethe.de/ins/de/en/prf/prf/gzb1/inf.h
 examOwnerUrl: "https://www.goethe.de/ins/de/en/prf/prf/gzb1.html"
 localExecutionPrompt: "Use current Goethe B1 adult speaking training and confirm any centre-specific format, partner arrangement, date, ID and test-day instruction with the authorised local centre."
 author: "VisaLang Editorial team"
-readingTime: "6"
+readingTime: "2"
 featured: false
 eyebrow: "Germany B1+"
 route: "germany-b1"

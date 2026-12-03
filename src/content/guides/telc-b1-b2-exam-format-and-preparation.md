@@ -20,7 +20,7 @@ primaryOfficialAuthorityUrl: "https://www.telc.net/en/language-examinations/cert
 examOwnerUrl: "https://www.telc.net/en/language-examinations/certificate-exams/german/telc-german-b2/"
 localExecutionPrompt: "Confirm the complete exam name, delivery format, day plan, registration terms, accessibility process and result handover with the selected telc examination centre."
 author: "VisaLang Editorial team"
-readingTime: "9"
+readingTime: "5"
 featured: false
 eyebrow: "Germany · telc"
 route: "germany-telc"
@@ -143,5 +143,3 @@ Create the product record, download the current official mock from that exact pr
 - [telc: B2 official mock package](https://www.telc.net/fileadmin/user_upload/mock_exams/Deutsch/telc_deutsch_b2.zip)
 - [telc: B2 preparation tips](https://www.telc.net/fileadmin/user_upload/pdfs/Handbuch_und_Tipps_fuer_Pruefungsvorbereitung/Deutsch_B2_tipps_zur_Pruefungsvorbereitung.pdf)
 - [telc: language examinations support and FAQ](https://www.telc.net/en/language-examinations/language-examinations-support-faq/)
-
-The source-review date above is the earlier full check. The 2026-11-14 wording is an edit. It does not mean DAAD, Make it in Germany, unread Goethe HTML, or an unpacked telc mock was freshly verified.

@@ -19,7 +19,7 @@ primaryOfficialAuthorityUrl: "https://www.einbuergerung.de/ablauf.php?l=en"
 examOwnerUrl: "https://www.bamf.de/EN/Themen/Integration/ZugewanderteTeilnehmende/Integrationskurse/Abschlusspruefung/abschlusspruefung-node.html"
 localExecutionPrompt: "Compare each ticked item with the competent authority's current page, form, or written reply. Mark every mismatch unresolved. This checklist does not assess eligibility."
 author: "VisaLang Editorial team"
-readingTime: "7"
+readingTime: "8"
 featured: true
 eyebrow: "Germany B1 · submission review"
 route: "germany-b1"

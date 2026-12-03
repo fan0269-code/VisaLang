@@ -20,7 +20,7 @@ primaryOfficialAuthorityUrl: "https://www.bamf.de/DE/Themen/Integration/Zugewand
 examOwnerUrl: "https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/OnlineTestcenter/online-testcenter-node.html"
 localExecutionPrompt: "Ask the competent authority whether your route needs language evidence, civic-knowledge evidence, both, or an accepted alternative, and which exact documents it accepts."
 author: "VisaLang Editorial team"
-readingTime: "12"
+readingTime: "8"
 featured: true
 eyebrow: "Germany B1 · civic knowledge"
 route: "germany-b1"

@@ -21,7 +21,7 @@ examOwnerUrl: "https://www.telc.net/en/language-examinations/language-examinatio
 localExecutionPrompt: "Ask the selected telc examination centre for the exact product, sitting, total price and all current booking terms in writing before payment."
 nextGuideSlug: "telc-b1-b2-exam-format-and-preparation"
 author: "VisaLang Editorial team"
-readingTime: "8"
+readingTime: "5"
 featured: false
 eyebrow: "Germany · telc"
 route: "germany-telc"
@@ -129,5 +129,3 @@ Create the exact-product record, shortlist centres through the current telc find
 - [telc: Rules and Regulations for telc Examinations](https://www.telc.net/fileadmin/user_upload/pdfs/AGB_Pruefungsordnung/10000311_9994-P00-150011.pdf)
 - [telc: Zertifikat Deutsch / telc Deutsch B1](https://www.telc.net/en/language-examinations/certificate-exams/german/certificate-german-telc-german-b1/)
 - [telc: telc Deutsch B2](https://www.telc.net/en/language-examinations/certificate-exams/german/telc-german-b2/)
-
-The source-review date above is the earlier full check. The 2026-11-14 wording is an edit. It does not mean DAAD, Make it in Germany, unread Goethe HTML, or an unpacked telc mock was freshly verified.

@@ -19,7 +19,7 @@ primaryOfficialAuthorityUrl: "https://www.goethe.de/ins/de/en/prf/prf/gzb1/inf.h
 examOwnerUrl: "https://www.goethe.de/ins/de/en/prf/prf/gzb1.html"
 localExecutionPrompt: "Confirm the exact exam product and date, then adapt this editorial template to official practice materials, your available time and any selected-centre instructions."
 author: "VisaLang Editorial team"
-readingTime: "11"
+readingTime: "3"
 featured: false
 eyebrow: "Germany B1 · study planning"
 route: "germany-b1"

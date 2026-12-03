@@ -21,7 +21,7 @@ primaryOfficialAuthorityUrl: "https://libertaciviliimmigrazione.dlci.interno.gov
 examOwnerUrl: "https://cils.unistrasi.it/1/79/73/Livello-CILS-UNO-B1.htm"
 localExecutionPrompt: "Save the current instruction for your exact citizenship basis from the competent Prefettura or responsible consulate, then verify whether it points to a certificate, qualifying study evidence or an applicable exemption before choosing CILS."
 author: "VisaLang Editorial team"
-readingTime: "7"
+readingTime: "3"
 featured: false
 eyebrow: "Italy · Citizenship"
 route: "italy"

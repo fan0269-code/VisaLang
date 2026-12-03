@@ -18,7 +18,7 @@ primaryOfficialAuthorityUrl: "https://www.goethe.de/en/spr/prf/ueb/pa1.html"
 examOwnerUrl: "https://www.goethe.de/en/spr/prf.html"
 localExecutionPrompt: "Use current Goethe A1 adult training to calibrate the plan and confirm the selected centre's date, ID and test-day instructions before relying on the final-week schedule."
 author: "VisaLang Editorial team"
-readingTime: "12"
+readingTime: "3"
 featured: true
 eyebrow: "Germany family reunion"
 route: "germany-a1"

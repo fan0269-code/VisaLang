@@ -20,7 +20,7 @@ primaryOfficialAuthorityUrl: "https://www.gov.uk/guidance/prove-your-english-lan
 examOwnerUrl: "https://www.languagecert.org/en/language-exams/english/languagecert-esol-selt"
 localExecutionPrompt: "Start with the Home Office or GOV.UK SELT list for your confirmed route, then verify the exact LANGUAGECERT product, approved location, identity rules, booking terms, and result-use instructions with LANGUAGECERT."
 author: "VisaLang Editorial team"
-readingTime: "5"
+readingTime: "2"
 featured: false
 eyebrow: "UK · Visa"
 route: "uk"

@@ -20,7 +20,7 @@ primaryOfficialAuthorityUrl: "https://www.goethe.de/ins/de/en/prf/ort.html"
 examOwnerUrl: "https://www.goethe.de/ins/de/en/prf/prf/gzb1.html"
 localExecutionPrompt: "Ask the selected official or authorised centre to confirm the exact B1 product, current fee scope, date, registration, ID, cancellation and result process before payment."
 author: "VisaLang Editorial team"
-readingTime: "8"
+readingTime: "3"
 featured: false
 eyebrow: "Germany B1 · booking"
 route: "germany-b1"

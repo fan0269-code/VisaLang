@@ -20,7 +20,7 @@ primaryOfficialAuthorityUrl: "https://www.canada.ca/en/immigration-refugees-citi
 examOwnerUrl: "https://www.france-education-international.fr/en/test/tcf-canada"
 localExecutionPrompt: "Keep the IRCC programme and conversion decision separate from product details, then compare the exact TEF Canada and TCF Canada options using each owner and selected official centre."
 author: "VisaLang Editorial team"
-readingTime: "8"
+readingTime: "3"
 featured: false
 eyebrow: "Canada · Express Entry"
 route: "canada"

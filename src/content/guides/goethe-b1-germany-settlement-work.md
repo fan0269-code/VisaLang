@@ -20,7 +20,7 @@ primaryOfficialAuthorityUrl: "https://www.bamf.de/DE/Themen/MigrationAufenthalt/
 examOwnerUrl: "https://www.telc.net/sprachpruefungen/deutsch/zertifikat-deutsch-telc-deutsch-b1/"
 localExecutionPrompt: "Identify the exact settlement route and ask the competent local foreigners authority which language proof and document format it currently accepts before choosing an exam."
 author: "VisaLang Editorial team"
-readingTime: "13"
+readingTime: "6"
 featured: true
 eyebrow: "Germany B1 · settlement permit"
 route: "germany-b1"

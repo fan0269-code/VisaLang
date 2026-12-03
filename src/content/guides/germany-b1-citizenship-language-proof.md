@@ -20,7 +20,7 @@ primaryOfficialAuthorityUrl: "https://www.einbuergerung.de/ablauf.php"
 examOwnerUrl: "https://www.telc.net/sprachpruefungen/deutsch/zertifikat-deutsch-telc-deutsch-b1/"
 localExecutionPrompt: "Ask the competent nationality authority which current language document, civic-knowledge document, form and submission method apply to your application."
 author: "VisaLang Editorial team"
-readingTime: "12"
+readingTime: "5"
 featured: true
 eyebrow: "Germany B1 · citizenship planning"
 route: "germany-b1"

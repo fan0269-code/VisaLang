@@ -21,7 +21,7 @@ primaryOfficialAuthorityUrl: "https://www.gov.uk/guidance/prove-your-english-lan
 examOwnerUrl: "https://ielts.org/take-a-test/test-types/ielts-tests-for-uk-visas-and-immigration"
 localExecutionPrompt: "Start with the Home Office or GOV.UK page for your exact route, then match its required skills and CEFR level to an approved IELTS product and location before booking."
 author: "VisaLang Editorial team"
-readingTime: "5"
+readingTime: "3"
 featured: false
 eyebrow: "UK · Visa"
 route: "uk"

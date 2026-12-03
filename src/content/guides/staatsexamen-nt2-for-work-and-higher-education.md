@@ -20,7 +20,7 @@ primaryOfficialAuthorityUrl: "https://www.uva.nl/en/education/admissions/bachelo
 examOwnerUrl: "https://www.staatsexamensnt2.nl/over-het-staatsexamen-nt2/wat-is-het-staatsexamen-nt2"
 localExecutionPrompt: "Before registering, check the current requirement with the authority that receives your application. This page helps you prepare the questions and official sources to use."
 author: "VisaLang Editorial team"
-readingTime: "5"
+readingTime: "2"
 featured: false
 eyebrow: "Netherlands · UvA admissions"
 route: "netherlands"

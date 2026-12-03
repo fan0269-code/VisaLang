@@ -21,7 +21,7 @@ primaryOfficialAuthorityUrl: "https://www.anerkennung-in-deutschland.de/html/en/
 examOwnerUrl: "https://www.telc.net/en/language-examinations/certificate-exams/german/telc-german-b1-b2-nursing/"
 localExecutionPrompt: "Use the Recognition Finder for the profession and work location, obtain the employer's exact job and language requirements, confirm the immigration route with the responsible German mission or foreigners authority, and verify the complete product and local terms with telc and the selected telc examination centre."
 author: "VisaLang Editorial team"
-readingTime: "8"
+readingTime: "5"
 featured: false
 eyebrow: "Germany · telc"
 route: "germany-telc"
@@ -108,5 +108,3 @@ Create the four-row authority record. Start with the Recognition Finder if the p
 - [Make it in Germany: work visa for qualified professionals](https://www.make-it-in-germany.com/en/visa-residence/types/work-qualified-professionals)
 - [telc: telc Deutsch B1·B2 Pflege](https://www.telc.net/en/language-examinations/certificate-exams/german/telc-german-b1-b2-nursing/)
 - [telc: language examinations support and FAQ](https://www.telc.net/en/language-examinations/language-examinations-support-faq/)
-
-The source-review date above is the earlier full check. The 2026-11-14 wording is an edit. It does not mean DAAD, Make it in Germany, unread Goethe HTML, or an unpacked telc mock was freshly verified.

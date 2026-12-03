@@ -21,7 +21,7 @@ primaryOfficialAuthorityUrl: "https://justica.gov.pt/Registos/Nacionalidade/Naci
 examOwnerUrl: "https://caple.letras.ulisboa.pt/exame/2/ciple"
 localExecutionPrompt: "Open the nationality overview that was read. The older guide URL did not return the guide, so the specific profile and document list stay unresolved until the authority shows them."
 author: "VisaLang Editorial team"
-readingTime: "7"
+readingTime: "3"
 featured: false
 eyebrow: "Portugal · Citizenship"
 route: "portugal"

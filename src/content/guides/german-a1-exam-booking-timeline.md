@@ -20,7 +20,7 @@ primaryOfficialAuthorityUrl: "https://www.auswaertiges-amt.de/en/visa-service/bu
 examOwnerUrl: "https://www.telc.net/en/language-examinations/certificate-exams/german/start-german1-telc-german-a1/"
 localExecutionPrompt: "Enter only a date you hold or a date the selected centre or responsible mission has confirmed. If the result date, certificate date, fee, or next seat is unknown, leave it unknown and ask that office before you pay or move an appointment."
 author: "VisaLang Editorial team"
-readingTime: "11"
+readingTime: "9"
 featured: true
 eyebrow: "Germany family reunion"
 route: "germany-a1"

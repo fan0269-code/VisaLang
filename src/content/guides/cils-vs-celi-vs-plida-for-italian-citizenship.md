@@ -20,7 +20,7 @@ primaryOfficialAuthorityUrl: "https://libertaciviliimmigrazione.dlci.interno.gov
 examOwnerUrl: "https://cils.unistrasi.it/1/79/73/Livello-CILS-UNO-B1.htm"
 localExecutionPrompt: "Keep the competent authority's evidence instruction separate from product details, then compare the exact CILS, CELI and PLIDA options using each owner and selected authorised centre."
 author: "VisaLang Editorial team"
-readingTime: "8"
+readingTime: "3"
 featured: false
 eyebrow: "Italy · Citizenship"
 route: "italy"

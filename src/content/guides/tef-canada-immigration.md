@@ -21,7 +21,7 @@ primaryOfficialAuthorityUrl: "https://www.canada.ca/en/immigration-refugees-citi
 examOwnerUrl: "https://www.lefrancaisdesaffaires.fr/en/candidate/test-evaluation-francais/tef-canada/"
 localExecutionPrompt: "Select the exact Express Entry programme on IRCC, save its current French-language requirement, accepted test and test-specific conversion instructions, then verify the TEF Canada product and selected official centre."
 author: "VisaLang Editorial team"
-readingTime: "7"
+readingTime: "2"
 featured: false
 eyebrow: "Canada · Express Entry"
 route: "canada"

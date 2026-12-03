@@ -20,7 +20,7 @@ primaryOfficialAuthorityUrl: "https://www.bamf.de/SharedDocs/Anlagen/DE/Migratio
 examOwnerUrl: "https://www.telc.net/sprachpruefungen/zertifikatspruefung/deutsch/start-deutsch-1-/-telc-deutsch-a1/"
 localExecutionPrompt: "Ask the responsible authority which exact proof is accepted, then obtain the selected official or authorised centre's exact product, date, fee, registration, ID, result, certificate, cancellation, and rescheduling terms."
 author: "VisaLang Editorial team"
-readingTime: "13"
+readingTime: "6"
 featured: true
 eyebrow: "Germany family reunion"
 route: "germany-a1"

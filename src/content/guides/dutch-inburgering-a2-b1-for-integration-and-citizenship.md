@@ -20,7 +20,7 @@ primaryOfficialAuthorityUrl: "https://ind.nl/en/living-in-the-netherlands-with-a
 examOwnerUrl: "https://www.inburgeren.nl/en/taking-the-integration-exam/index.jsp"
 localExecutionPrompt: "Name the exact residence, naturalisation, or civic-integration task; then copy the applicable act, PIP route, exam components, level, deadline, and exception status from IND, the municipality, Mijn Inburgering, or the PIP instead of inferring them."
 author: "VisaLang Editorial team"
-readingTime: "8"
+readingTime: "4"
 featured: false
 eyebrow: "Netherlands · Integration"
 route: "netherlands"
