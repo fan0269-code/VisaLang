@@ -72,7 +72,7 @@ assert.ok(mobile.includes("'/guides/?language=zh'") && mobile.includes('中文�
 assert.ok(a1Hub.includes('href="/germany-b1-settlement-citizenship/"'), 'A1 hub points settlement and citizenship elsewhere');
 assert.ok(b1Hub.includes('href="/germany-family-reunion-a1/"') && b1Hub.includes('href="/zh/germany-family-reunion-a1/"'), 'B1 hub points family reunion to the A1 hubs');
 assert.ok(css.includes('@media (max-width: 1024px)') && css.includes('.mobile-navigation { display: block; }'), 'primary nav collapses at the approved 1024px breakpoint');
-assert.ok(css.includes('color: #0d1725;'), 'dark-mode primary actions use dark text on the light blue fill');
+assert.ok(css.includes('--on-primary: #0d1725') && css.includes('color: var(--on-primary)'), 'dark-mode primary actions use the dark on-primary token');
 assert.ok(!css.includes('.route-selector a:hover { background: var(--primary); color: #fff; }'), 'route chips do not invert to white on primary');
 assert.ok(read('docs/SITE_AUDIT_2026-11-07.md').includes('HTTP 521') && read('docs/SITE_AUDIT_2026-11-07.md').includes('not ready to apply'), 'audit records the live outage and refuses an AdSense-ready claim');
 

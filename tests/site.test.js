@@ -9,6 +9,7 @@ require('./germany-a1-cluster.test.js');
 require('./fan-42-germany-a1-requirement.test.js');
 require('./fan-73-guide-trust.test.js');
 require('./fan-75-css-cascade.test.js');
+require('./contrast.test.js');
 require('./germany-b1-cluster.test.js');
 require('./germany-testdaf-cluster.test.js');
 require('./p0-five-countries.test.js');
