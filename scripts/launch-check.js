@@ -136,17 +136,30 @@ if (routeFinder.includes('href="/tools/" aria-current="location"') && routeFinde
 const guidePages = pages.filter(({ route }) => route.startsWith('/guides/') && !route.startsWith('/guides/category/') && route !== '/guides/');
 const guideFailures = guidePages.filter(({ html }) => {
   const types = jsonLdTypes(html);
-  const orderedSections = ['id="direct-answer"', 'id="who-this-applies-to"', 'id="key-decisions"', 'id="detailed-explanation"', 'id="what-to-verify-officially"', 'id="common-mistakes"', 'id="next-action"', 'id="official-sources"'];
-  let previousIndex = -1;
-  const sectionsInvalid = orderedSections.some((marker) => {
+  const requiredSections = ['id="direct-answer"', 'id="detailed-explanation"', 'id="what-to-verify-officially"', 'id="next-action"', 'id="official-sources"'];
+  const sectionIndex = (marker) => {
     const index = html.indexOf(marker);
-    const invalid = index <= previousIndex || occurrences(html, new RegExp(marker, 'g')) !== 1;
-    previousIndex = index;
+    if (index < 0) return null;
+    return occurrences(html, new RegExp(marker, 'g')) === 1 ? index : -1;
+  };
+  let previousIndex = -1;
+  const requiredInvalid = requiredSections.some((marker) => {
+    const index = sectionIndex(marker);
+    const invalid = index === null || index < 0 || index <= previousIndex;
+    if (typeof index === 'number' && index >= 0) previousIndex = index;
     return invalid;
   });
+  const whoIndex = sectionIndex('id="who-this-applies-to"');
+  const mistakeIndex = sectionIndex('id="common-mistakes"');
+  const optionalInvalid = html.includes('id="key-decisions"')
+    || whoIndex === -1
+    || (typeof whoIndex === 'number' && (whoIndex <= html.indexOf('id="direct-answer"') || whoIndex >= html.indexOf('id="detailed-explanation"')))
+    || mistakeIndex === -1
+    || (typeof mistakeIndex === 'number' && (mistakeIndex <= html.indexOf('id="what-to-verify-officially"') || mistakeIndex >= html.indexOf('id="next-action"')));
+  const sectionsInvalid = requiredInvalid || optionalInvalid;
   return !types.has('Article') || !types.has('BreadcrumbList') || occurrences(html, /class="article-toc"/g) !== 1 || occurrences(html, /class="guide-disclaimer"/g) !== 1 || sectionsInvalid;
 }).map(({ route }) => route);
-if (!guideFailures.length) pass(`All ${guidePages.length} guide pages have Article/Breadcrumb data, one TOC, one disclaimer, and eight ordered semantic sections.`); else fail(`Guide layout failures: ${guideFailures.slice(0, 5).join(', ')}`);
+if (!guideFailures.length) pass(`All ${guidePages.length} guide pages have Article/Breadcrumb data, one TOC, one disclaimer, and the required sections in order.`); else fail(`Guide layout failures: ${guideFailures.slice(0, 5).join(', ')}`);
 
 const sourceReviewFailures = guidePages.filter(({ route, html }) => {
   const slug = route.split('/').filter(Boolean).at(-1);

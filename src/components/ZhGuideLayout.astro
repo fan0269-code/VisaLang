@@ -16,6 +16,9 @@ export interface Props {
   updatedDate?: string;
   englishHref?: string;
   related?: string[];
+  who?: string;
+  commonMistakes?: string;
+  nextAction?: string;
 }
 
 const {
@@ -24,6 +27,9 @@ const {
   slug,
   englishHref: englishHrefOverride,
   related = [],
+  who,
+  commonMistakes,
+  nextAction,
 } = Astro.props;
 
 const canonicalURL = `https://visalang.org/zh/guides/${slug}/`;
@@ -46,14 +52,16 @@ const reviewerRoleLabels = {
 const reviewerRoleLabel = guideRecord.reviewedByRole
   ? reviewerRoleLabels[guideRecord.reviewedByRole]
   : '尚未完成独立中文来源复核';
+const responsibility = guideRecord.sourceReviewStatus === 'reviewed'
+  ? `责任边界：VisaLang 不判断个案是否适用、是否豁免、证书是否被接受、材料是否充分或申请结果；最终决定在${guideRecord.finalDecisionAuthorityType}。`
+  : '责任边界：VisaLang 不判断个案是否适用、是否豁免、证书是否被接受、材料是否充分或申请结果；先向最终决定机关确认，再报名或递交材料。';
 const tocHeadings = [
   { text: '直接答案', id: 'direct-answer', depth: 2 },
-  { text: '适用对象', id: 'who-this-applies-to', depth: 2 },
-  { text: '关键决策', id: 'key-decisions', depth: 2 },
+  ...(who ? [{ text: '适用对象', id: 'who-this-applies-to', depth: 2 }] : []),
   { text: '详细说明', id: 'detailed-explanation', depth: 2 },
   { text: '需要向官方核验什么', id: 'what-to-verify-officially', depth: 2 },
-  { text: '常见错误', id: 'common-mistakes', depth: 2 },
-  { text: '下一步行动', id: 'next-action', depth: 2 },
+  ...(commonMistakes ? [{ text: '常见错误', id: 'common-mistakes', depth: 2 }] : []),
+  ...(nextAction ? [{ text: '下一步行动', id: 'next-action', depth: 2 }] : []),
   { text: '官方来源', id: 'official-sources', depth: 2 },
 ];
 
@@ -114,36 +122,45 @@ const jsonLD = {
     <ArticleLayout articleId="zh-guide-content" headings={tocHeadings} locale="zh-CN">
       <div slot="article-header" class="guide-article__header">
         <p class="eyebrow">德国 A1 / 中文指南</p>
-        <div class="guide-scope-line"><GuideStatusBadge status={guideRecord.contentStatus} locale="zh-CN" /><span>国家：德国</span><span>路线：配偶团聚 / 家庭团聚 A1</span></div>
+        <div class="guide-scope-line"><span>国家：德国</span><span>路线：配偶团聚 / 家庭团聚 A1</span></div>
         <h1>{title}</h1>
-        <section class="guide-summary-box" id="direct-answer" aria-label="指南摘要"><h2>直接答案</h2><p class="guide-summary">{description}</p></section>
-        <dl class="guide-meta" aria-label="文章责任和来源状态"><div><dt>首次发布</dt><dd><time datetime={guideRecord.publishedDate}>{guideRecord.publishedDate}</time></dd></div><div><dt>最近更新</dt><dd><time datetime={updatedDate}>{updatedDate}</time></dd></div><div><dt>来源审查</dt><dd><LastCheckedBadge date={guideRecord.sourceReviewedAt} status={guideRecord.sourceReviewStatus} locale="zh-CN" /></dd></div><div><dt>作者</dt><dd>{guideRecord.author}</dd></div><div><dt>审查角色</dt><dd>{reviewerRoleLabel}</dd></div><div><dt>阅读时间</dt><dd>约 {guideRecord.readingTime} 分钟</dd></div></dl>
-        <section class="decision-authority" aria-labelledby="zh-who-decides-title"><h2 id="zh-who-decides-title">谁最终决定？</h2><p><strong>最终决定机关：</strong>{guideRecord.finalDecisionAuthorityType}</p><p><a class="official-source-link" href={guideRecord.primaryOfficialAuthorityUrl}>打开官方主管机关入口</a></p>{guideRecord.sourceReviewStatus === 'reviewed' ? <p>本页已记录独立中文来源复核日期。</p> : <p class="verification-pending"><strong>独立中文来源复核待完成。</strong>当前官方入口用于帮助你执行核验，不表示 VisaLang 已替你确认个案结论。</p>}<p>VisaLang 不判断个案是否适用、是否豁免、证书是否被接受、材料是否充分或申请结果。</p></section>
+        <p class="guide-byline">
+          <GuideStatusBadge status={guideRecord.contentStatus} locale="zh-CN" />
+          <span class="guide-byline__sep" aria-hidden="true">·</span>
+          <span>更新于 <time datetime={updatedDate}>{updatedDate}</time></span>
+          <span class="guide-byline__sep" aria-hidden="true">·</span>
+          <LastCheckedBadge date={guideRecord.sourceReviewedAt} status={guideRecord.sourceReviewStatus} locale="zh-CN" />
+          <span class="guide-byline__sep" aria-hidden="true">·</span>
+          <span>约 {guideRecord.readingTime} 分钟</span>
+        </p>
+        <section class="guide-summary-box" id="direct-answer" aria-labelledby="zh-direct-answer-title">
+          <h2 id="zh-direct-answer-title">直接答案</h2>
+          <p class="guide-summary-answer">{description}</p>
+          {guideRecord.sourceReviewStatus === 'reviewed' ? <p class="guide-decision-line"><strong>最终决定：</strong>{guideRecord.finalDecisionAuthorityType} <span aria-hidden="true">·</span> <a class="official-source-link" href={guideRecord.primaryOfficialAuthorityUrl}>官方主管机关入口（外部链接）</a></p> : <p class="guide-decision-line verification-pending"><strong>独立中文来源复核待完成。</strong>当前官方入口用于帮助你执行核验，不表示 VisaLang 已替你确认个案结论。</p>}
+          <p class="guide-summary-responsibility">{responsibility}</p>
+        </section>
       </div>
-      <VerificationAlert title="行动前再次核验"><p>政策、考位、费用和证书接受范围可能变化，请以官方最新要求为准。</p></VerificationAlert>
-      <VerificationAlert title="本地执行核验"><p>{guideRecord.localExecutionPrompt}</p></VerificationAlert>
-      <section class="guide-template-box" id="who-this-applies-to">
-        <h2>适用对象</h2>
-        <p>适合已经在规划德国配偶团聚或家庭团聚、需要把“是否需要 A1、该考什么、何时报名、材料怎么准备”拆成可核验步骤的中文用户。</p>
-        <p><strong>不适用边界：</strong>它不替代德国使领馆、BAMF、Goethe、telc、当地考点或个案审核人员的决定，也不能据此判断你一定豁免、一定被接受或一定能按时出证。</p>
-      </section>
-      <section id="key-decisions"><h2>关键决策</h2><ol><li>先确认负责接收语言证明的机构。</li><li>确认准确的证书、等级、考试版本和材料形式。</li><li>再核验当地报名、证件、费用、出分、退改和时间安排。</li></ol></section>
+      <VerificationAlert title="行动前再次核验"><p>政策、考位、费用和证书接受范围可能变化，请以官方最新要求为准。</p>{guideRecord.localExecutionPrompt && <p>{guideRecord.localExecutionPrompt}</p>}</VerificationAlert>
+      {who && <section id="who-this-applies-to"><h2>适用对象</h2><div set:html={who}></div></section>}
       <section id="detailed-explanation"><h2>详细说明</h2><slot /></section>
       <section id="what-to-verify-officially"><h2>需要向官方核验什么</h2><p>先向最终决定机关确认这项证明是否适用于你的路线，再向考试主办方确认准确考试产品，最后向所选官方或授权考点确认本地报名和执行规则。</p></section>
-      <section id="common-mistakes"><h2>常见错误</h2><ul><li>没有确认个案要求就先报名。</li><li>把旧费用、旧考位或他人经验当作当前规则。</li><li>只比较考试品牌，不核对准确证书与材料形式。</li></ul></section>
-      <section class="guide-template-box" id="next-action">
-        <h2>下一步行动</h2>
-        <ol>
-          <li>先把自己的申请地、签证节点和护照姓名拼写记下来。</li>
-          <li>回到本页引用的官方来源，保存与你个案有关的当前页面和查看日期。</li>
-          <li>再从下方“下一步可以看”进入相邻的报名、材料或备考问题。</li>
-        </ol>
-      </section>
+      {commonMistakes && <section id="common-mistakes"><h2>常见错误</h2><div set:html={commonMistakes}></div></section>}
+      {nextAction && <section id="next-action"><h2>下一步行动</h2><div set:html={nextAction}></div></section>}
       <section class="guide-template-box" id="official-sources"><h2>官方来源</h2><p>提交材料或付款报名前，请核对当前德国使领馆、BAMF、Goethe-Institut、telc 和当地考点页面。</p><ul>{zhCoreOfficialSources.map((source) => <li><a href={source.href}>{source.name}</a></li>)}</ul></section>
       <section class="guide-disclaimer" id="disclaimer">
         <h2>合规提醒</h2>
         <p>VisaLang 不提供签证法律意见，不承诺通过考试或签证，不提供泄题、真题答案或任何违规材料。遇到费用、考试日期、豁免条件、证书有效期和接受范围，请以官方最新要求为准。</p>
       </section>
+      <details class="guide-provenance">
+        <summary>关于这篇指南</summary>
+        <dl>
+          <div><dt>作者</dt><dd>{guideRecord.author}</dd></div>
+          <div><dt>审查角色</dt><dd>{reviewerRoleLabel}</dd></div>
+          <div><dt>首次发布</dt><dd><time datetime={guideRecord.publishedDate}>{guideRecord.publishedDate}</time></dd></div>
+          <div><dt>来源核验</dt><dd><LastCheckedBadge date={guideRecord.sourceReviewedAt} status={guideRecord.sourceReviewStatus} locale="zh-CN" /></dd></div>
+        </dl>
+        <p>记录过一次审查，不等于今天每一句都重新核对过。</p>
+      </details>
       <div class="button-row"><CopyButton target="#zh-guide-content" label="复制指南" /><PrintButton label="打印指南" /></div>
     </ArticleLayout>
     <section class="guide-related" aria-labelledby="zh-next-tool-title"><h2 id="zh-next-tool-title">下一步工具（英文）</h2><p>工具页面目前只有英文界面，结果仍会明确要求回到官方来源核验。</p><div class="button-row"><a class="button button--primary" href="/tools/route-finder/">路线查找器（英文）</a><a class="button button--secondary" href="/tools/checklist-generator/">要求核对清单（英文）</a></div></section>

@@ -46,7 +46,7 @@ const html = fs.readFileSync(`dist/guides/${slug}/index.html`, 'utf8');
 assert.match(html, /Official sources last checked: <time datetime="2026-08-14">2026-08-14<\/time>/, 'the generated guide still shows the 2026-08-14 source check');
 assert.doesNotMatch(html, /Official verification pending/, 'the reviewed guide does not render a conflicting pending state');
 assert.match(html, /Source-reviewed verification responsibilities for this guide/, 'the generated guide renders the bounded authority and source responsibilities');
-assert.match(html, /Final decision authority:<\/strong> Responsible German mission, embassy or consulate and any competent receiving immigration authority/, 'the generated guide renders the responsible authority boundary');
+assert.match(html, /Final decision:<\/strong> Responsible German mission, embassy or consulate and any competent receiving immigration authority/, 'the generated guide renders the responsible authority boundary');
 assert.match(html, />Starter overview<\//, 'the bounded source review does not promote content maturity');
 assert.doesNotMatch(html, />Route structure complete<\/|>Core route structure<\//, 'the generated guide remains outside mature content states');
 

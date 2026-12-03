@@ -279,15 +279,17 @@ assert.ok(src.reminder.includes('ToolResultSupport'), 'Reminder Planner offers s
 assert.equal((src.guide.match(/<h1>/g) || []).length, 1, 'ArticleLayout declares one H1');
 assert.ok(src.article.includes('<ArticleTOC'), 'ArticleLayout uses one shared TOC');
 assert.ok(src.article.indexOf('<slot name="article-header"') < src.article.indexOf('<ArticleTOC') && src.article.indexOf('<ArticleTOC') < src.article.indexOf('<slot />'), 'article DOM order is header, TOC, then body at every viewport');
-assert.doesNotMatch(src.css, /\.article-toc\s*\{[^}]*grid-row/s, 'TOC is not visually reordered with grid-row');
+assert.match(src.css, /\.guide-article > \.article-toc \{[\s\S]*?grid-row: 1 \/ -1;/, 'desktop TOC stays inside the article and occupies the right column');
+assert.match(src.css, /@media \(max-width: 1024px\) \{[\s\S]*?\.guide-article \{ display: block; \}[\s\S]*?\.guide-article > \.article-toc \{ position: static;/, 'TOC returns to source order at the 1024px breakpoint');
 assert.ok(src.guide.includes('<ArticleLayout') && src.zhGuide.includes('<ArticleLayout'), 'English and Chinese guides share ArticleLayout');
 assert.ok(src.guide.includes('sourceReviewStatus'), 'ArticleLayout distinguishes update and source-review states');
 assert.ok(read('src/data/article-sections.ts').includes('buildArticleSections'), 'ArticleLayout uses a build-time Markdown sectioner');
 for (const section of ['who', 'detailed', 'commonMistakes', 'nextAction', 'officialSources']) assert.ok(read('src/data/article-sections.ts').includes(section), `article sectioner preserves ${section}`);
-for (const id of ['direct-answer', 'who-this-applies-to', 'key-decisions', 'detailed-explanation', 'what-to-verify-officially', 'common-mistakes', 'next-action', 'official-sources']) {
-  assert.ok(src.guide.includes(`id="${id}"`), `English article renders ordered section ${id}`);
-  assert.ok(src.zhGuide.includes(`id="${id}"`), `Chinese article renders ordered section ${id}`);
+for (const id of ['direct-answer', 'who-this-applies-to', 'detailed-explanation', 'what-to-verify-officially', 'common-mistakes', 'next-action', 'official-sources']) {
+  assert.ok(src.guide.includes(`id="${id}"`), `English article can render section ${id}`);
+  assert.ok(src.zhGuide.includes(`id="${id}"`), `Chinese article can render section ${id}`);
 }
+assert.ok(!src.guide.includes('id="key-decisions"') && !src.zhGuide.includes('id="key-decisions"'), 'key-decisions boilerplate is not part of the guide template');
 assert.ok(!read('src/pages/guides/[slug].astro').includes('GermanyA1RouteSupport'), 'guide pages no longer add the duplicate Germany A1 shell');
 assert.ok(src.guide.includes("'@type': 'Article'"), 'articles emit Article data');
 assert.ok(src.guide.includes("'@type': 'BreadcrumbList'"), 'articles emit BreadcrumbList data');
@@ -330,8 +332,8 @@ assert.match(read('src/content/guides/germany-b1-citizenship-language-proof.md')
 assert.ok(src.guides.includes('resolveGuideContentStatus(guide.data)'), 'guide cards use the shared content-status gate');
 assert.ok(src.guide.includes('resolveGuideContentStatus'), 'article headers use the shared content-status gate');
 assert.ok(src.guide.includes('showSourceFactTable') && src.guide.includes('sourceReviewStatus === \'reviewed\''), 'source fact tables require reviewed controlled metadata');
-assert.ok(src.guide.includes('Who decides this?') && src.guide.includes('Official verification pending.'), 'English guides expose the deciding-authority boundary');
-assert.ok(src.zhGuide.includes('谁最终决定？') && src.zhGuide.includes('独立中文来源复核待完成'), 'Chinese guides preserve an explicit pending source boundary');
+assert.ok(src.guide.includes('Final decision:') && src.guide.includes('Official verification pending.'), 'English guides expose the deciding-authority boundary');
+assert.ok(src.zhGuide.includes('最终决定：') && src.zhGuide.includes('独立中文来源复核待完成'), 'Chinese guides preserve an explicit pending source boundary');
 assert.ok(src.guide.includes("author: { '@type': 'Organization', name: author }") && src.zhGuide.includes("author: { '@type': 'Organization', name: guideRecord.author }"), 'Article JSON-LD authors use a controlled Organization type with the same controlled name, without inventing a Person');
 assert.ok(src.guideTaxonomy.includes('Guides remain outside primary discovery until their source and content status meet the publication gate.'), 'other categories explain the fail-closed discovery boundary');
 assert.ok(src.guides.includes('history.replaceState'), 'guide filters persist to URL parameters');
