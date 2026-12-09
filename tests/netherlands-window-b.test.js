@@ -18,7 +18,7 @@ const nt2 = read(`src/content/guides/${nt2Slug}.md`);
 assert.equal(field(inburgering, 'contentStatus'), 'verification-pending', 'the Inburgering guide remains verification-pending');
 assert.equal(field(inburgering, 'sourceReviewStatus'), 'reviewed', 'the Inburgering guide keeps the controlled source-review state');
 assert.equal(field(inburgering, 'sourceReviewedAt'), '2026-08-15', 'the Inburgering guide records the FAN-40 official-source recheck');
-assert.equal(field(inburgering, 'updatedDate'), '2026-11-14', 'the Inburgering guide records the 2026-11-14 footer correction');
+assert.equal(field(inburgering, 'updatedDate'), '2026-12-03', 'the Inburgering guide records the 2026-12-03 IND quotation separately from the earlier source review');
 assert.equal(field(inburgering, 'reviewedByRole'), 'source-review', 'the Inburgering guide records the controlled reviewer role');
 assert.equal(field(inburgering, 'noindex'), 'true', 'the pending Inburgering guide explicitly remains outside indexing');
 assert.equal(field(inburgering, 'adsEligible'), 'false', 'the pending Inburgering guide explicitly remains advertising-free');

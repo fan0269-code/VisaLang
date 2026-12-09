@@ -284,7 +284,7 @@ for (const slug of ['spain', 'france']) {
 assert.match(routeInventory.note, /not proof that every unlinked main route was found|Not exhausted|unknown/i, 'the route inventory does not claim unknown routes are exhausted');
 assert.equal(categoryIndexEligible(0, false), false, 'an empty category without the flag is also noindex today; that is not the Spain/France guard');
 const highRiskEntries = entries.filter(({ source }) => highRiskCategories.has(field(source, 'category')));
-assert.equal(highRiskEntries.length, 15, 'the high-risk collection reflects the consolidated Finland guide');
+assert.equal(highRiskEntries.length, 14, 'the high-risk collection reflects the Finland consolidation and the Spain level-page merge');
 for (const { file, source } of highRiskEntries) {
   assert.equal(field(source, 'contentStatus'), 'verification-pending', `${file} remains verification-pending without a reviewed source package`);
   for (const fieldName of ['primaryIntent', 'audienceScope', 'finalDecisionAuthorityType', 'examOwnerUrl', 'localExecutionPrompt']) {
@@ -342,9 +342,9 @@ assert.equal(field(ukChoice, 'contentStatus'), 'verification-pending', 'Language
 assert.equal(field(ukRequirement, 'sourceReviewStatus'), 'reviewed', 'IELTS UKVI source review status is not downgraded or promoted');
 assert.equal(field(ukChoice, 'sourceReviewStatus'), 'reviewed', 'LanguageCert SELT source review status is not downgraded or promoted');
 assert.equal(field(ukRequirement, 'sourceReviewedAt'), '2026-07-21', 'IELTS UKVI keeps the earlier source-review date');
-assert.equal(field(ukRequirement, 'updatedDate'), '2026-11-14', 'IELTS UKVI records the 2026-11-14 edit separately');
+assert.equal(field(ukRequirement, 'updatedDate'), '2026-12-03', 'IELTS UKVI records the 2026-12-03 approved-name edit separately from the earlier source review');
 assert.equal(field(ukChoice, 'sourceReviewedAt'), '2026-07-21', 'LanguageCert SELT keeps the earlier source-review date');
-assert.equal(field(ukChoice, 'updatedDate'), '2026-11-14', 'LanguageCert SELT records the 2026-11-14 edit separately');
+assert.equal(field(ukChoice, 'updatedDate'), '2026-12-03', 'LanguageCert SELT records the 2026-12-03 GOV.UK list edit separately from the earlier source review');
 assert.notEqual(field(ukRequirement, 'primaryIntent'), field(ukChoice, 'primaryIntent'), 'UK pages record distinct primary intents');
 assert.notEqual(field(ukRequirement, 'audienceScope'), field(ukChoice, 'audienceScope'), 'UK pages record distinct audience scopes');
 assert.notEqual(field(ukRequirement, 'localExecutionPrompt'), field(ukChoice, 'localExecutionPrompt'), 'UK pages record distinct local execution prompts');
@@ -395,8 +395,7 @@ const highRiskAudit = fs.readFileSync('docs/HIGH_RISK_ROUTE_SOURCE_AUDIT.md', 'u
 for (const { file } of highRiskEntries) assert.ok(highRiskAudit.includes(`src/content/guides/${file}`), `${file} appears in the high-risk source audit`);
 
 const blockedClaims = {
-  'dele-levels-spanish-citizenship': /legal minimum|not required for citizenship|DELE A2 is the standard reference/i,
-  'dele-a2-ccse-spanish-citizenship': /10 years|2 years for some nationalities|must pass both/i,
+  'dele-a2-ccse-spanish-citizenship': /10 years|2 years for some nationalities|must pass both|legal minimum|not required for citizenship|DELE A2 is the standard reference/i,
   'delf-b1-b2-french-work-study': /accepted for life|accepted by every|often requires B2 or C1|lifetime acceptance/i,
   'tcf-irn-french-residence': /Applicants for a multi-year residence permit|Applicants for French citizenship|requiring a B1 level/i,
   'staatsexamen-nt2-for-work-and-higher-education': /For vocational education \(MBO\) and jobs|For higher education \(HBO\/university\)|NT2 is the one/i,
@@ -414,7 +413,7 @@ for (const [slug, { authority, scope, eyebrow }] of Object.entries(newlyReviewed
   const source = bySlug.get(slug)?.source || '';
   assert.equal(field(source, 'sourceReviewStatus'), 'reviewed', `${slug} records the completed page-specific source review`);
   assert.equal(field(source, 'sourceReviewedAt'), '2026-07-19', `${slug} keeps the earlier source-review date`);
-  assert.equal(field(source, 'updatedDate'), '2026-11-14', `${slug} records the 2026-11-14 edit separately`);
+  assert.equal(field(source, 'updatedDate'), slug === 'tcf-irn-french-residence' ? '2026-12-03' : '2026-11-14', `${slug} records its edit separately from the earlier source review`);
   assert.equal(field(source, 'reviewedByRole'), 'source-review', `${slug} records the controlled reviewer role`);
   assert.equal(field(source, 'contentStatus'), 'verification-pending', `${slug} remains pending for reader-specific acceptance and execution`);
   assert.match(field(source, 'primaryOfficialAuthorityUrl'), authority, `${slug} records a named final-decision authority or receiving institution`);
@@ -445,7 +444,7 @@ assert.match(highRiskSourceAudit, /P0-3 page-specific authority review — 2026-
 assert.match(highRiskSourceAudit, /FRANCE_HIGH_RISK_SOURCE_REVIEW_2026-07-19\.md/, 'the high-risk audit links the France evidence matrix');
 assert.match(highRiskSourceAudit, /NETHERLANDS_NT2_SOURCE_REVIEW_2026-07-19\.md/, 'the high-risk audit links the Netherlands evidence matrix');
 
-for (const slug of ['dele-levels-spanish-citizenship', 'dele-a2-ccse-spanish-citizenship']) {
+for (const slug of ['dele-a2-ccse-spanish-citizenship']) {
   const source = bySlug.get(slug)?.source || '';
   assert.equal(field(source, 'sourceReviewStatus'), 'reviewed', `${slug} records the completed narrow source review`);
   assert.equal(field(source, 'sourceReviewedAt'), '2026-07-19', `${slug} records the agent source re-review date`);
@@ -455,14 +454,13 @@ for (const slug of ['dele-levels-spanish-citizenship', 'dele-a2-ccse-spanish-cit
 }
 
 const spainRequirement = bySlug.get('dele-a2-ccse-spanish-citizenship')?.source || '';
-const spainChoice = bySlug.get('dele-levels-spanish-citizenship')?.source || '';
+assert.ok(!bySlug.has('dele-levels-spanish-citizenship'), 'the DELE levels page is merged into the requirement page');
 assert.equal(field(spainRequirement, 'decisionStage'), 'requirement', 'Spain starts with the citizenship requirement and evidence question');
-assert.equal(field(spainRequirement, 'nextGuideSlug'), 'dele-levels-spanish-citizenship', 'Spain requirement page continues to the certificate-choice page');
-assert.ok(!arrayField(spainRequirement, 'supportingGuideSlugs').includes('dele-levels-spanish-citizenship'), 'Spain requirement keeps its primary next page out of supporting links');
-assert.equal(field(spainChoice, 'decisionStage'), 'choice', 'Spain certificate page remains a choice step');
-assert.equal(field(spainChoice, 'nextGuideSlug'), '', 'Spain certificate-choice page terminates instead of looping to the requirement page');
-assert.ok(arrayField(spainChoice, 'supportingGuideSlugs').includes('dele-a2-ccse-spanish-citizenship'), 'Spain certificate choice keeps the requirement page as supporting context');
-assert.equal(field(spainRequirement, 'updatedDate'), '2026-11-22', 'the DELE A2 wording change is dated separately from the earlier source review');
+assert.equal(field(spainRequirement, 'nextGuideSlug'), '', 'the merged Spain requirement page is terminal');
+assert.ok(!arrayField(spainRequirement, 'supportingGuideSlugs').includes('dele-levels-spanish-citizenship'), 'Spain requirement does not link the merged page as supporting context');
+assert.match(spainRequirement, /SIELE site/, 'the merged Spain page keeps SIELE as an unverified question');
+assert.match(spainRequirement, /does not say a Spanish nationality file accepts SIELE/, 'SIELE is not treated as accepted citizenship proof');
+assert.equal(field(spainRequirement, 'updatedDate'), '2026-12-03', 'the DELE A2 merge is dated separately from the earlier source review');
 assert.equal(field(spainRequirement, 'sourceReviewedAt'), '2026-07-19', 'the DELE A2 header source-review date stays the earlier check');
 assert.equal(field(spainRequirement, 'contentStatus'), 'verification-pending', 'the DELE A2 page stays verification pending after the sede split');
 assert.doesNotMatch(spainRequirement, /residence page opened on 2026-11-14 names a residence-nationality route and a separate request for dispensation/i, 'V-ES-SEDE-1 no longer attributes the Cervantes dispensation request to the residence page');
@@ -478,7 +476,6 @@ assert.match(spainRequirement, /\[Spanish Ministry of Justice residence-national
 assert.match(spainRequirement, /\[Cervantes-test dispensation procedure\]\(https:\/\/sede\.mjusticia\.gob\.es\/es\/tramites\/nacionalidad-espanola\)/, 'Start with keeps the dispensation procedure on the sede URL');
 assert.doesNotMatch(spainRequirement, /790|€|EUR\s?\d|formulario/i, 'the DELE A2 page does not copy form 790 or a fee amount');
 assert.doesNotMatch(spainRequirement, /2027/, 'the DELE A2 page does not copy a 2027 exam-session overview');
-assert.doesNotMatch(spainChoice, /residence page opened on 2026-11-14 names a residence-nationality route and a separate request for dispensation/i, 'the DELE levels page does not repeat the mis-attributed residence sentence');
 
 const spainPilotAudit = fs.readFileSync('docs/SPAIN_CONTENT_SOURCE_PILOT_2026-07-16.md', 'utf8');
 assert.match(spainPilotAudit, /AGENT_REREVIEW_COMPLETED_WITH_APPLICANT_BOUNDARY/, 'Spain pilot records the agent pre-review disposition');
@@ -493,7 +490,7 @@ assert.doesNotMatch(contentMap, /^1\. A named human reviewer must inspect and in
 assert.match(contentMap, /Project-owner wording acceptance completed on 2026-07-19/i, 'the content ledger records the completed Spain wording acceptance');
 assert.doesNotMatch(highRiskSourceAudit, /Human review of retained Ministry-first wording/, 'the high-risk audit closes the wording-review requirement for both Spain pages');
 
-for (const source of [spainRequirement, spainChoice]) {
+for (const source of [spainRequirement]) {
   assert.doesNotMatch(source, /\b(?:1|2|5|10|one|two|five|ten)[ -]years?\b/i, 'Spain pilot does not publish fixed residence-year shortcuts');
   assert.doesNotMatch(source, /\b(?:must|required to)\s+(?:take|pass)\s+(?:the\s+)?(?:DELE|CCSE|both)\b/i, 'Spain pilot does not publish a universal named-exam rule');
   assert.doesNotMatch(source, /\b(?:no exemptions?|cannot be exempt|everyone must|all applicants? must)\b/i, 'Spain pilot does not publish a universal exemption or applicant rule');

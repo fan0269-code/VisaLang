@@ -4,7 +4,7 @@ description: "Provider-choice LanguageCert SELT guide for checking a UK route re
 category: "uk"
 slug: "languagecert-selt-uk-visa"
 publishedDate: "2026-07-01"
-updatedDate: "2026-11-14"
+updatedDate: "2026-12-03"
 contentStatus: "verification-pending"
 noindex: true
 adsEligible: false
@@ -20,7 +20,7 @@ primaryOfficialAuthorityUrl: "https://www.gov.uk/guidance/prove-your-english-lan
 examOwnerUrl: "https://www.languagecert.org/en/language-exams/english/languagecert-esol-selt"
 localExecutionPrompt: "Start with the Home Office or GOV.UK SELT list for your confirmed route, then verify the exact LANGUAGECERT product, approved location, identity rules, booking terms, and result-use instructions with LANGUAGECERT."
 author: "VisaLang Editorial team"
-readingTime: "2"
+readingTime: "3"
 featured: false
 eyebrow: "UK · Visa"
 route: "uk"
@@ -45,7 +45,7 @@ Use this checklist before paying or relying on a booking:
 
 - Reopen the Home Office or GOV.UK instruction for your confirmed route.
 - Record the required CEFR level, skills, approved provider wording, product name, and approved-location rule.
-- Match that wording to the exact LanguageCert SELT product currently listed for UK use. The GOV.UK page read on 2026-11-14 says that from 6 July 2025 the LANGUAGECERT ESOL SELT 4-skills test was replaced by Academic SELT and General SELT. An older 4-skills result that remains valid is not the same fact as a new booking of the replaced test.
+- Match that wording to the exact LanguageCert SELT product currently listed for UK use. The GOV.UK page read on 2026-11-14 says that from 6 July 2025 the LANGUAGECERT ESOL SELT 4-skills test was replaced by Academic SELT and General SELT. An older 4-skills result that remains valid is not the same fact as a new booking of the replaced test. Opened again on 2026-12-03, the same page says an existing LANGUAGECERT ESOL SELT four-skills result remains valid for two years, and the approved-name list still includes "LANGUAGECERT International ESOL SELT", "LANGUAGECERT Academic SELT" and "LANGUAGECERT General SELT". The LanguageCert product page did not open on 2026-12-03, so this page does not add booking, identity or skill-combination rules from it.
 - Check the LanguageCert product page for candidate identity rules, booking terms, resit or cancellation terms, and local execution details.
 - Save the route instruction, approved-list entry, and provider booking terms together so you can recheck them before submission.
 

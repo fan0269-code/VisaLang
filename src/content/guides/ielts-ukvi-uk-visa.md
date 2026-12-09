@@ -4,7 +4,7 @@ description: "Route-first IELTS UKVI guide for checking UK visa or citizenship S
 category: "uk"
 slug: "ielts-ukvi-uk-visa"
 publishedDate: "2026-07-01"
-updatedDate: "2026-11-14"
+updatedDate: "2026-12-03"
 contentStatus: "verification-pending"
 noindex: true
 adsEligible: false
@@ -43,6 +43,8 @@ Do not begin with a product page or a test-centre calendar. First record the exa
 ## Match the route to the IELTS product
 
 IELTS for UKVI, IELTS Life Skills, and ordinary IELTS are not interchangeable labels. The GOV.UK requirement and approved SELT list determine whether a route needs an approved SELT product, whether speaking and listening are enough, whether a broader skills test is named, and whether the test must be taken at an approved location.
+
+Opened on 2026-12-03, the GOV.UK approved-test page names the approved IELTS products as "IELTS for UKVI" or "IELTS Life Skills". It says only the tests and levels on that list are approved, the test must be taken at an approved location, and the result must have been awarded in the two years before the application date. The IELTS product page opened the same day lists IELTS for UKVI and IELTS for UKVI Life Skills at A1, A2 and B1, and says the CEFR level depends on the visa. Pearson, Trinity and PSI names on the GOV.UK list stay on that list. They are not copied onto this IELTS page.
 
 Use this checklist before booking:
 

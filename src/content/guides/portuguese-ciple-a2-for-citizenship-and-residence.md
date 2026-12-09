@@ -4,7 +4,7 @@ description: "Verify CIPLE as an exam product only after the applicable Portugue
 category: "portugal"
 slug: "portuguese-ciple-a2-for-citizenship-and-residence"
 publishedDate: "2026-07-01"
-updatedDate: "2026-11-14"
+updatedDate: "2026-12-03"
 contentStatus: "verification-pending"
 noindex: true
 adsEligible: false
@@ -20,7 +20,7 @@ primaryOfficialAuthorityUrl: "https://justica.gov.pt/Registos/Nacionalidade/Naci
 examOwnerUrl: "https://caple.letras.ulisboa.pt/exame/2/ciple"
 localExecutionPrompt: "Confirm that your exact nationality procedure accepts CIPLE evidence, then use CAPLE's current page to verify the A2 product, centre, session, fee and registration terms."
 author: "VisaLang Editorial team"
-readingTime: "2"
+readingTime: "3"
 featured: false
 eyebrow: "Portugal · Citizenship"
 route: "portugal"
@@ -31,7 +31,7 @@ supportingGuideSlugs: ["portuguese-language-for-golden-visa-and-citizenship"]
 
 This page begins after the requirement decision. Use it when your saved nationality authority record gives you a reason to verify CIPLE as a possible language-evidence product.
 
-CAPLE identifies CIPLE as a CEFR A2 exam product and describes the product and its components. That establishes what CIPLE is. It does not establish that CIPLE is required for every nationality profile, that it is the only possible evidence or that a particular applicant's document will be accepted.
+CAPLE identifies CIPLE as a CEFR A2 exam product and describes the product and its components. Opened on 2026-12-03, the CAPLE CIPLE page says this exam has three components: reading comprehension with written production and interaction; oral comprehension; and oral production and interaction. A school version of the product is not a nationality rule and is not described here. That establishes what CIPLE is. It does not establish that CIPLE is required for every nationality profile, that it is the only possible evidence or that a particular applicant's document will be accepted.
 
 ## Separate acceptance from product facts
 

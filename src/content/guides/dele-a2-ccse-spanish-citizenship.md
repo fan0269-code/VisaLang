@@ -4,7 +4,7 @@ description: "Start with Spain's residence-nationality procedure, then confirm w
 category: "spain"
 slug: "dele-a2-ccse-spanish-citizenship"
 publishedDate: "2026-07-01"
-updatedDate: "2026-11-22"
+updatedDate: "2026-12-03"
 sourceReviewedAt: "2026-07-19"
 sourceReviewStatus: "reviewed"
 reviewedByRole: "source-review"
@@ -12,7 +12,6 @@ contentStatus: "verification-pending"
 noindex: true
 adsEligible: false
 decisionStage: "requirement"
-nextGuideSlug: "dele-levels-spanish-citizenship"
 comparisonScope: "same-route"
 primaryIntent: "Spain citizenship exam planning"
 audienceScope: "Readers preparing questions about DELE and CCSE for a citizenship application"
@@ -40,12 +39,12 @@ Start with the [Spanish Ministry of Justice residence-nationality procedure](htt
 Save the authority response or current procedure page before booking.
 ## What the reviewed sources can confirm
 
-The [Ministry residence page](https://www.mjusticia.gob.es/es/ciudadania/tramites/nacionalidad-residencia) was only limited-opened by WebFetch on 2026-11-21 and 2026-11-22, and curl timed out both times. Its readable intro says nationality by residence requires lawful, continuous residence in Spain for the statutory period immediately before the application, plus good conduct and integration. Remaining blocks on that page were not rendered because JavaScript was required, so this guide does not treat them as a verified full procedure or as exam rules. Cervantes-test dispensation requests and electronic filing are on the separate [Ministry electronic-procedures page](https://sede.mjusticia.gob.es/es/tramites/nacionalidad-espanola). That page was opened by WebFetch on 2026-11-22, and curl still did not succeed. It is an electronic-procedures entry for online residence-nationality filing, AutoFirma, a two-month completion window, and a request for dispensation from Instituto Cervantes tests. It is not a full procedure manual or exam-product text. The Cervantes nationality URL opened on 2026-11-14 returned a DELE and CCSE maintenance notice about dates, not a statement that a nationality file accepts DELE A2 or CCSE. This page does not copy those dates and does not treat that notice as proof of which exam applies. The sequence stays Ministry-first, and it is not a universal two-test rule.
+The [Ministry residence page](https://www.mjusticia.gob.es/es/ciudadania/tramites/nacionalidad-residencia) was only limited-opened by WebFetch on 2026-11-21 and 2026-11-22, and curl timed out both times. Its readable intro says nationality by residence requires lawful, continuous residence in Spain for the statutory period immediately before the application, plus good conduct and integration. Remaining blocks on that page were not rendered because JavaScript was required, so this guide does not treat them as a verified full procedure or as exam rules. Cervantes-test dispensation requests and electronic filing are on the separate [Ministry electronic-procedures page](https://sede.mjusticia.gob.es/es/tramites/nacionalidad-espanola). That page was opened by WebFetch on 2026-11-22, and curl still did not succeed. It is an electronic-procedures entry for online residence-nationality filing, AutoFirma, a two-month completion window, and a request for dispensation from Instituto Cervantes tests. It is not a full procedure manual or exam-product text. The Cervantes nationality URL opened on 2026-11-14 returned a DELE and CCSE maintenance notice about dates, not a statement that a nationality file accepts DELE A2 or CCSE. This page does not copy those dates and does not treat that notice as proof of which exam applies. The sequence stays Ministry-first, and it is not a universal two-test rule. A separate DELE-level page used to ask whether SIELE could stand in for accepted proof. That page is now part of this one. The [SIELE site](https://siele.org/), opened on 2026-12-03, describes the exam product. It does not say a Spanish nationality file accepts SIELE. Ask the Ministry before treating a SIELE result as citizenship evidence. The Cervantes nationality, DELE A2 and CCSE URLs did not open as product pages on 2026-12-03, so this page still does not treat them as proof of which exam applies.
 
 After the Ministry procedure confirms the proof applicable to your case, use the Instituto Cervantes links to verify the current product, authorised registration route, dates, fees, ID rules, result process, and retake terms. Exam-owner information does not establish citizenship eligibility or the proof required for an individual application.
 ## Next action
 
-Save the current Ministry instruction before comparing or booking a DELE or CCSE product. If the authority confirms that language evidence is required, continue to the DELE-level guide with the accepted certificate, level and document format written down.
+Save the current Ministry instruction before comparing or booking a DELE or CCSE product. If the authority confirms that language evidence is required, save the accepted certificate, level and document format before using the Instituto Cervantes links. Do not treat a SIELE result as accepted proof unless the Ministry says so.
 ## Official sources
 
 - [Residence nationality procedure — Spanish Ministry of Justice](https://www.mjusticia.gob.es/es/ciudadania/tramites/nacionalidad-residencia)

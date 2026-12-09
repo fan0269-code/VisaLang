@@ -4,7 +4,7 @@ description: "Start from the Service-Public nationality page that was read, then
 category: "france"
 slug: "tcf-irn-french-residence"
 publishedDate: "2026-07-01"
-updatedDate: "2026-11-14"
+updatedDate: "2026-12-03"
 sourceReviewedAt: "2026-07-19"
 sourceReviewStatus: "reviewed"
 reviewedByRole: "source-review"
@@ -29,7 +29,9 @@ supportingGuideSlugs: ["delf-b1-b2-french-work-study"]
 
 ## Start with the exact procedure
 
-Service-Public page F11926, verified on 1 January 2026, states oral and written French at least equal to CEFR B2 for the nationality situations it presents: naturalisation, reintegration by decree, and declaration by marriage. That verification date is not an entry-into-force date copied from a ministry announcement. The Ministry of the Interior URL was not readable on 2026-11-14, so this page does not say the ministry text was re-read. Language proof is one dossier condition; it does not decide eligibility, assimilation, registration of a declaration, or the outcome.
+Service-Public page F11926, verified on 1 January 2026, states oral and written French at least equal to CEFR B2 for the nationality situations it presents: naturalisation, reintegration by decree, and declaration by marriage. That verification date is not an entry-into-force date copied from a ministry announcement. The Ministry of the Interior URL was not readable on 2026-11-14, so this page does not say the ministry text was re-read. It also did not open on 2026-12-03. Language proof is one dossier condition; it does not decide eligibility, assimilation, registration of a declaration, or the outcome.
+
+Opened on 2026-12-03, the same Service-Public page lists accepted French-language documents for those nationality situations: the diplôme national du brevet; a state diploma at least at level 3 of the national vocational-certification framework; a vocational certification registered in the national directory at least at that level; any diploma showing French at least at CEFR B2; a TCF pass certificate issued by France Éducation international less than two years earlier; and a TEF pass certificate issued by the Paris chamber of commerce and industry less than two years earlier. The folded exemption conditions on that page were not copied. The TCF IRN product page was not opened on 2026-12-03, so this page does not add format or timing from it.
 
 ## Do not transfer this rule to residence applications
 

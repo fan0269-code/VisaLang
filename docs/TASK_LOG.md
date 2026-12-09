@@ -1,6 +1,12 @@
 # VisaLang Task Log
 
-Updated: 2026-12-01
+Updated: 2026-12-03
+
+## Non-Germany disposition execution — 2026-12-03
+
+- Scope: seven verification-pending guides received only facts from official pages opened on 2026-12-03. `dele-levels-spanish-citizenship` was deleted and its URL redirects to `dele-a2-ccse-spanish-citizenship`. Six guides named in the disposition as keep-status were not edited. Header `sourceReviewedAt` dates stay the earlier full checks. `updatedDate` on the edited guides is 2026-12-03. `contentStatus`, `noindex`, and `adsEligible` are unchanged. No fee, score grid, form 790 text, or 2027 session date was copied.
+- Pages not opened on 2026-12-03, and therefore not used for new product rules: the LanguageCert product page, the Italian Foreign Ministry URL, the French Ministry nationality URL, the TCF IRN product page, and the three Cervantes exam URLs. The Inburgeren pages were not re-read.
+- Ledger, redirects, guide count, and the Spain, UK, Canada, Italy, and Netherlands date assertions were updated to match. Advertising runtime stays off. This entry does not approve a commit, push, deployment, or an advertising review.
 
 ## Content deduplication and practice-guide deepening — 2026-11-30
 

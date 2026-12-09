@@ -4,7 +4,7 @@ description: "Confirm the Express Entry programme, accepted French test and curr
 category: "canada"
 slug: "tef-canada-immigration"
 publishedDate: "2026-07-01"
-updatedDate: "2026-11-14"
+updatedDate: "2026-12-03"
 contentStatus: "verification-pending"
 decisionStage: "requirement"
 nextGuideSlug: "tcf-canada-vs-tef"
@@ -21,7 +21,7 @@ primaryOfficialAuthorityUrl: "https://www.canada.ca/en/immigration-refugees-citi
 examOwnerUrl: "https://www.lefrancaisdesaffaires.fr/en/candidate/test-evaluation-francais/tef-canada/"
 localExecutionPrompt: "Select the exact Express Entry programme on IRCC, save its current French-language requirement, accepted test and test-specific conversion instructions, then verify the TEF Canada product and selected official centre."
 author: "VisaLang Editorial team"
-readingTime: "2"
+readingTime: "3"
 featured: false
 eyebrow: "Canada · Express Entry"
 route: "canada"
@@ -54,6 +54,8 @@ If this record does not establish the programme and accepted product, stop befor
 ## Separate the IRCC rule from the TEF Canada product
 
 IRCC controls Express Entry acceptance, programme language requirements, result-validity rules and the conversion used in the profile. Do not convert a TEF score from memory or with an unofficial table.
+
+Opened on 2026-12-03, the IRCC language-test page says results must be less than two years old both when you complete an Express Entry profile and when you submit the permanent-residence application. Under TEF Canada for the Federal Skilled Worker Program, the Federal Skilled Trades Program and the Canadian Experience Class, that page says a TEF Canada test taken from 11 December 2023 to 6 May 2024 may need action in the Express Entry profile: CCI Paris Île-de-France temporarily changed how NCLC levels matched raw scores, then reverted to the current grid. Do not copy a score grid into this guide. Use the current IRCC table. The registration page says fees are set by the centre. A fee figure is not copied here. The journey page's mention of immigration or citizenship is a product description, not an IRCC acceptance decision.
 
 Le français des affaires, part of CCI Paris Île-de-France, owns TEF Canada product information. Its current candidate pages describe the four compulsory abilities and route candidates to official centres and registration conditions. The product owner and selected official centre can confirm the product and local execution; they do not decide Express Entry eligibility, points or application outcome.
 

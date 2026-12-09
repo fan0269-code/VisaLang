@@ -4,7 +4,7 @@ description: "Separate a named IND residence or naturalisation procedure from th
 category: "netherlands"
 slug: "dutch-inburgering-a2-b1-for-integration-and-citizenship"
 publishedDate: "2026-07-01"
-updatedDate: "2026-11-14"
+updatedDate: "2026-12-03"
 contentStatus: "verification-pending"
 decisionStage: "requirement"
 comparisonScope: "same-route"
@@ -20,7 +20,7 @@ primaryOfficialAuthorityUrl: "https://ind.nl/en/living-in-the-netherlands-with-a
 examOwnerUrl: "https://www.inburgeren.nl/en/taking-the-integration-exam/index.jsp"
 localExecutionPrompt: "Name the exact residence, naturalisation, or civic-integration task; then copy the applicable act, PIP route, exam components, level, deadline, and exception status from IND, the municipality, Mijn Inburgering, or the PIP instead of inferring them."
 author: "VisaLang Editorial team"
-readingTime: "4"
+readingTime: "5"
 featured: false
 eyebrow: "Netherlands · Integration"
 route: "netherlands"
@@ -72,6 +72,8 @@ If the named task, applicable law, or personal record is missing, stop before se
 
 The A2 and B1 labels in search results or course marketing do not establish the rule for a person. Do not choose a level by combining a general IND page with a general DUO product page.
 
+The IND civic-integration page opened on 2026-12-03 says the integration requirement is not the same as the civic-integration obligation in the Netherlands. For a permanent regular residence permit, a long-term EU resident permit, or a humanitarian non-temporary permit, that page says you usually first pass the civic integration examination at language level A2 and receive a diploma. The same page says an exemption or dispensation can apply. The naturalisation page opened the same day says the civic integration exam is at least language level A2, that some applicants are exempt, that the application goes to the municipality, and that IND decides the request. Those sentences belong to the named procedures. They are not a level for every person.
+
 Proceed only when the exact procedure instruction and the personal official record identify what applies. If IND, the municipality, Mijn Inburgering, and the PIP appear inconsistent, keep the level and component list `unknown` and ask the authority responsible for the named task. Do not resolve the conflict by choosing the higher, lower, newer, or more familiar label.
 
 ## Keep Inburgering and UvA/NT2 as separate terminal tasks
@@ -98,7 +100,7 @@ Stop when that record is saved. Do not continue to the UvA/NT2 page unless a sep
 
 ## Official sources checked on 15 August 2026
 
-The IND naturalisation and civic-integration pages were opened again on 2026-11-14. The two Inburgeren pages below were not re-read, so they do not refresh a personal integration plan.
+The IND naturalisation and civic-integration pages were opened again on 2026-12-03. The two Inburgeren pages below were not re-read, so they do not refresh a personal integration plan.
 
 - [IND — civic integration for more secure residence or naturalisation](https://ind.nl/en/living-in-the-netherlands-with-a-residence-permit/civic-integration-for-more-secure-residence-permit-and-naturalisation) — supports the distinction between the named application requirement and the civic-integration obligation, plus the authority and evidence boundary.
 - [IND — becoming a Dutch national through naturalisation](https://ind.nl/en/dutch-citizenship/becoming-a-dutch-national-through-naturalisation) — supports the municipality application step and the IND decision boundary; it is not used here to decide an individual residence history or result.

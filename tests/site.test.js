@@ -386,7 +386,7 @@ assert.ok(exists('src/content/guides/portuguese-language-for-golden-visa-and-cit
 assert.ok(!exists('src/content/guides/yki-vs-other-finland-options.md'), 'the duplicate Finland guide source is retired');
 
 const contentFiles = fs.readdirSync('src/content/guides').filter((file) => file.endsWith('.md'));
-assert.equal(contentFiles.length, 49, 'guide collection reflects the Finland consolidation and the four 2026-11-14 merges');
+assert.equal(contentFiles.length, 48, 'guide collection reflects the Finland consolidation, the four 2026-11-14 merges, and the 2026-12-03 Spain merge');
 for (const file of contentFiles) {
   const source = read(path.join('src/content/guides', file));
   for (const field of ['title', 'description', 'category', 'slug', 'publishedDate', 'updatedDate', 'contentStatus', 'readingTime']) {

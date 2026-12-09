@@ -198,19 +198,15 @@ try {
   assert.ok(!finlandHtml.includes('<small>Next guide</small>'), 'the consolidated Finland guide is terminal');
   assert.ok(!fs.existsSync('dist/guides/yki-vs-other-finland-options/index.html'), 'the retired Finland guide is no longer generated');
 
-  const spainHtml = fs.readFileSync('dist/guides/dele-levels-spanish-citizenship/index.html', 'utf8');
-  assert.ok(spainHtml.includes('Official sources last checked: <time datetime="2026-07-19">2026-07-19</time>'), 'the Spain pilot renders its agent source re-review date');
-  assert.ok(spainHtml.includes('Verification pending'), 'reviewed Spain sources do not promote incomplete applicant-specific content');
-  assert.ok(spainHtml.includes('Spanish citizenship authority'), 'the Spain pilot renders the deciding-authority boundary');
-  assert.ok(spainHtml.includes('Confirm the Ministry procedure and accepted evidence before choosing a DELE level or another product.'), 'the Spain choice page renders its authority-first next action');
-  assert.ok(!spainHtml.includes('<small>Next guide</small>'), 'the Spain choice page is terminal and does not loop to the requirement page');
+  assert.ok(!fs.existsSync('dist/guides/dele-levels-spanish-citizenship/index.html'), 'the merged Spain level page is no longer generated');
 
   const spainA2CcseHtml = fs.readFileSync('dist/guides/dele-a2-ccse-spanish-citizenship/index.html', 'utf8');
   assert.ok(spainA2CcseHtml.includes('Official sources last checked: <time datetime="2026-07-19">2026-07-19</time>'), 'the second Spain pilot page renders its agent source re-review date');
   assert.ok(spainA2CcseHtml.includes('Verification pending'), 'the second reviewed Spain page remains pending for applicant-specific decisions');
   assert.ok(spainA2CcseHtml.includes('Spanish citizenship authority'), 'the second Spain page renders the deciding-authority boundary');
   assert.ok(spainA2CcseHtml.includes('Save the current Ministry instruction before comparing or booking a DELE or CCSE product.'), 'the Spain requirement page renders its authority-first next action');
-  assert.ok(spainA2CcseHtml.includes('<small>Next guide</small><strong>DELE levels and Spanish citizenship: verify the accepted proof first</strong>'), 'the Spain requirement page continues to the certificate-choice page');
+  assert.ok(!spainA2CcseHtml.includes('<small>Next guide</small>'), 'the merged Spain requirement page is terminal');
+  assert.ok(spainA2CcseHtml.includes('does not say a Spanish nationality file accepts SIELE'), 'the merged Spain page keeps SIELE unverified');
   assert.ok(!spainA2CcseHtml.includes('The Ministry residence page opened on 2026-11-14 names a residence-nationality route and a separate request for dispensation from Instituto Cervantes tests.'), 'the rendered DELE A2 page no longer attributes the dispensation request to the residence page');
   assert.ok(spainA2CcseHtml.includes('limited-opened by WebFetch on 2026-11-21 and 2026-11-22'), 'the rendered DELE A2 page records the limited residence-page opening');
   assert.ok(spainA2CcseHtml.includes('href="https://www.mjusticia.gob.es/es/ciudadania/tramites/nacionalidad-residencia"') && spainA2CcseHtml.includes('href="https://sede.mjusticia.gob.es/es/tramites/nacionalidad-espanola"'), 'the rendered DELE A2 page keeps the residence and sede URLs separate');
@@ -360,7 +356,7 @@ const englishGuides = fs.readdirSync(guideDirectory)
       noindex: frontmatterField(source, 'noindex') === 'true',
     };
   });
-assert.equal(englishGuides.length, 49, 'source collection reflects the Finland consolidation and the four 2026-11-14 merges');
+assert.equal(englishGuides.length, 48, 'source collection reflects the Finland consolidation, the four 2026-11-14 merges, and the 2026-12-03 Spain merge');
 for (const { slug, contentStatus, sourceReviewStatus, noindex } of englishGuides) {
   const canonical = `https://visalang.org/guides/${slug}/`;
   const escapedCanonical = canonical.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');

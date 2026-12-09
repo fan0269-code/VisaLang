@@ -65,7 +65,7 @@ Current verification result on 2026-07-09:
 - `src/pages/guides/[slug].astro`: dynamic guide route from Markdown content.
 - `src/layouts/`: shared page shells.
 - `src/components/`: shared navigation, footer, guide UI, cards, CTA, related links.
-- `src/content/guides/`: guide Markdown source. Current count: 49.
+- `src/content/guides/`: guide Markdown source. Current count: 48.
 - `src/content.config.ts`: guide collection schema.
 - `src/data/app-data.ts`: Astro-era brand, i18n, exam/source/tool data, and helper logic.
 - `src/styles/global.css`: primary style system.

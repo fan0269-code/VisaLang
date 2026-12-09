@@ -4,7 +4,7 @@ description: "Confirm the citizenship basis and current Italian-language evidenc
 category: "italy"
 slug: "cils-b1-cittadinanza-for-italian-citizenship"
 publishedDate: "2026-07-01"
-updatedDate: "2026-11-14"
+updatedDate: "2026-12-03"
 contentStatus: "verification-pending"
 decisionStage: "requirement"
 nextGuideSlug: "cils-vs-celi-vs-plida-for-italian-citizenship"
@@ -21,7 +21,7 @@ primaryOfficialAuthorityUrl: "https://libertaciviliimmigrazione.dlci.interno.gov
 examOwnerUrl: "https://cils.unistrasi.it/1/79/73/Livello-CILS-UNO-B1.htm"
 localExecutionPrompt: "Save the current instruction for your exact citizenship basis from the competent Prefettura or responsible consulate, then verify whether it points to a certificate, qualifying study evidence or an applicable exemption before choosing CILS."
 author: "VisaLang Editorial team"
-readingTime: "3"
+readingTime: "4"
 featured: false
 eyebrow: "Italy · Citizenship"
 route: "italy"
@@ -33,6 +33,8 @@ supportingGuideSlugs: []
 This page answers the question that comes before exam selection: **what current Italian-language evidence does the authority handling your citizenship application ask you to provide?**
 
 The Ministry of the Interior application page opened on 2026-11-14 identifies Italian-language evidence at no lower than CEFR B1 and records exemptions inside the online procedure it describes. That page does not decide every descent, marriage, or residence file. The Foreign Ministry URL returned a challenge page on the same day, so it is not current evidence of a consular evidence list. The Italian Interior Ministry page is one starting point. The competent Prefettura or responsible consulate remains the final authority for the instruction applied to an individual file.
+
+Opened again on 2026-12-03, the same Interior application page still required Italian at least at CEFR B1 and still did not name CILS, CELI or PLIDA. Next to that B1 sentence it names two exemption groups: people who signed the integration agreement in article 4 bis of the consolidated act in legislative decree 25 July 1998, no. 286, or who hold the EU long-term residence permit in article 9 of that act; and people with serious limits on language learning because of age, pathology or disability, citing Constitutional Court judgment no. 25 of 30 January to 7 March 2025. A contribution amount on that page is not copied here. The Foreign Ministry URL still presented a challenge page on 2026-12-03, so it is still not a certification list. The CILS B1 Cittadinanza product page, opened the same day, says that level is the one required for Italian citizenship. That remains a product statement, not an Interior Ministry or consulate decision.
 
 Do not begin by assuming that CILS is mandatory. The Interior application page that was opened names Italian-language evidence at B1 and the exemptions written on that page. It does not name CILS, CELI, or PLIDA. The Foreign Ministry URL was a challenge page and was not read as a list of certification bodies. Record which provision the competent office says applies before paying for any exam.
 
